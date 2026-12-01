@@ -7,6 +7,28 @@
           "title": "グローバル情勢・マクロ経済",
           "topics": [
             {
+              "headline": "ネタニヤフ首相退陣の可能性とイスラエル新政権への期待",
+              "content": "イスラエルのネタニヤフ首相が、挙国一致内閣の形成に向けてアイゼンコット氏に即座に首相の座を譲る準備があるとの報道が浮上しています。CNNは、ネタニヤフ氏の退陣が戦争だけでは達成できなかった和平への機会をイスラエルにもたらす可能性があると報じています。",
+              "impact": "中東情勢の劇的な転換点となる可能性があります。強硬派のネタニヤフ氏が退くことで、ガザおよびレバノンでの停戦交渉が加速し、地域全体の地政学リスクが低下する可能性があります。原油価格やグローバルな安全保障体制に多大な影響を及ぼします。",
+              "date": "11/30",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHVjOWxzTVhzQmtCVTlNYUppdTlpS2IwQmNvMXAwWi1XaVVOa09DVDFBbkx5bUkweEpCbHR4TXc4NGgyVm9MU3h2YWVuMUZIOG9nUUwyWDNiM1d5MFZoRHE4QnF1NFQwNzQwUU1yX3dMcjl4Q0NZMkllTnh2VmVuSGM3aE5fN19PakgzRTZZMHpqQQ?oc=5",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "国連調査団、イスラエルによるレバノンでの戦争犯罪を指摘",
+              "content": "国連の調査委員会は、イスラエルがレバノンにおいて殺害や強制的移動などの戦争犯罪、さらには人道に対する罪を犯したと非難する報告書をまとめました。これに対しイスラエル側は反発を強めています。",
+              "impact": "国際法上のイスラエルの立場をさらに悪化させ、欧米諸国による軍事支援の継続に倫理的・政治的な圧力を加えることになります。ICC（国際刑事裁判所）の動向とも連動し、イスラエルへの国際的な制裁議論を再燃させる要因となります。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmNWd3NCa0M2SFBvbDNpeFlPSjUyY0pqbHRPQjdmcW1FTUpvX2pRenpUOXZxUGFIUUpOM0UwekQyd1JGaE1Gek8wSy1VSmlwcU1VZTc3TmpwTE9DdXJHUnRReFhWYjhjLUVNTGFSejZ4MXBfYVowT0xXR2pBSDF4OG16Z2VEZXdXOUJjSlhLaWZNTlpkUmc?oc=5",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 1,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
               "headline": "北朝鮮の金正恩総書記が15年ぶりに訪中、初の国賓訪問として中朝関係の再構築へ",
               "content": "北朝鮮の金正恩総書記が装甲列車で北京に到着し、権力掌握後初めてとなる国賓としての訪中を開始した。ロイター通信やNBCニュースが報じたもので、中朝首脳会談を通じて地域の安全保障や経済協力、核問題について協議が行われる見通し。",
               "impact": "米朝関係の停滞やロシアへの接近が続く中、伝統的な後ろ盾である中国との同盟強化を世界に示す象徴的な動き。北朝鮮への制裁包囲網の形骸化や、対米交渉におけるカードとしての活用が想定される。日本にとっては拉致問題や弾道ミサイル問題など、極東の安全保障環境に直結する極めて重大な動向である。",
@@ -104,6 +126,50 @@
               "novelty": 4,
               "japan_relevance": 4,
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
+            },
+            {
+              "headline": "OpenAI、200億ドルの資金調達に苦戦　投資家の懸念拡大",
+              "content": "OpenAIが目標としている200億ドルの資金調達ラウンドの完了に苦戦していると報じられました。FTによると、投資家の間で同社の収益性や将来の評価額に対する疑問が強まっており、巨額資金の確保に遅れが生じています。",
+              "impact": "生成AIブームの「熱狂」が沈静化し、実益を重視するフェーズに移行したことを示唆しています。テック企業への投資環境が悪化すれば、関連する半導体やインフラ投資全体にブレーキがかかる恐れがあります。日本のソフトバンクグループ等の投資戦略にも影響を与える可能性があります。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
+              "importance": 4,
+              "novelty": 5,
+              "japan_relevance": 4,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "英国年金機関へのサイバー攻撃、AIが悪用された可能性",
+              "content": "英国の雇用・年金省（DWP）に対するサイバー攻撃について、攻撃者がAIツールを使用してセキュリティを突破した可能性が高いと報じられました。アンディ・バーナム市長は、AIが悪用される「ティッピングポイント」に達したと警告しています。",
+              "impact": "AIによるサイバー攻撃の高度化が現実の脅威となったことを示しており、従来のセキュリティ対策の無効化を意味します。国家インフラを標的とした「AI対AI」のサイバー戦時代の幕開けを象徴する事件であり、各国のサイバー防衛戦略の抜本的な見直しが迫られます。",
+              "date": "11/30",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44eTlSRk9oMVdlc2hSdDloVmZLajhYS3NIZURlNVdWb3Y5QWQtM0ZJNjBieWlzMUhZYjRQY0NnZUZuLUx6a1hZWXhUVWE1VlNlY0lEYy1obnBnSjg?oc=5",
+              "importance": 4,
+              "novelty": 5,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "米トランプ次期政権、対イラン経済封鎖をさらに強化へ",
+              "content": "次期米財務長官候補のベセント氏は、イランの「財政的生命線」を断ち切り続けると明言しました。これを受けイランの通貨リアルは対ドルで過去最安値を更新。イラン経済は米国の「静かなる戦争」により深刻な窮地に立たされています。",
+              "impact": "トランプ次期政権による「最大限の圧力」政策の継続が明確化されました。イランの核開発や地域代理勢力への支援能力を削ぐ一方、エネルギー供給網へのリスクや、窮地に陥ったイランによる軍事的報復のリスクを高める諸刃の剣となります。",
+              "date": "11/30",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaTNsQVpjT1ZGSkdLNURrODFPVWdpNWlwMV9mdEt0a2h4T25aa3gtaUNGNDJPUEd6TUQzVHh5OWQxOXdKWG9IejJYYmxTMWtLakJCbUVqX05yVjh1a0ZjTE45WkFRQlRtV09qbm9WNER2eUpDU3ROY2taTHoxaGVaVUF1Z2ZiekJ6Wlc0M1FPcnRJY0hYTEdYNm9MNjlud1RnYWlOcnJuWnozZzFPTjZ6aXFnaEltZTTSAbwBQVVfeXFMTmZuT2tDbWZ6S0ctVTRwMDZEaUJhX0VSLTRjMGI4UGxHdEx2cXFnM0ozSFAwczZrNDd0RXp6Zm44dHNWM1ZKQWZKZ0pTcVlRN2x5NXNtemFFMDVUN1daNFBleW5weTN1Um9icFVTOW5ySF9henIybks5b0k3VEpxWGV0QlJHQnhQSjJUbDBxa1BTZWVqNDlPc0NmTVBwUnVLRHFPVVVYa25YNWhHVXpGeFB6TEpsZFZ0eGU2ZnA?oc=5",
+              "importance": 4,
+              "novelty": 3,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "世界経済フォーラム、新会長にラガルド氏を選出へ",
+              "content": "世界経済フォーラム（WEF）の理事会が、次期会長としてクリスティーヌ・ラガルド氏を今週金曜日に選出する方針であることが明らかになりました。ラガルド氏は現在欧州中央銀行（ECB）総裁を務めています。",
+              "impact": "ダボス会議を主催するWEFのトップに国際金融の重鎮が就くことで、グローバル経済のガバナンスにおけるWEFの影響力がさらに強化されます。気候変動や格差、デジタル通貨など、多国間協調が必要な課題における政策提言の質に変化が生じる可能性があります。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWxKek5MMjlTd0Zwb0l2eEE5a0d3bGdPUWRmWkRhQTdZdUtRdHlpX_S4gwU0FwcU01SVJXOF9xMmZYd3RJcFhqbXd1akRWR3BSRU9SSTE3RnJTUnlTMkc5NXlJNjhWWWxHRThvV2sxTFppeDYxMDFTTFplY243Y1JNS3BGbWd5OTQtaklEUUgxRnlvUGVISi1ZYUdLaGhVZGtqZnpTNEM5LS1yZkNVdlpPNjBpeUQ0clpYX09JamFqUQ?oc=5",
+              "importance": 4,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
             },
             {
               "headline": "カナダ主導の世界初の「グローバル国防銀行」が設立、ウクライナを含む9カ国が署名",
@@ -225,6 +291,28 @@
               "novelty": 5,
               "japan_relevance": 2,
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
+            },
+            {
+              "headline": "カナダ、ロシアのミサイル開発計画に新たな制裁を賦課",
+              "content": "カナダ政府は、ロシアによるウクライナ侵攻で使用されているミサイルおよび兵器製造プログラムに関連する個人および団体に対し、追加の制裁を課したと発表しました。",
+              "impact": "ロシアの軍事調達能力を制限するためのG7による包囲網の一環です。供給網の遮断を狙う実効性のある制裁が強化されることで、長期化する消耗戦においてロシア側の高度な兵器製造に一定の打撃を与えることを意図しています。日本を含む加盟国の協調姿勢が問われます。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQmlGNGtoMnBSRUgzRmVLX2xqdUlxMGtMcWdpbjVzS05laFpfeUZVc1R4MmxOWHRhQjVOSEVvNUctLWpYVEQ3bzJLc2hhaFViSjFjWTEySzJnemIzdERqMjNMM094MElpUE13RHZfODRVcTY4Y05fR21CTVpOQ2o5TlZtUVZsaUpocUh2bEo1Y0JTVUJaamxz?oc=5",
+              "importance": 3,
+              "novelty": 4,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "ナイジェリアの巨大製油所が上場　アフリカ最大級のIPO",
+              "content": "アフリカ最大の富豪アリコ・ダンゴテ氏が率いるダンゴテ製油所が、ナイジェリア証券取引所に上場しました。アフリカ史上最大規模のIPOとなり、同国の石油自給率向上と経済多角化の象徴とされています。",
+              "impact": "資源国ナイジェリアが「原油を輸出して製品を輸入する」構造から脱却する重要な一歩です。アフリカ全土のエネルギー需給とインフレ率に好影響を及ぼす可能性があり、新興国市場における巨大な投資機会として注目されます。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5",
+              "importance": 3,
+              "novelty": 4,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
             },
             {
               "headline": "UAEがインドから8億ドルの「ブラモス」ミサイル購入へ、インドの軍需輸出拡大が加速",
@@ -839,6 +927,28 @@
           "title": "ディープテック・サイエンス",
           "topics": [
             {
+              "headline": "アインシュタイン望遠鏡による中性子星の潮汐振動検知の可能性",
+              "content": "次世代の重力波観測装置「アインシュタイン望遠鏡（ET）」が、中性子星の内部構造に由来する潮汐振動を検出できる可能性が示唆された。これは従来、検出が極めて困難とされていた微細な重力波シグナルである。",
+              "impact": "中性子星の極限状態における物質の性質（状態方程式）の解明に繋がる。高密度物理学の理論検証を加速させ、宇宙の元素合成プロセスの理解を深める極めて重要な一歩となる。",
+              "date": "11/30",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOejFGYmFxR3VsVHdLV0llTWxWSHBGc3VmVldDMHRGdFllOGhEZ2gxajBXMk1TX0hqanFnVU9ET0J3M2JFLWpUdDVCSjBiRE1EbERhZFN5Q3VmWmxRaW9FcU5aYU9LeDA3azJJVXlnZWlfNlFKUVJXRTNaUXBWczhqWHZ1MFU?oc=5",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "NASAのLISA観測衛星が時空のゆがみから「系外惑星」を発見する新手法",
+              "content": "レーザー干渉計宇宙アンテナ（LISA）が、重力波の「さざ波（リプル）」を解析することで、太陽系外惑星を特定できる可能性が研究で示された。従来の光学的な観測とは全く異なるアプローチである。",
+              "impact": "光を放射しない、あるいは恒星から遠く離れた未知の惑星系を探索する強力なツールとなる。重力波天文学が単なる天体現象の観測を超え、惑星探査の新たなフロンティアになることを示唆している。",
+              "date": "11/30",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1h1LU5Vczl1ZkhRcXJ2R3hSaVRwUVIxN0RFMFBKdWZrTnAxbnRocDlwRGRHSlVXQjdVcEt5Q2lxZXB4bHZQM3pvbUdBakM4SU9aVjh6OU0xT0lhWTRZZ2x3SUpaNFlSdi16cV90UWxFdHhCdXRXa0UzdW90SlJDUHF5YVJYemhlTjZDZzRMT09TUFhFU3Y1b0pwTDlTUXRWSzh6MlRNM0ZpamtGa2ROWUVScDBhVXFGc1E?oc=5",
+              "importance": 5,
+              "novelty": 5,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
               "headline": "月面独自の標準時間策定に向けた科学的議論：一般相対性理論による時間のズレの克服",
               "content": "将来の月探査や基地建設を見据え、月独自の標準時間を設定する必要性が高まっている。月面では地球に比べて1日あたり56マイクロ秒時間が早く進む。科学者たちは、この時間の差異をどのように同期し、国際的な基準を設けるべきかについて議論を深めている。",
               "impact": "月面での精密なナビゲーションや通信にはナノ秒単位の精度が求められるため、地球時間との同期は物理学的な課題となる。この基準策定は、将来の月経済圏や持続的な有人活動を支えるインフラの基盤となる。",
@@ -925,6 +1035,28 @@
               "novelty": 3,
               "japan_relevance": 5,
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
+            },
+            {
+              "headline": "月の内部に巨大な「熱の塊」を発見、Blue Ghost探査機のデータが示唆",
+              "content": "月探査機Blue Ghostが搭載した熱プローブのデータにより、月の表側地下に広大で謎めいた熱源が存在する証拠が見つかった。科学者たちは、これが月の火山活動の歴史や熱進化に新たな疑問を投げかけていると見ている。",
+              "impact": "死んだ天体と考えられていた月の地質学的な再解釈を迫る発見である。将来の有人拠点構築における地下構造の安全性や、利用可能な資源分布の推定にも影響を与える可能性がある。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYm91b25DYjBrVFZhUGpmTnJ1Rnd4eDk0T1hwZHZmMHh4VFJMdlBVRGZyRl9ta1pkMGMtdTlBbzZTcnVkeHVsOEtGS1RxU3lVNlE5Z0gxeFVmRktpN0NjeDktVWpSc2FsdTR1bHRhb1JnTjd5ZTJ2UFZ5YzV3SGNvQVF6SDdJTkJidHNfQjNhOC1sX2FnTGZyWklKLThjVW5fYXhPUXRn?oc=5",
+              "importance": 4,
+              "novelty": 5,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "中国南部でデニソワ人および未知の人類の痕跡を発見",
+              "content": "中国南部の洞窟で見つかった歯の化石が、更新世中期から後期のデニソワ人、および未分類のホモ属系統のものであることがNature誌の研究で明らかになった。アジアにおける人類進化の複雑性が浮き彫りになった。",
+              "impact": "現生人類の進化史を塗り替える発見。東アジアにおける人類の拡散と交雑の歴史を解明する上で決定的なパズルの一片となり、遺伝学や古人類学における日本の研究者にも多大な影響を与える。",
+              "date": "11/25",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jVDB4Y3dFX3FkWHR1YkxoZXVFbGVMZ2FOajJLU0s4Y0x0dG1SN002VVhIcmdwZEE3MzdJVWFhWWFDQjJYVTJ3NURoUkU3T2F1MnZFd1daYUFEV3RTSFlv?oc=5",
+              "importance": 4,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
             },
             {
               "headline": "宇宙空間での医薬品製造と地球への帰還：時速2万9千キロで進む新産業の夜明け",
@@ -1059,6 +1191,50 @@
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
             },
             {
+              "headline": "人間が通過可能なワームホールの数学的モデルが提唱される",
+              "content": "ある物理学者が、人間がタイムトラベルや長距離移動をしても生存できる、安定したワームホールの数学的モデルを発表した。構築自体は現在の技術では不可能だが、理論的な障壁の一つが解消された形となる。",
+              "impact": "一般相対性理論と量子力学の接点における重要な理論的進展。SF的な概念を厳密な数学の土俵に乗せることで、時空の基本構造に対する物理学者の理解を深化させる知的好奇心を刺激する成果である。",
+              "date": "11/30",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN1Q0RUhmX2JuSDBqSnUya3ZsRnZBMjh5QUdTR1ZBWTVNOXVfa0Y1QTVzdDFod2I0RmFyU1Q4ZUV3SEExS3NBWmxKRUFzZVR6WlhTOThBRFZzci04QzhWMjdST1pEaW1ZMUxNM0w5UDdmZV9LWWNiM2xLeVF5bVZvcTBOTDkyekJOU1h4NVpSUmxEYVltb2xtRjB3Rm1Kbm8?oc=5",
+              "importance": 3,
+              "novelty": 5,
+              "japan_relevance": 1,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "Valve、AI生成デモの乱立を受け「Steam Next Fest」を中止",
+              "content": "PCゲームプラットフォームのSteamを運営するValveが、次回の体験版イベントを中止した。背景には、AIを補助的に使用した低品質なデモゲームが大量に投稿され、質の高い開発者の作品が埋もれてしまう懸念がある。",
+              "impact": "生成AIがもたらす「情報の氾濫（コンテンツの飽和）」が、プラットフォームの運営エコシステムを破壊し始めている実例。AI時代におけるキュレーションの困難さと、開発者コミュニティの信頼維持の難しさを浮き彫りにしている。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQm10TkpMUkRjbUVmUzV0SDExVklIX0MtQ2FrdENKcnVWSzhVR1YxV0xzSEdrdkY4cXJSVGdwaUZ2NEI0LUpIVXRyMkM1R01QMU4yb1p1MEhyNFVQbkRpQ1U0UDlfRXJuWFZFTU9FRGxFMUFHYUtmYlZobVMzTmNsX1dzMFY2VDMzUWp6TXVyVXlrT2FkRlItb29MMmxhMUwwUWN6SVpjTHNuZExWQUZDdW0tVTZSSFpic1loQy1n?oc=5",
+              "importance": 3,
+              "novelty": 4,
+              "japan_relevance": 4,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "物理的世界を超えたところから「振る舞い」は生まれるのか？",
+              "content": "生物の行動や意識的な振る舞いが、物理的な構成要素の総和を超えた「創発」として現れるのか、それとも未知の物理法則に基づいているのかを問う理論的考察。Quanta Magazineが最新の研究視点を紹介している。",
+              "impact": "神経科学、生物学、量子力学の境界に位置する根本的な哲学的・科学的問い。既存の還元主義的なアプローチの限界を示唆し、生命システムを理解するための新しいフレームワークをエンジニアや研究者に提示する。",
+              "date": "11/30",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQak12aEpibWh3MGVGZlB2ZDkzVl9DYVVtLTM3SjhCZm5CbXlsb3lsYmhyc2xYZC1XWjB1SEd2cmR3MWR3S3M3TWh0NWxHYUI4ZlJGdk5RSzFEMUR3YlozUDNxTk1VWEltVjgzUVBpREk4NWxzeG9zNlZ0M1o5SE5WRmpVWGFVTTdnLU5OeGpUR3FGbHNGZjhN?oc=5",
+              "importance": 3,
+              "novelty": 4,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "民間輸送機Cygnus XL、1万1000ポンドの貨物をISSへ配送",
+              "content": "ノースロップ・グラマン社のCygnus XL宇宙船が、過去最大級となる約5トンの貨物を国際宇宙ステーション（ISS）へ届けた。これには科学実験機材や補給物資が含まれる。",
+              "impact": "低軌道における物流インフラの安定化と拡張能力を実証した。日本のHTV（こうのとり）後継機「HTV-X」などの運用戦略や、今後の民間主導の宇宙ステーション計画（L-ISS）を占う上での重要なベンチマークとなる。",
+              "date": "12/01",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0ViazBFLWdral9sUVdhanVCeW9NbV9MdmoyWV9CTHNQaGJhbGJlMFhTclBRY1U3MHFheEZoYnpHcDJZVXBuUGtuS2FOc2dDa2NCdUdOa1FnZm5aT2lYbkZxamtRQk05N3NDcjlPa2FwSEVvRDNJUG54eEpzZnJ1ODQ0ZG5jZUFtclFlMTE1UExsZlZoX3k1Qno4TFdLOGF4eEE?oc=5",
+              "importance": 3,
+              "novelty": 3,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
               "headline": "NASAのTerra衛星が27年間の任務を終了：30TBの地球観測データという遺産",
               "content": "1999年に打ち上げられ、地球環境の変化を記録し続けてきたNASAのTerra衛星が12月1日に運用を終了する。長年にわたるデータは気候変動研究に不可欠な資産となっている。",
               "impact": "長期的な環境データの連続性は、科学モデルの検証において極めて重要である。後継機へのデータ引き継ぎと、蓄積された30TBものデータのオープンアクセス化は、今後の環境政策や防災技術の向上に寄与し続ける。",
@@ -1131,6 +1307,28 @@
           "title": "デベロッパートレンド (Hacker News & 海外フォーラム & 国内)",
           "topics": [
             {
+              "headline": "C++標準ライブラリの進化に対する危機感：ネットワークとコルーチンの遅れ",
+              "content": "Boost.Beastの作者であるVinnie Falco氏が、C++がネットワーク高負荷な開発プラットフォームとしてRust等の競合に追いつく必要性を説いています。特にC++20のコルーチンを活用した非同期I/O（Boost.Corosio等）の標準化やライブラリ整備が急務であると主張しています。",
+              "impact": "C++は依然としてシステムプログラミングの主要言語ですが、モダンな非同期プログラミングの記述性において他言語に劣後しつつあります。高並列処理を必要とするサーバーサイド開発者にとって、標準規格の方向性とライブラリの断絶は、技術選定に直結する重要な問題です。",
+              "date": "12/01",
+              "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "George Hotz氏、最新AI「Astra 6.2」がプログラミング能力で自身を超えたと評価",
+              "content": "著名エンジニアのGeorge Hotz氏が、Astra 6.2が特定のプログラミングタスクにおいて、自身よりも短く洗練されたコードを書いたことを報告。マイクロコードレベルの最適化において、既存のClaudeやGeminiの他モデルを凌駕する性能を見せたと述べています。",
+              "impact": "トップ層のエンジニアが「AIに追い抜かれた」と認める事象は、エンジニアの役割がコーディングから高レイヤーの設計や検証へとシフトすることを加速させます。開発者にとっては、どのAIがどのタスクに最適かを見極める選定眼がさらに重要になります。",
+              "date": "12/01",
+              "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+              "importance": 5,
+              "novelty": 5,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
               "headline": "Anthropicが理論的暗号解読において重大な進展、耐量子暗号の導入が急務に",
               "content": "Anthropicが理論的暗号解読（cryptanalysis）において大きなブレイクスルーを達成したとの報告があり、同時にCloudflareから耐量子暗号（PQC）の採用状況に関するレポートが公開されました。既存の暗号アルゴリズムの安全性が脅かされる可能性が示唆されています。",
               "impact": "従来のRSAや楕円曲線暗号が将来的に無効化される「Qデー」への懸念が現実味を帯びています。開発者は、ライブラリや通信プロトコルを耐量子アルゴリズム（Kyber等）へ移行する計画を早急に策定する必要があります。",
@@ -1184,6 +1382,61 @@
               "novelty": 3,
               "japan_relevance": 5,
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
+            },
+            {
+              "headline": "DoorDash、精度を維持したままLLM検索コストを98%削減する手法を公開",
+              "content": "DoorDashが大規模言語モデル（LLM）を用いた検索システムにおいて、精度の低下を招かずに運用コストを劇的に削減した事例を発表しました。プロンプトの最適化や効率的なインデックス活用などが鍵となっています。",
+              "impact": "LLMの社会実装において、最大の課題の一つはAPIコストと推論コストです。この事例は、実務においてどのようにLLMをスケーラブルに、かつ経済的に運用するかという具体的な指針を提示しており、SaaSや検索基盤を開発するエンジニアにとって極めて示唆に富みます。",
+              "date": "11/30",
+              "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+              "importance": 4,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "AIエージェントとUIを繋ぐオープンプロトコル「AG-UI」の有用性",
+              "content": "AIエージェントと画面（UI）の間で、ツールの呼び出しや承認待ちといった通信形式を共通化する「AG-UI」プロトコルが注目されています。TanStack AI v1の公開に伴い、安定したクライアント実装が可能になり、エコシステムが形成されつつあります。",
+              "impact": "エージェント開発においてフロントエンドとバックエンドの通信が独自実装になりがちな課題を解決します。標準化されたプロトコルを採用することで、異なるランタイムのエージェントを共通のUIで操作可能になり、開発効率とUIの再利用性が向上します。",
+              "date": "11/30",
+              "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+              "importance": 4,
+              "novelty": 5,
+              "japan_relevance": 5,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "並列AIエージェントにおける共有コンテキストの管理設計パターン",
+              "content": "複数の専門AIエージェントを並列に動作させる際、整合性を保つための設計論。単一の真実（Source of Truth）の維持、条件付き書き込み、結果の統合ルールなど、複雑なワークフローを制御する手法を解説しています。",
+              "impact": "単一のチャットUIを超え、業務プロセスを自動化するマルチエージェントシステムの構築において、並行性と一貫性のトレードオフをどう処理するかというアーキテクチャ上の難問に対する解法を提供します。",
+              "date": "12/01",
+              "url": "https://dev.to/intellibooksai/parallel-agents-shared-context-coordinating-ai-specialists-without-chaos-oao",
+              "importance": 4,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "LibreOfficeの脆弱性：リンクされたコンテンツが許可前にネットワークへアクセス",
+              "content": "CVE-2026-5202およびCVE-2026-63271により、LibreOfficeドキュメント内の外部画像やサウンドなどのリンクが、ユーザーの承認前にロードされたり、ローカルファイルが文書内にコピーされたりするリスクが報告されました。",
+              "impact": "文書編集ソフトを通じたプライバシー侵害やデータ漏洩のリスクを示すセキュリティニュースです。社内ツールとしてLibreOfficeを使用している組織や、外部ファイルの読み込み機能を開発するエンジニアにとって注意喚起となります。",
+              "date": "12/01",
+              "url": "https://dev.to/johnettagaweraks/libreoffice-linked-content-a-document-can-ask-the-network-before-the-user-agrees-pci",
+              "importance": 4,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "形式検証の現実：SolanaのPercolatorにおけるバグバウンティと証明の限界",
+              "content": "数学的に正しさを証明する「形式検証」が、現実のソフトウェア（Solana周辺プロジェクト等）においていかにハッキングされ得るか、証明自体の誤りや検証対象外の脆弱性について論じています。懸賞金がかけられた実例を元にしています。",
+              "impact": "「検証済み」という言葉が安全性を保証しきれないという、高信頼性システム開発における批判的視点を提供します。スマートコントラクトやインフラ層を開発するエンジニアにとって、形式検証の有用性と過信の危険性を学ぶ良い教材です。",
+              "date": "11/30",
+              "url": "https://formalverification.fail/",
+              "importance": 4,
+              "novelty": 3,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
             },
             {
               "headline": "AI機能の運用コストは予測を上回る、実務で役立つ「コストの算術」",
@@ -1329,6 +1582,39 @@
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
             },
             {
+              "headline": "Netflix、低画質メディアをHDRへ変換するAIモデル「GlowNet」を発表",
+              "content": "Netflixは、低フィデリティ（低ビットレートや古い規格）の映像素材を、プロダクション品質のHDR（High Dynamic Range）映像に変換する深層学習ベースの技術「GlowNet」を開発。映像制作のワークフローにおける過去資産の活用を促進します。",
+              "impact": "ストリーミング技術やメディア処理に携わるエンジニアにとって、AIによるアップスケーリングや色深度拡張の最新実用例として重要です。配信インフラ側での自動変換技術の進化を示唆しています。",
+              "date": "11/30",
+              "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+              "importance": 3,
+              "novelty": 4,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "Rustとwgpuを用いた3D Gaussian Splatting（3DGS）学習アルゴリズムの実装解説",
+              "content": "複数の撮影画像から3Dデータを生成する3DGSの学習アルゴリズムを、Rustとwgpuを使用してスクラッチから実装した解説記事。COLMAPデータから学習、PLYファイル出力までを網羅しています。",
+              "impact": "NeRFに代わる高速な3Dレンダリング技術として注目される3DGSの内部構造を理解する上で非常に価値があります。RustとGPU（WebGPU）を組み合わせた高度なグラフィックスプログラミングの実践例として参考になります。",
+              "date": "12/01",
+              "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+              "importance": 3,
+              "novelty": 3,
+              "japan_relevance": 5,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
+              "headline": "AI時代のエンジニア像：フロント/バックの垣根が消え「プロダクトエンジニア」が主流に",
+              "content": "生成AIによるコーディング支援の普及により、コードの細部への指摘よりもUX/UIやプロダクトの価値に対するフィードバックが重視されるようになっている現状を指摘。技術領域の専門性よりも、ユーザー体験をトータルで設計できる能力が求められているとの議論です。",
+              "impact": "日本のスタートアップや開発現場におけるキャリアパスの変化を反映しています。AIを使いこなすことで技術的な実装コストが下がり、その分「何を作るか」というプロダクト思考の重要性が増しているという実務的な示唆です。",
+              "date": "11/30",
+              "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+              "importance": 3,
+              "novelty": 3,
+              "japan_relevance": 5,
+              "fetched_at": "2026-12-01T20:49:57.884126+09:00"
+            },
+            {
               "headline": "CI環境を4回変更して得た教訓：最安のCIが最適とは限らない",
               "content": "AIエージェントが大量のPRを生成する環境において、CIのコストと速度を比較。GitHub Actionsや自前PC、他社サービスなどを試行した結果、単純なPRあたりの単価が最も安い環境を選択しなかった理由（待ち時間のコスト等）を詳述しています。",
               "impact": "AI駆動開発によりPR数が激増する中、エンジニアの生産性を最大化するためのインフラ投資判断において、直接コストだけでなく「開発サイクル全体の経済性」を見る視点を提供します。",
@@ -1376,7 +1662,7 @@
         }
       ],
       "summary": {
-        "content": "トランプ次期政権の動向を見据えた地政学的・経済的再編が加速しています。中東では武力衝突とエネルギー施設の攻撃が常態化し、ホルムズ海峡の緊張が再燃。一方で、AI半導体の輸出規制を巡る実効性の懸念や、民間技術（Starlink等）の軍事転用といった新たな安保リスクが顕在化しています。日本国内においては、日銀の12月利上げ観測が強まる中、相次ぐ大規模な個人情報流出への対策と、グローバルなサプライチェーン変容への対応が喫緊の課題となっています。"
+        "content": "本日の世界情勢は、地政学的リスクの変容とAI技術の軍事・安全保障への浸透が最大の焦点です。中東ではガザ情勢の安定化に向けた国際部隊派遣の動きとネタニヤフ政権の不安定化が並行し、アジアでは北朝鮮の15年ぶり訪中による中朝関係再構築がトランプ次期政権への対抗軸として浮上しています。経済面では、日銀の12月利上げ観測と2027年のインフレ予測が国内市場に緊張感を与える一方、エヌビディアの対中供給実態やStarlinkの兵器転用リスクが、先端技術の輸出管理と安全保障の難しさを露呈させています。日本が注視すべきは、サプライチェーンの再編を強いる対中規制の強化、量子コンピューターによる暗号破壊への備え、そしてAIエージェントがプログラミングや科学探索で人間を凌駕し始める「技術の転換点」への適応です。特にサイバー攻撃の激化と大規模個人情報流出は喫緊の課題であり、技術革新のスピードに法規制と防御策が追いつけるかが問われています。"
       }
     },
     "week": {
@@ -1411,7 +1697,7 @@
     "Unkernel（アンカーネル）": "従来のOS（カーネル）の構造を刷新し、最小限の機能に絞り込むことでセキュリティと実行効率を極大化する概念。次世代のセキュアな計算環境として注目されています。",
     "リアル（通貨）": "イランの法定通貨。経済制裁やインフレの影響で価値が著しく下落しており、市民生活や周辺国との貿易に深刻な影響を与えています。"
   },
-  "updated_at": "2026-12-01 19:28 JST",
+  "updated_at": "2026-12-01 20:49 JST",
   "token_usage": {
     "2026-05": 1444521,
     "2026-05-27": 248362,
@@ -1606,7 +1892,7 @@
     "2026-11-28": 70156,
     "2026-11-29": 69417,
     "2026-11-30": 69786,
-    "2026-12": 63051,
-    "2026-12-01": 63051
+    "2026-12": 100277,
+    "2026-12-01": 100277
   }
 }

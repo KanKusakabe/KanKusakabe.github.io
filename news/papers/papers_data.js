@@ -1,5 +1,5 @@
 window.papersData = {
-  "updated_at": "2026-12-01 19:29 JST",
+  "updated_at": "2026-12-01 20:50 JST",
   "arxiv": [
     {
       "id": "2611.38702",
@@ -1214,7 +1214,22 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2611.34051",
       "arxiv_url": "https://arxiv.org/abs/2611.34051",
       "title_ja": "Stable Gated DeltaNet-2: 再帰状態の不安定性の理解と緩和",
-      "summary_ja": "対称的な消去操作を導入し、長文脈学習時の再帰状態の指数関数的増加を抑え安定化。"
+      "summary_ja": "対称的な消去操作を導入し、長文脈訓練時の指数的な状態増大を防ぐことで安定性を向上。"
+    },
+    {
+      "id": "2611.37432",
+      "title": "Native Scalable Memory Models with Transformers",
+      "abstract": "We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the representation hierarchy. A separate hidden-state width controls memory capacity independently of backbone width and depth, while the retained state remains bounded as the input sequence grows. MeT reveals two complementary scaling trends: increasing memory capacity consistently improves accuracy at a fixed spatial backbone, and larger models deliver further gains at matched memory widths. Studies spanning three model sizes and fifteen capacity configurations demonstrate these gains with compact states and low computational overhead relative to same-size ViTs; per-frame latency remains nearly unchanged during memory scaling. On THUMOS14 and SSv2, MeT-Large outperforms state-of-the-art methods in accuracy, improving mAP and Top-1 accuracy over same-size ViTs by 6.69 and 26.91, respectively, with comparable parameter counts, GFLOPs, and GPU peak. Compared with TRecViT-Large, MeT-Large uses 92.7% less persistent state and provides approximately 3.0times faster causal framewise inference. MeT establishes native visual memory as an independently scalable architectural resource, opening a direct route to stronger visual models. Project page at https://hustvl.github.io/MeT.",
+      "upvotes": 141,
+      "github_stars": 13,
+      "github_repo": "https://github.com/hustvl/MeT",
+      "project_page": "https://hustvl.github.io/MeT",
+      "comments": 2,
+      "org": "HUST Vision Lab",
+      "url": "https://huggingface.co/papers/2611.37432",
+      "arxiv_url": "https://arxiv.org/abs/2611.37432",
+      "title_ja": "Transformerを用いたネイティブでスケーラブルなメモリモデル",
+      "summary_ja": "階層的メモリと独立した状態幅により、容量と計算量を分離して視覚性能を拡張可能。"
     },
     {
       "id": "2611.34232",
@@ -1228,23 +1243,8 @@ window.papersData = {
       "org": "Touchstone AI",
       "url": "https://huggingface.co/papers/2611.34232",
       "arxiv_url": "https://arxiv.org/abs/2611.34232",
-      "title_ja": "OS-Omni: 複数プラットフォームにまたがる長期ワークフローのベンチマーク",
-      "summary_ja": "Web、Windows、Android等を含むクロスプラットフォームでのエージェント性能を評価。"
-    },
-    {
-      "id": "2611.37432",
-      "title": "Native Scalable Memory Models with Transformers",
-      "abstract": "We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states updated from spatial features and returned through residual readouts, making persistent context an intrinsic part of the representation hierarchy. A separate hidden-state width controls memory capacity independently of backbone width and depth, while the retained state remains bounded as the input sequence grows. MeT reveals two complementary scaling trends: increasing memory capacity consistently improves accuracy at a fixed spatial backbone, and larger models deliver further gains at matched memory widths. Studies spanning three model sizes and fifteen capacity configurations demonstrate these gains with compact states and low computational overhead relative to same-size ViTs; per-frame latency remains nearly unchanged during memory scaling. On THUMOS14 and SSv2, MeT-Large outperforms state-of-the-art methods in accuracy, improving mAP and Top-1 accuracy over same-size ViTs by 6.69 and 26.91, respectively, with comparable parameter counts, GFLOPs, and GPU peak. Compared with TRecViT-Large, MeT-Large uses 92.7% less persistent state and provides approximately 3.0times faster causal framewise inference. MeT establishes native visual memory as an independently scalable architectural resource, opening a direct route to stronger visual models. Project page at https://hustvl.github.io/MeT.",
-      "upvotes": 118,
-      "github_stars": 13,
-      "github_repo": "https://github.com/hustvl/MeT",
-      "project_page": "https://hustvl.github.io/MeT",
-      "comments": 2,
-      "org": "HUST Vision Lab",
-      "url": "https://huggingface.co/papers/2611.37432",
-      "arxiv_url": "https://arxiv.org/abs/2611.37432",
-      "title_ja": "Transformersを用いたネイティブでスケーラブルなメモリモデル",
-      "summary_ja": "独自の隠れ状態幅でメモリ容量を制御し、一定の計算量で視覚的文脈を保持・拡張可能。"
+      "title_ja": "OS-Omni: プラットフォームを跨ぐ長期間ワークフローの汎用コンピュータ操作エージェント評価",
+      "summary_ja": "Windows、iOS、Web等の複数OSを跨ぐ複雑な連続タスクを評価する実環境ベンチマーク。"
     },
     {
       "id": "2611.35081",
@@ -1258,8 +1258,8 @@ window.papersData = {
       "org": "HorizonRobotics",
       "url": "https://huggingface.co/papers/2611.35081",
       "arxiv_url": "https://arxiv.org/abs/2611.35081",
-      "title_ja": "EponaX: 実世界でのWorld-Actionモデルの学習とデプロイの手法",
-      "summary_ja": "多眼視覚情報を圧縮し、構造化ナビゲーションと統合して実車での行動決定を実現。"
+      "title_ja": "EponaX: 現実世界におけるWorld-Actionモデルの訓練と展開のレシピ",
+      "summary_ja": "全方位の視覚情報と構造化ナビを統合し、実車両で動作する効率的な自動運転モデルを実現。"
     },
     {
       "id": "2611.30634",
@@ -1273,8 +1273,8 @@ window.papersData = {
       "org": "",
       "url": "https://huggingface.co/papers/2611.30634",
       "arxiv_url": "https://arxiv.org/abs/2611.30634",
-      "title_ja": "Loom AttentionによるTransformerの再配線可能な回路",
-      "summary_ja": "垂直方向の注意機構を用いて回路を動的に再配線し、計算効率と表現力を両立。"
+      "title_ja": "Loom AttentionによるTransformerの配線変更可能な回路",
+      "summary_ja": "縦方向のアテンションで回路を動的に再配線し、制御と内容を分けた効率的な二重流を構築。"
     },
     {
       "id": "2611.24578",
@@ -1288,8 +1288,23 @@ window.papersData = {
       "org": "Chinese University of Hong Kong, Shenzhen",
       "url": "https://huggingface.co/papers/2611.24578",
       "arxiv_url": "https://arxiv.org/abs/2611.24578",
-      "title_ja": "BaseRSI: 学習不要な内部化による基盤視覚言語モデルの再帰的自己改善",
-      "summary_ja": "モデル自身の応答を学習不要な編集で重みに反映し、プロンプト等の外部補助を内部化。"
+      "title_ja": "BaseRSI: 訓練不要な外部機能の内面化によるベース視覚言語モデルの再帰的自己改善",
+      "summary_ja": "モデルが自身の出力を通じて、プロンプトやツールの機能を自身の重みに直接書き込み改善。"
+    },
+    {
+      "id": "2611.28878",
+      "title": "Eidetic Code World Model",
+      "abstract": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To balance stable incremental fusion with consistent readout, Paintress separates writing from reading: newly emitted frames update a persistent raw Gaussian map under confidence-gated selection, whereas a cloned reader copy is globally refined against the observation archive and rendered with coverage masks to condition generation. We also introduce Expedition-33, a benchmark for generated-appearance retention across 11 static scenes, five route families, and 15, 30, and 60 s target absences (165 settings per system). Excluded from the opening image, targets are synthesized during a shared prefix and scored against each system's own first visit at matched return cameras. Across ten systems (1,650 videos), Paintress achieves 0.1220 ROI-LPIPS, 0.0613 MAE, and 52.12% detail retention (vs. 0.2731, 0.1401, and 10.91% for CWM), with lower discrepancy at 60 s (0.1630) than CWM, AgentGarten, and Lyra 2.0 achieve at 15 s.",
+      "upvotes": 90,
+      "github_stars": 1,
+      "github_repo": "https://github.com/Gabrielinger/Eidetic-Code-World-Model",
+      "project_page": "https://gabrielinger.github.io/Eidetic-Code-World-Model/",
+      "comments": 2,
+      "org": "Chinese Academic of Science Institute of Automation",
+      "url": "https://huggingface.co/papers/2611.28878",
+      "arxiv_url": "https://arxiv.org/abs/2611.28878",
+      "title_ja": "記憶を伴うコード世界モデル",
+      "summary_ja": "実行可能なコードと3Dガウス表現を組み合わせ、カメラ外の場所も一貫して保持する世界モデル。"
     },
     {
       "id": "2611.34575",
@@ -1304,7 +1319,7 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2611.34575",
       "arxiv_url": "https://arxiv.org/abs/2611.34575",
       "title_ja": "Sage-Med: 医療マルチモーダル知能のスケーリング",
-      "summary_ja": "322.7Mの記録から精査したデータで学習し、医療分野の視覚理解と推論能力を向上。"
+      "summary_ja": "大規模な医療データ選別により、汎用モデルを超える医療認識能力を持つ35Bモデルを構築。"
     },
     {
       "id": "2611.34923",
@@ -1319,7 +1334,22 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2611.34923",
       "arxiv_url": "https://arxiv.org/abs/2611.34923",
       "title_ja": "Mixture-of-Loops Transformer",
-      "summary_ja": "KVキャッシュをメモリとして再利用し、層の共有による効率性と表現力の限界を打破。"
+      "summary_ja": "KVキャッシュをメモリとして再利用し、層のループによる表現力向上と効率性を両立。"
+    },
+    {
+      "id": "2611.34821",
+      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "abstract": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.",
+      "upvotes": 81,
+      "github_stars": 175,
+      "github_repo": "https://github.com/datamllab/LoopTitan",
+      "project_page": "https://datamllab.github.io/LoopTitan/",
+      "comments": 1,
+      "org": "Shanghai AI Laboratory",
+      "url": "https://huggingface.co/papers/2611.34821",
+      "arxiv_url": "https://arxiv.org/abs/2611.34821",
+      "title_ja": "LoopTitan: パラメータの再訪はMixture-of-Expertsに何をもたらすか？",
+      "summary_ja": "パラメータのループ利用は、深さと専門家数のトレードオフの自由度を増やす以上の利点はない。"
     },
     {
       "id": "2611.30844",
@@ -1333,23 +1363,8 @@ window.papersData = {
       "org": "",
       "url": "https://huggingface.co/papers/2611.30844",
       "arxiv_url": "https://arxiv.org/abs/2611.30844",
-      "title_ja": "DyLoMo-DiT: 動的ループ型混合専門家拡散Transformer",
-      "summary_ja": "重み共有ループとMoEを組み合わせ、パラメータを増やさずにモデルの深さを拡張。"
-    },
-    {
-      "id": "2611.34821",
-      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-      "abstract": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.",
-      "upvotes": 77,
-      "github_stars": 149,
-      "github_repo": "https://github.com/datamllab/LoopTitan",
-      "project_page": "https://datamllab.github.io/LoopTitan/",
-      "comments": 1,
-      "org": "Shanghai AI Laboratory",
-      "url": "https://huggingface.co/papers/2611.34821",
-      "arxiv_url": "https://arxiv.org/abs/2611.34821",
-      "title_ja": "LoopTitan: パラメータの再訪問は混合専門家モデルに何をもたらすか？",
-      "summary_ja": "パラメータ再利用の効果を検証し、それが専門家数と深さのトレードオフに過ぎないと指摘。"
+      "title_ja": "DyLoMo-DiT: 動的ループ型Mixture-of-Experts拡散Transformer",
+      "summary_ja": "重み共有ループとMoEを組み合わせ、パラメータ数を増やさずに拡散モデルを深層化。"
     },
     {
       "id": "2611.34813",
@@ -1363,29 +1378,14 @@ window.papersData = {
       "org": "Carnegie Mellon University",
       "url": "https://huggingface.co/papers/2611.34813",
       "arxiv_url": "https://arxiv.org/abs/2611.34813",
-      "title_ja": "コードによる視覚解決: コーディングエージェントはビデオモデルより強力な視覚推論者か",
-      "summary_ja": "ピクセル生成ではなくコード実行で視覚推論を行う方が、正確で信頼性が高いことを実証。"
-    },
-    {
-      "id": "2611.28878",
-      "title": "Eidetic Code World Model",
-      "abstract": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To balance stable incremental fusion with consistent readout, Paintress separates writing from reading: newly emitted frames update a persistent raw Gaussian map under confidence-gated selection, whereas a cloned reader copy is globally refined against the observation archive and rendered with coverage masks to condition generation. We also introduce Expedition-33, a benchmark for generated-appearance retention across 11 static scenes, five route families, and 15, 30, and 60 s target absences (165 settings per system). Excluded from the opening image, targets are synthesized during a shared prefix and scored against each system's own first visit at matched return cameras. Across ten systems (1,650 videos), Paintress achieves 0.1220 ROI-LPIPS, 0.0613 MAE, and 52.12% detail retention (vs. 0.2731, 0.1401, and 10.91% for CWM), with lower discrepancy at 60 s (0.1630) than CWM, AgentGarten, and Lyra 2.0 achieve at 15 s.",
-      "upvotes": 75,
-      "github_stars": 1,
-      "github_repo": "https://github.com/Gabrielinger/Eidetic-Code-World-Model",
-      "project_page": "https://gabrielinger.github.io/Eidetic-Code-World-Model/",
-      "comments": 2,
-      "org": "Chinese Academic of Science Institute of Automation",
-      "url": "https://huggingface.co/papers/2611.28878",
-      "arxiv_url": "https://arxiv.org/abs/2611.28878",
-      "title_ja": "Eidetic Code World Model",
-      "summary_ja": "幾何学的プロキシと3D Gaussianメモリを統合し、一貫性のある3D世界生成を実現。"
+      "title_ja": "コードで視覚問題を解く：コーディングエージェントはビデオモデルより強力な視覚推論者である",
+      "summary_ja": "動画生成による推論よりも、コードを生成しプログラムで描画する方が視覚推論の信頼性が高い。"
     },
     {
       "id": "2611.31205",
       "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
       "abstract": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of persistent agents. Each member reasons and acts for a configurable control group, such as an arm with its gripper or the torso and chassis, enabling asynchronous reasoning and execution. However, different robot components often have physical dependencies that require coordination. To address this challenge, ACAP introduces a hyper-agent that assigns tasks, coordinates dependencies, and dynamically allocates control between the lead and member agents. This allows independent work to progress concurrently while supporting tightly coupled manipulation when necessary. Across 72 real-world rollouts covering 25 task/platform settings, ACAP reduces task-balanced time cost by 28.2% compared with a single-agent Direct Policy, with improvements across Fully Parallel, Parallel-Sequential, and Collaborative tasks. Across all eight Collaborative settings, ACAP also achieves lower mean time cost than Fixed Delegation, where only member agents can control their assigned groups. An additional 90-rollout study shows lower mean 30-minute-capped time cost than Direct on all six tasks. We further demonstrate mobile manipulation using the same member interface for chassis and torso control. We present the framework and a real-world rollout dataset containing observations, generated programs, actions, and feedback to support research on how coding agents reason and act in the physical world.",
-      "upvotes": 69,
+      "upvotes": 70,
       "github_stars": 0,
       "github_repo": "",
       "project_page": "https://projects.zxhezexin.com/acap",
@@ -1394,7 +1394,7 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2611.31205",
       "arxiv_url": "https://arxiv.org/abs/2611.31205",
       "title_ja": "ACAP: 効率的なロボット制御のための非同期コーディングエージェント",
-      "summary_ja": "ロボットの各部位を独立したエージェントが制御し、非同期かつ協調的な動作を可能にする。"
+      "summary_ja": "ロボットの各部位を独立したエージェントが制御し、上位エージェントがそれらを協調させる。"
     },
     {
       "id": "2611.25403",
@@ -1409,7 +1409,7 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2611.25403",
       "arxiv_url": "https://arxiv.org/abs/2611.25403",
       "title_ja": "Antom 3-in-1 Transformer: 決済基盤モデル",
-      "summary_ja": "系列、表、グラフ情報を統合した7Bモデルで、決済リスク検知の精度を大幅に向上。"
+      "summary_ja": "系列、表、グラフを統合した7Bモデルで、少ないラベルでも決済リスク検知精度を大幅向上。"
     },
     {
       "id": "2611.28947",
@@ -1423,8 +1423,8 @@ window.papersData = {
       "org": "",
       "url": "https://huggingface.co/papers/2611.28947",
       "arxiv_url": "https://arxiv.org/abs/2611.28947",
-      "title_ja": "Don't Sleep, Keep Watch: コンピュータ利用エージェントのための能動的知覚",
-      "summary_ja": "動的な画面変化を連続的に捉える枠組みで、VLMの推論遅延による知覚の乖離を解消。"
+      "title_ja": "Don't Sleep, Keep Watch: コンピュータ操作エージェントのための先読み知覚",
+      "summary_ja": "推論遅延による情報の陳腐化を防ぎ、リアルタイムで変化する画面を連続的に認識する枠組み。"
     },
     {
       "id": "2611.32884",
@@ -1438,8 +1438,23 @@ window.papersData = {
       "org": "Nanyang Technological University",
       "url": "https://huggingface.co/papers/2611.32884",
       "arxiv_url": "https://arxiv.org/abs/2611.32884",
-      "title_ja": "怠惰なエージェントは信念に反して答える: 検証可能な信念を用いた強化学習",
-      "summary_ja": "根拠不足での早すぎる回答を「怠惰」と定義し、事後確率に基づき証拠収集を促す学習法。"
+      "title_ja": "怠惰なエージェントは信念に反して答える：検証可能な信念を用いた強化学習による改善",
+      "summary_ja": "証拠が不十分なまま回答する「怠惰」を、信念の確信度に応じた報酬により抑制する学習法。"
+    },
+    {
+      "id": "2611.36464",
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "abstract": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.",
+      "upvotes": 62,
+      "github_stars": 3,
+      "github_repo": "https://github.com/NJU-LINK/EmbodiedExploreGym",
+      "project_page": "https://nju-link.github.io/EmbodiedExploreGym.github.io/",
+      "comments": 2,
+      "org": "NJU-LINK Lab",
+      "url": "https://huggingface.co/papers/2611.36464",
+      "arxiv_url": "https://arxiv.org/abs/2611.36464",
+      "title_ja": "EmbodiedExploreGym: 探索・相互作用・メモリを通じた身体化タスクの遂行",
+      "summary_ja": "3D環境での探索から判断までを評価する、身体化AIのための構成可能なベンチマーク。"
     },
     {
       "id": "2611.31619",
@@ -1453,8 +1468,8 @@ window.papersData = {
       "org": "",
       "url": "https://huggingface.co/papers/2611.31619",
       "arxiv_url": "https://arxiv.org/abs/2611.31619",
-      "title_ja": "予測リーダーボードが確立できるもの: ゼロショット時系列モデルの解像度報告",
-      "summary_ja": "時系列モデル評価の精度（解像度）を算出するツールを導入し、既存評価の限界を可視化。"
+      "title_ja": "予測リーダーボードが確立できるもの：ゼロショット時系列モデルの解像度報告",
+      "summary_ja": "時系列予測モデルの順位付けの精度を測定するツールを導入し、既存ボードの識別能力を分析。"
     },
     {
       "id": "2611.36088",
@@ -1468,53 +1483,38 @@ window.papersData = {
       "org": "NJU-LINK Lab",
       "url": "https://huggingface.co/papers/2611.36088",
       "arxiv_url": "https://arxiv.org/abs/2611.36088",
-      "title_ja": "LongWM-Bench: 長期対話における永続的かつナビゲート可能な世界のベンチマーク",
-      "summary_ja": "長時間（60-180秒）の操作や場所の再訪を通じ、インタラクティブ世界モデルを評価。"
-    },
-    {
-      "id": "2611.36464",
-      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-      "abstract": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information acquisition, and subsequent decisions through a common execution interface. We introduce EmbodiedExploreGym, a configurable 3D interactive environment built on UnrealZoo for constructing and evaluating embodied tasks. The Gym provides first-person observations and a unified tool interface that handles spatial computation and path execution, so evaluation can focus on task planning. Within this environment, we construct EmbodiedExploreBench, comprising 307 validated tasks covering 12 task types in 11 indoor and outdoor scenes. Evaluation of 12 MLLMs on this benchmark measures sustained task execution, with the strongest model, Gemini-4-Argon, completing 67.43% of tasks. Long-term memory distinguishes model performance, and the rankings by subtask completion and overall task success reveal the importance of coordinating execution across task stages. These findings identify priorities for developing embodied agents powered by MLLMs that can reliably plan and complete these tasks.",
-      "upvotes": 60,
-      "github_stars": 3,
-      "github_repo": "https://github.com/NJU-LINK/EmbodiedExploreGym",
-      "project_page": "https://nju-link.github.io/EmbodiedExploreGym.github.io/",
-      "comments": 1,
-      "org": "NJU-LINK Lab",
-      "url": "https://huggingface.co/papers/2611.36464",
-      "arxiv_url": "https://arxiv.org/abs/2611.36464",
-      "title_ja": "EmbodiedExploreGym: 探索・対話・メモリを通じた身体的タスクの完遂",
-      "summary_ja": "3D環境での探索から意思決定までを一貫して評価できる、構成可能なタスク環境を提供。"
+      "title_ja": "LongWM-Bench: 長期間の相互作用における持続的でナビゲート可能な世界のベンチマーク",
+      "summary_ja": "最大180秒の長期操作において、世界モデルの視覚的一貫性や再訪時の記憶保持を評価。"
     },
     {
       "id": "2611.34237",
       "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
       "abstract": "Code-driven video generation asks a coding agent to write and run rendering programs. This gives exact control over typography, data visualizations, synchronized audio, and multi-shot scenes, and it leaves an editable project behind. A program that exits cleanly can still render overlapping labels, a camera aimed away from its subject, broken object interactions, or narration that drifts out of sync, and none of these raise a runtime error. Feeding rendered frames and audio back into the coding session bloats its long-horizon context, while critiquing only the finished full-resolution render turns early design mistakes into costly rewrites. We introduce VibeVideoAgent, a training-free framework that lets coding agents inspect their drafts throughout production. Multimodal perception runs in short-lived contexts kept apart from the coder and returns compact, grounded Findings. Seven primitives operate on a unified multi-clock representation of assets and drafts: they explore media from coarse to fine, verify quoted requirements with evidence from every required modality, compare a draft with a reference or an earlier revision on separate clocks, and measure stream signals locally. A lightweight staged protocol has the agent test its riskiest decision on a minimal preview first. On all 239 VibeVideoBench tasks, with matched agent runtimes and a fixed perception model, VibeVideoAgent improves holistic audiovisual quality (L3) for Claude Opus 5.5 (4.03 -> 4.43, while L2 rubric compliance rises from 98.87% to 99.35%), GPT-6 Astra (4.03 -> 4.27), and Claude Sonnet 5.5 (3.97 -> 4.10), with the largest gains in audio-visual synchronization (up to +0.56). Controlled ablations show that each component contributes, and trajectory audits show that the granularity of code edits governs the trade-off between rubric adherence and perceptual quality.",
       "upvotes": 60,
-      "github_stars": 18,
+      "github_stars": 19,
       "github_repo": "https://github.com/Kling-Keye/VibeVideoAgent",
       "project_page": "",
       "comments": 5,
       "org": "Kling-Keye",
       "url": "https://huggingface.co/papers/2611.34237",
       "arxiv_url": "https://arxiv.org/abs/2611.34237",
-      "title_ja": "VibeVideoAgent: コード駆動型ビデオ生成の知覚ループの閉鎖",
-      "summary_ja": "レンダリング結果をフィードバックし、視覚・音声の不整合を修正する学習不要な手法。"
+      "title_ja": "VibeVideoAgent: コード駆動型ビデオ生成の知覚ループを閉じる",
+      "summary_ja": "描画コードの実行結果を視覚的に自己批判し、実行時エラーにならない描画ミスを自動修正。"
     },
     {
       "id": "2611.38006",
       "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
       "abstract": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to generalist agents under one rule: the image reaches only the model's vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images and scored against hidden ground truth. The suite comprises 54 tasks in eight families: detecting edges and restoring strokes; grouping pixels into parts and instances; separating surfaces, reflectance, and illumination; inferring occluded structure; estimating motion and cross-frame correspondence; restoring warped or degraded images; parsing layouts and graphics; and extracting structures from scientific imagery. Each task is scored by two to five checkpoints with fixed task-specific weights that prioritize the defining pixel geometry of dense outputs. Across ten high-effort multimodal models, Gemini 4 Argon leads with 65.2/100, followed by Claude Opus 5.5 and GPT-6.1 Sol at 60.2. Every model earns 14.0--36.4 points more coarse- than pixel-level credit within the same tasks, so recognition remains substantially easier than pixel delineation.",
-      "upvotes": 56,
+      "upvotes": 58,
       "github_stars": 6,
       "github_repo": "https://github.com/OceanMind-Lab/MarrBench",
       "project_page": "https://ocean-mind-lab.github.io/projects/marrbench/",
-      "comments": 3,
+      "comments": 4,
       "org": "HKUST",
       "url": "https://huggingface.co/papers/2611.38006",
       "arxiv_url": "https://arxiv.org/abs/2611.38006",
-      "title_ja": "MarrBench: マルチモーダルエージェントは古典的な視覚タスクを解決できるか？",
-      "summary_ja": "エージェント自身の知覚で描画プログラムを書かせ、エッジ検出等の基礎視覚能力を評価。"
+      "title_ja": "MarrBench: マルチモーダルエージェントは古典的視覚タスクを解けるか？",
+      "summary_ja": "エッジ検出等の古典的視覚問題を、ツールに頼らずエージェント自身の知覚とコードで解く評価。"
     },
     {
       "id": "2611.30962",
@@ -1528,23 +1528,38 @@ window.papersData = {
       "org": "Tongyi-MAI",
       "url": "https://huggingface.co/papers/2611.30962",
       "arxiv_url": "https://arxiv.org/abs/2611.30962",
-      "title_ja": "コンピュータ利用エージェントのための自己進化型評価環境",
-      "summary_ja": "エージェントの能力に合わせてタスクと検証器を共進化させ、評価の飽和を防ぐ仕組み。"
+      "title_ja": "コンピュータ操作エージェントのための自己進化型評価環境",
+      "summary_ja": "エージェントの能力に合わせて、タスク難易度や検証コードを自動で進化させる評価システム。"
     },
     {
       "id": "2611.38132",
       "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
       "abstract": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition through a skill-search meta-skill. Agents use the meta-skill to autonomously formulate queries for the current step, inspect candidate skills, load suitable ones, and search again as new needs arise. Training a skill search model for this paradigm requires data that capture both what agents search for during execution and which skills help them make progress. To obtain these data, we develop a skill-grounded synthesis pipeline that produces nearly 100K executable tasks and collect trajectories from agents performing them. From these trajectories, we extract search queries and derive supervision based on skill relevance, adoption, and utility to train our skill searcher with a masked contrastive objective. We further construct complementary benchmarks for offline skill search and end-to-end task execution. Extensive experiments demonstrate that Skill-Venus improves skill search performance over corresponding base models. Notably, across three agent models, Skill-Venus improves average end-to-end task scores by 6.3% while reducing skill search calls by 26.4%, demonstrating the value of skill search aligned with agents' evolving capability needs.",
-      "upvotes": 51,
+      "upvotes": 52,
       "github_stars": 5,
       "github_repo": "https://github.com/inclusionAI/Skill-Venus",
       "project_page": "https://huggingface.co/collections/inclusionAI/skill-venus",
-      "comments": 2,
+      "comments": 3,
       "org": "inclusionAI",
       "url": "https://huggingface.co/papers/2611.38132",
       "arxiv_url": "https://arxiv.org/abs/2611.38132",
-      "title_ja": "Skill-Venus: エージェント志向のスキル検索に向けて",
-      "summary_ja": "タスク実行中に生じる新たな能力需要に基づき、最適なスキルを自律的に検索・取得。"
+      "title_ja": "Skill-Venus: エージェント指向のスキル検索に向けて",
+      "summary_ja": "タスク実行中に生じる新たな能力需要に応じ、エージェントが自律的にスキルを検索・導入。"
+    },
+    {
+      "id": "2611.40972",
+      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "abstract": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuously monitor a causal driving video stream and issue a calibrated alert when a user-specified condition is met. Existing driving benchmarks mainly assess reactive understanding, while recent streaming video benchmarks are developed largely outside the driving domain. To this end, we introduce DriveStreamBench, a driving and streaming video benchmark that organizes this capability spectrum into four cognitive levels constructed from a shared pool of driving events, to support level-wise capability profiling and gated evaluation. We evaluate various vision-language models along with DriveStream-SFT, a supervised reference baseline trained on the benchmark's training split, under a unified streaming protocol. DriveStreamBench tests a basic but necessary capability, and all evaluated models fall short of it; current vision-language models are not yet ready for user-conditioned alerting in driving. Resources are available at https://github.com/AMAP-ML/DriveStreamBench and https://github.com/AMAP-ML/DriveStreamBench/releases.",
+      "upvotes": 50,
+      "github_stars": 23,
+      "github_repo": "https://github.com/AMAP-ML/DriveStreamBench",
+      "project_page": "",
+      "comments": 1,
+      "org": "AMAP-ML",
+      "url": "https://huggingface.co/papers/2611.40972",
+      "arxiv_url": "https://arxiv.org/abs/2611.40972",
+      "title_ja": "DriveStreamBench: ストリーミング運転動画における条件付き監視と通知の評価",
+      "summary_ja": "運転映像をリアルタイム監視し、ユーザー指定の条件に合致した際に警告を出す能力を評価。"
     },
     {
       "id": "2611.37375",
@@ -1559,7 +1574,7 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2611.37375",
       "arxiv_url": "https://arxiv.org/abs/2611.37375",
       "title_ja": "LightDecision-1: オープンボキャブラリな確率的マルチモーダル意思決定モデル",
-      "summary_ja": "任意の選択肢に対する確率分布を1パスで生成し、高速かつ柔軟な意思決定を実現。"
+      "summary_ja": "一度の推論で多様な選択肢に対する確率分布を出力し、高速で柔軟な意思決定を可能にする。"
     },
     {
       "id": "2611.32172",
@@ -1573,8 +1588,8 @@ window.papersData = {
       "org": "MediaStorm Tech",
       "url": "https://huggingface.co/papers/2611.32172",
       "arxiv_url": "https://arxiv.org/abs/2611.32172",
-      "title_ja": "MediaStormBench-CameraLog: マルチモーダルモデルはカメラのLogカーブを特定できるか？",
-      "summary_ja": "映像制作の実務に基づく、メタデータのない素材からLog特性を識別する能力を評価。"
+      "title_ja": "MediaStormBench-CameraLog: マルチモーダルモデルはカメラのLogカーブを識別できるか？",
+      "summary_ja": "メタデータの消失した映像から、正しい色補正に必要なカメラ固有のLog曲線を推定するタスク。"
     },
     {
       "id": "2611.34941",
@@ -1589,13 +1604,13 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2611.34941",
       "arxiv_url": "https://arxiv.org/abs/2611.34941",
       "title_ja": "動画なしで動画編集機能を向上・拡張する",
-      "summary_ja": "静止画編集モデルを動画編集のガイド役として活用し、動画データなしで機能を転移。"
+      "summary_ja": "既存の画像編集モデルの知識を利用し、追加の動画データなしで動画編集性能を強化。"
     },
     {
       "id": "2611.41909",
       "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
       "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
-      "upvotes": 45,
+      "upvotes": 47,
       "github_stars": 2,
       "github_repo": "https://github.com/KlingAIResearch/Semantic-Forcing",
       "project_page": "https://hjrphoebus.github.io/Semantic-Forcing/",
@@ -1603,8 +1618,8 @@ window.papersData = {
       "org": "KlingAI Research",
       "url": "https://huggingface.co/papers/2611.41909",
       "arxiv_url": "https://arxiv.org/abs/2611.41909",
-      "title_ja": "Semantic Forcing: ストリーミング対話型ビデオ生成のための意味進化の展開",
-      "summary_ja": "言語モデルが視覚意味トークンを予測し、指示に応じた一貫性のある動画を逐次生成。"
+      "title_ja": "Semantic Forcing: インタラクティブ動画生成のための意味論的進化の展開",
+      "summary_ja": "高レベルな意味予測と動画合成を統合し、指示に基づいた一貫性のある長尺動画生成を実現。"
     },
     {
       "id": "2611.33144",
@@ -1618,8 +1633,8 @@ window.papersData = {
       "org": "DAGroup-PKU",
       "url": "https://huggingface.co/papers/2611.33144",
       "arxiv_url": "https://arxiv.org/abs/2611.33144",
-      "title_ja": "PyRUA-Dex: コーディングエージェントによる器用な両手操作のプログラム政策学習",
-      "summary_ja": "デモ動画不要で、エージェントの自律探索により複雑な操作コードを段階的に構築・最適化。"
+      "title_ja": "PyRUA-Dex: コーディングエージェントを用いた巧緻な双腕操作のためのプログラム的ポリシー学習",
+      "summary_ja": "人間のデモなしで、エージェントが自ら探索・蒸留することで複雑な両手操作プログラムを構築。"
     },
     {
       "id": "2611.28649",
@@ -1633,34 +1648,37 @@ window.papersData = {
       "org": "Nanyang Technological University",
       "url": "https://huggingface.co/papers/2611.28649",
       "arxiv_url": "https://arxiv.org/abs/2611.28649",
-      "title_ja": "S-Mind: 空間知能のための多視点幾何学の内在化",
-      "summary_ja": "空間トークンを介して3Dシーンを内部に融合・保持し、自由な視点変換や推論を可能にする。"
-    },
-    {
-      "id": "2611.34703",
-      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
-      "abstract": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillation stage. Despite its appeal, scaling MixRL poses significant challenges in achieving stable and efficient mixed-task learning, effectively allocating rollout compute, and supporting continual domain expansion. To address these challenges, we propose Maco-RL, an approach that effectively scales MixRL. Specifically, Maco-RL employs a quota-based scheduler for asynchronous rollouts across multiple task domains, thereby stabilizing training by balancing gradient contributions and mitigating off-policy effects. Along an orthogonal axis, Maco-RL further introduces Tri-Buffer Sampling (TBS) to allocate compute among samples with varying levels of mastery, promoting sustained frontier exploration while preserving acquired capabilities. Experiments on five benchmarks show Maco-RL raises Qwen3.5-27B's overall score from 43.6 to 54.2 and then to 60.1 with continual expansion, reaching the frontier held by Qwen3.8-27B, which is further pushed outward by +5.7. Maco-RL also outperforms single-task RL with less compute for policy updates. These results support MixRL as a practical and compute-efficient post-training approach with substantial potential to strengthen general agent capabilities.",
-      "upvotes": 41,
-      "github_stars": 14,
-      "github_repo": "https://github.com/LiberCoders/Maco-RL",
-      "project_page": "https://libercoders.github.io/Maco-RL/",
-      "comments": 2,
-      "org": "",
-      "url": "https://huggingface.co/papers/2611.34703",
-      "arxiv_url": "https://arxiv.org/abs/2611.34703",
-      "title_ja": "Maco-RL: 混合タスク強化学習によるエージェント能力の拡張",
-      "summary_ja": "複数ドメインを同時に学習する際の勾配バランスを最適化し、安定した能力拡張を実現。"
+      "title_ja": "S-Mind: 空間知能のための多視点幾何学の内面化",
+      "summary_ja": "空間トークンを導入し、複数視点を統合した3Dシーンの把握や視点変換をモデル内で可能にする。"
     }
   ],
   "labs": [
+    {
+      "lab": "AlphaSignal",
+      "title": "Open-Source Cook Skill Lets Claude Code Build 4K Scenes Autonomously",
+      "summary": "A new agent skill called Cook runs long autonomous loops that iterate on visual builds until they match reference images, calibrated by rubrics and critics. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/repo/open-source-cook-skill-lets-claude-code-build-4k-scenes-autonomously?utm_source=rss&utm_medium=feed",
+      "published": "2026-12-01T19:29:58+09:00",
+      "title_ja": "Claude向けオープンソースCook Skill：4Kシーンの自律構築",
+      "summary_ja": "参照画像と一致するまで自律的に修正を繰り返すエージェント用スキルが登場。"
+    },
+    {
+      "lab": "AlphaSignal",
+      "title": "Tencent's HyBioBench Forces AI Agents to Complete Real Life-Science Projects",
+      "summary": "Tencent's new benchmark drops 19 lab-authored biology projects on agents, measuring pass rates against expert thresholds plus the API bill to get there. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/news/tencent-s-hybiobench-forces-ai-agents-to-complete-real-life-science-projects?utm_source=rss&utm_medium=feed",
+      "published": "2026-12-01T18:35:58+09:00",
+      "title_ja": "TencentのHyBioBench：AIエージェントによる生命科学プロジェクト完遂",
+      "summary_ja": "実世界の難解な生物学プロジェクトを用い、専門家の基準やコストで能力を測定する。"
+    },
     {
       "lab": "AlphaSignal",
       "title": "OmniVTA Gives Robots a 60 Hz Reflex to Feel and Fix Contact Errors",
       "summary": "A 21,879-trajectory visuo-tactile dataset and a slow-fast world model that lets a robot feel its way through wiping, peeling, and assembly Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
       "url": "https://alphasignal.ai/paper/omnivta-gives-robots-a-60-hz-reflex-to-feel-and-fix-contact-errors?utm_source=rss&utm_medium=feed",
       "published": "2026-12-01T13:28:56+09:00",
-      "title_ja": "OmniVTA：ロボットに60Hzの反射神経を与える視覚・触覚モデル",
-      "summary_ja": "大規模な視覚・触覚データセットと世界モデルにより、ロボットが接触エラーを感じ取り、拭き取りや組み立てを修正可能にする。"
+      "title_ja": "OmniVTA：ロボットに60Hzの接触感知・修正反射を付与",
+      "summary_ja": "視覚・触覚データセットを活用し、拭き取りや組立時の接触エラーを検知・修正可能に。"
     },
     {
       "lab": "AlphaSignal",
@@ -1668,8 +1686,8 @@ window.papersData = {
       "summary": "A clean-room Rust rewrite of NVIDIA's Linux kernel driver removes software locks on P2P, NVENC, vGPU, and unlocks V100 HBM2 clocks. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
       "url": "https://alphasignal.ai/repo/open-source-nvdriver-pushes-nvidia-s-v100-past-1-tb-s-in-rust?utm_source=rss&utm_medium=feed",
       "published": "2026-12-01T12:28:21+09:00",
-      "title_ja": "Rust製のオープンソースnvdriver、NVIDIA V100で1TB/s超を実現",
-      "summary_ja": "Rustでの書き換えによりP2P等の制限を解除し、V100のHBM2クロックを解放して性能を最大限に引き出す。"
+      "title_ja": "Rustによるオープンソースnvdriver：NVIDIA V100を1 TB/s超に加速",
+      "summary_ja": "カーネルドライバをRustで再構築し、制限解除によりV100の性能を最大限引き出す。"
     },
     {
       "lab": "AlphaSignal",
@@ -1678,7 +1696,7 @@ window.papersData = {
       "url": "https://alphasignal.ai/news/baidu-s-unlimited-svg-turns-any-image-into-editable-vector-code?utm_source=rss&utm_medium=feed",
       "published": "2026-12-01T11:43:44+09:00",
       "title_ja": "BaiduのUnlimited SVG：あらゆる画像を編集可能なベクターコードに変換",
-      "summary_ja": "複雑な画像やCAD図面を、クリーンで編集可能なSVGコードへ変換する0.5Bパラメータのマルチモーダルモデルを公開。"
+      "summary_ja": "CAD図面や複雑な画像を、クリーンで編集可能なSVGコードへ変換するOSSモデル。"
     },
     {
       "lab": "AlphaSignal",
@@ -1686,26 +1704,8 @@ window.papersData = {
       "summary": "StepFun's 600B parameter MoE model scores 40 on the Intelligence Index while cutting cost per task 36% through dramatic token efficiency gains Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
       "url": "https://alphasignal.ai/news/stepfun-s-step-5-beats-rivals-on-price-with-36-cheaper-ai-reasoning?utm_source=rss&utm_medium=feed",
       "published": "2026-12-01T11:07:11+09:00",
-      "title_ja": "StepFunのStep 5、推論コストを36%削減し競合を圧倒",
-      "summary_ja": "600BパラメータのMoEモデルにより、高い知能スコアを維持しつつ、トークン効率の向上でタスクあたりのコストを大幅に削減。"
-    },
-    {
-      "lab": "AlphaSignal",
-      "title": "Sakana AI Puts Fugu and Namazu Behind One Enterprise API",
-      "summary": "Sakana AI opens an enterprise-grade, OpenAI-compatible API platform for its Fugu orchestrator and Japanese-tuned Namazu model, with Hitachi and Fujisoft as launch customers. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/news/sakana-ai-puts-fugu-and-namazu-behind-one-enterprise-api?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-01T11:05:58+09:00",
-      "title_ja": "Sakana AI、FuguとNamazuを統合したエンタープライズAPIを提供開始",
-      "summary_ja": "OpenAI互換のAPIを通じて、オーケストレーターFuguや日本語特化モデルNamazuを企業向けに提供。日立らが導入。"
-    },
-    {
-      "lab": "AlphaSignal",
-      "title": "Max Planck's CFM Breaks Open CLIP's Black Box With Named Visual Concepts",
-      "summary": "A new vision model from Max Planck researchers decomposes CLIP features into named, spatially localized concepts that explain classification, segmentation, and captioning decisions. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/paper/max-planck-s-cfm-breaks-open-clip-s-black-box-with-named-visual-concepts?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-01T10:26:57+09:00",
-      "title_ja": "Max PlanckのCFM、命名された視覚概念でCLIPのブラックボックスを解明",
-      "summary_ja": "CLIPの機能を空間的に特定された命名概念に分解し、分類やセグメンテーションの判断理由を説明可能にする新視覚モデル。"
+      "title_ja": "StepFunのStep 5：他社比36%安価なAI推論を実現",
+      "summary_ja": "600BのMoEモデルにより、高い知能指数を維持しつつトークン効率化でコストを削減。"
     },
     {
       "lab": "Hugging Face",
@@ -1714,7 +1714,7 @@ window.papersData = {
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "published": "2026-12-01T07:15:02+09:00",
       "title_ja": "Hugging Faceにおけるオープンソースの現状：2026年秋",
-      "summary_ja": "Hugging Faceプラットフォーム上でのオープンソース開発の最新状況を報告。"
+      "summary_ja": "2026年秋時点における、Hugging Face上のオープンソース開発の状況を報告。"
     },
     {
       "lab": "Google Research",
@@ -1722,8 +1722,8 @@ window.papersData = {
       "summary": "Climate & Sustainability",
       "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
       "published": "2026-12-01T04:25:53+09:00",
-      "title_ja": "GenFocalで気候リスクに焦点を当てる",
-      "summary_ja": "気候とサステナビリティの文脈において、GenFocalを用いて気候変動リスクを可視化する取り組み。"
+      "title_ja": "GenFocalで気候リスクを鮮明に捉える",
+      "summary_ja": "気候と持続可能性に関連し、気候変動のリスクを詳細に可視化する取り組みを紹介。"
     },
     {
       "lab": "Hugging Face",
@@ -1732,7 +1732,7 @@ window.papersData = {
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "published": "2026-12-01T01:17:39+09:00",
       "title_ja": "Olmicroの紹介：オープンに構築された小型で効率的なハイブリッドモデル",
-      "summary_ja": "オープンな環境で開発された、効率性を重視した小型のハイブリッドAIモデルの紹介。"
+      "summary_ja": "オープンな環境で開発された、高い効率性を備える小型のハイブリッドAIモデルを提案。"
     },
     {
       "lab": "Hugging Face",
@@ -1740,8 +1740,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "published": "2026-12-01T00:10:01+09:00",
-      "title_ja": "Granite Docling V2：文書変換のためのコンパクトな視覚言語モデル",
-      "summary_ja": "エンドツーエンドのドキュメント変換を実現する、IBMのコンパクトな視覚言語モデルの最新版。"
+      "title_ja": "Granite Docling V2：エンドツーエンド文書変換のための小型視覚言語モデル",
+      "summary_ja": "文書をエンドツーエンドで変換するために設計された、コンパクトな視覚言語モデル。"
     },
     {
       "lab": "Hugging Face",
@@ -1749,8 +1749,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/nvidia/autofa",
       "published": "2026-11-30T22:56:10+09:00",
-      "title_ja": "AutoFA：AIの的を絞った改善に向けて",
-      "summary_ja": "AIモデルの特定の側面をターゲットにして性能を向上させるための新たなアプローチ。"
+      "title_ja": "AutoFA：ターゲットを絞ったAI改善に向けて",
+      "summary_ja": "AIの特定の性能をピンポイントで向上させるための手法「AutoFA」を提案。"
     },
     {
       "lab": "Hugging Face",
@@ -1759,7 +1759,7 @@ window.papersData = {
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "published": "2026-11-30T20:16:32+09:00",
       "title_ja": "不思議の国のエッジAI",
-      "summary_ja": "エッジデバイス上でのAI活用に関する技術解説や展望。"
+      "summary_ja": "エッジデバイス上で動作する人工知能技術（エッジAI）の新たな展開について解説。"
     },
     {
       "lab": "OpenAI",
@@ -1767,8 +1767,8 @@ window.papersData = {
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
       "published": "2026-11-30T17:00:00+09:00",
-      "title_ja": "Netomi、企業向けのエージェンティック・ウェブを解放",
-      "summary_ja": "OpenAIの知能を活用し、顧客の探索に合わせてブランドのデジタル体験をリアルタイムに形成するスタジオを提供。"
+      "title_ja": "Netomiが企業向けにエージェント型のウェブ体験を解禁",
+      "summary_ja": "OpenAIの知能を活用し、顧客の探索に合わせてブランド体験を動的に形成する。"
     },
     {
       "lab": "OpenAI",
@@ -1776,8 +1776,8 @@ window.papersData = {
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "published": "2026-11-30T09:00:00+09:00",
-      "title_ja": "人類が未来の主導権を握り続けるために",
-      "summary_ja": "AIの能力向上に伴い、人間が制御を維持することを保証するための共通の安全基準の出発点をOpenAIが提案。"
+      "title_ja": "人間が未来のコントロールを握り続けるために",
+      "summary_ja": "AIの進化に伴い、人間が主導権を維持するための共通の安全基準の出発点をOpenAIが提案。"
     },
     {
       "lab": "OpenAI",
@@ -1785,8 +1785,8 @@ window.papersData = {
       "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
       "published": "2026-11-30T09:00:00+09:00",
-      "title_ja": "Smart Biz iT、dotsで中小企業向けサイバーコーチを構築",
-      "summary_ja": "AIエージェントのdotがタスク調整や問題検知を行い、小規模チームでのクライアント対応と開発の両立を支援。"
+      "title_ja": "Smart Biz iTがdotsで小規模企業向けのサイバーコーチを構築",
+      "summary_ja": "AIがタスク調整や問題検知を担い、少人数チームでの顧客対応と開発の両立を支援する。"
     },
     {
       "lab": "Hugging Face",
@@ -1794,8 +1794,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/video-trainium3",
       "published": "2026-11-27T09:00:00+09:00",
-      "title_ja": "Trainium3を実戦投入：LTX-2.5による動画生成",
-      "summary_ja": "AWSのTrainium3チップを活用し、LTX-2.5モデルを用いた動画生成のパフォーマンスを実証。"
+      "title_ja": "Trainium3の軌跡：LTX-2.5による動画生成",
+      "summary_ja": "AWSのTrainium3を活用し、LTX-2.5を用いて動画コンテンツを生成する。"
     },
     {
       "lab": "Google Research",
@@ -1804,7 +1804,7 @@ window.papersData = {
       "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
       "published": "2026-11-26T02:10:27+09:00",
       "title_ja": "LLMアシスタントのための検証可能な社会的推論",
-      "summary_ja": "生成AIにおけるLLMアシスタントが、社会的な文脈で検証可能な推論を行うための技術的検討。"
+      "summary_ja": "生成AIにおいて、大規模言語モデルが社会的な推論を検証可能な形で行うための研究。"
     },
     {
       "lab": "Google DeepMind",
@@ -1812,8 +1812,8 @@ window.papersData = {
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "published": "2026-11-24T22:07:53+09:00",
-      "title_ja": "スペクトルから構造へ：Google Antigravityによる分子特定",
-      "summary_ja": "Mass Spec Skillsを用いて、タンデム質量分析スペクトルの解釈を支援し、科学者の分子構造特定を加速。"
+      "title_ja": "スペクトルから構造へ：Google Antigravity用の分子同定スキル",
+      "summary_ja": "タンデム質量スペクトルの解釈を支援し、科学者が分子構造を特定することを可能にする。"
     },
     {
       "lab": "OpenAI",
@@ -1821,8 +1821,8 @@ window.papersData = {
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "published": "2026-11-24T22:00:00+09:00",
-      "title_ja": "GPT-6モデルがタンパク質設計における固有の能力を実証",
-      "summary_ja": "推論とコードを用いてタンパク質構造を設計。実験により5つの標的に対する結合の証拠が確認された。"
+      "title_ja": "GPT-6モデルが固有のタンパク質設計能力を実証",
+      "summary_ja": "推論とコードを用いて構造を設計。実験により5つの標的に対する結合の証拠を確認した。"
     },
     {
       "lab": "OpenAI",
@@ -1830,8 +1830,8 @@ window.papersData = {
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
       "published": "2026-11-24T20:00:00+09:00",
-      "title_ja": "Astraによる遠方惑星の探索",
-      "summary_ja": "アマチュア天文家がCodexとAstraを使用し、NASAの衛星データから太陽系外惑星の候補を発見。"
+      "title_ja": "Astraで遠方の惑星を探索",
+      "summary_ja": "アマチュア天文家がCodexとAstraを使い、NASAの公開データから系外惑星候補を発見。"
     },
     {
       "lab": "OpenAI",
@@ -1839,8 +1839,8 @@ window.papersData = {
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "url": "https://openai.com/business/customer-stories/intentful-dots",
       "published": "2026-11-24T09:00:00+09:00",
-      "title_ja": "Intentfulがdotsを利用して成長時間を創出する方法",
-      "summary_ja": "AIエージェントのAriaがWebリサーチや提案書作成を行い、メッセージのフラグ立てや問題解決を自律的に実行。"
+      "title_ja": "Intentfulがいかにdotsを活用して成長時間を創出しているか",
+      "summary_ja": "AI「Aria」が調査や提案作成を行い、重要メッセージの旗振りや問題解決を自律的に支援。"
     },
     {
       "lab": "Google Research",
@@ -1848,8 +1848,8 @@ window.papersData = {
       "summary": "Algorithms & Theory",
       "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "published": "2026-11-24T02:21:12+09:00",
-      "title_ja": "Transformerの残差接続の強化",
-      "summary_ja": "アルゴリズムと理論の観点から、Transformerアーキテクチャの残差接続をスーパーチャージする手法。"
+      "title_ja": "トランスフォーマーの残差接続の強化",
+      "summary_ja": "アルゴリズムと理論の観点から、Transformerの残差接続を大幅に強化する手法。"
     },
     {
       "lab": "Google DeepMind",
@@ -1858,7 +1858,7 @@ window.papersData = {
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "published": "2026-11-24T01:59:40+09:00",
       "title_ja": "エージェントと形式検証による高速な量子アルゴリズムの発見",
-      "summary_ja": "エージェントチームと形式検証を組み合わせ、核融合や化学分野向けの量子アルゴリズムを改善。"
+      "summary_ja": "核融合や化学向けの量子アルゴリズムを、AIチームと形式検証を用いて改良する。"
     },
     {
       "lab": "Google Research",
@@ -1866,8 +1866,8 @@ window.papersData = {
       "summary": "Generative AI",
       "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
       "published": "2026-11-21T08:30:30+09:00",
-      "title_ja": "GeminiにおけるGoogle Duplexの進化：店舗への電話代行",
-      "summary_ja": "Duplex技術がGeminiに統合され、ユーザーに代わってビジネスへの電話問い合わせを行う機能の進化。"
+      "title_ja": "Google Duplexがいかに進化してGeminiでの店舗電話代行を実現したか",
+      "summary_ja": "従来の対話技術が進化し、Geminiを通じてユーザーの代わりにビジネスへ電話をかける。"
     },
     {
       "lab": "Apple ML",
@@ -1875,8 +1875,8 @@ window.papersData = {
       "summary": "We present Depth Pro 2, an approach to estimating dense metric depth for images and video at full resolution. By analyzing prior methods for monocular depth estimation, we find that they commonly trade off temporal consistency and boundary sharpness: multi-frame methods favor consistency, single-frame methods favor sharpness. To overcome this trade-off, we train a single, scalable network that processes both images and video and predicts depth maps at native resolution. Depth Pro 2 produces depth maps that are metrically accurate, sharp, and temporally consistent all at once, outperforming…",
       "url": "https://machinelearning.apple.com/research/depth-pro-2-monocular",
       "published": "2026-11-20T09:00:00+09:00",
-      "title_ja": "Depth Pro 2：鮮明で時間的一貫性のある単眼深度推定",
-      "summary_ja": "単一のネットワークで、画像と動画の両方から高精度かつ境界が鮮明で、ちらつきのない深度マップを生成可能。"
+      "title_ja": "Depth Pro 2：鮮明かつ時間的一貫性を持つ単眼深度推定",
+      "summary_ja": "画像と動画の両方から、境界が鮮明で揺らぎの少ない正確な深度マップをフル解像度で生成。"
     },
     {
       "lab": "Google Research",
@@ -1885,7 +1885,7 @@ window.papersData = {
       "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
       "published": "2026-11-20T05:03:00+09:00",
       "title_ja": "量子コンピュータなしでは勝てないゲーム",
-      "summary_ja": "量子コンピューティングの優位性を実証するための、量子的な性質を利用したゲームの紹介。"
+      "summary_ja": "量子コンピューティング特有の性質を利用した、従来の計算機では攻略不可能なゲーム。"
     },
     {
       "lab": "Google DeepMind",
@@ -1894,7 +1894,7 @@ window.papersData = {
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "published": "2026-11-19T06:35:43+09:00",
       "title_ja": "Gemini 4 Neonの紹介",
-      "summary_ja": "Googleの最新AIモデルシリーズであるGemini 4 Neonの発表。"
+      "summary_ja": "GoogleのAIモデル「Gemini」シリーズの最新版、Gemini 4 Neonを発表。"
     },
     {
       "lab": "Google DeepMind",
@@ -1903,7 +1903,7 @@ window.papersData = {
       "url": "https://deepmind.google/blog/genie-4-is-now-available/",
       "published": "2026-11-19T03:13:42+09:00",
       "title_ja": "Genie 4が利用可能に",
-      "summary_ja": "次世代モデルGenie 4の一般提供開始に関する通知。"
+      "summary_ja": "次世代のAIツールまたはモデルである「Genie 4」の一般提供を開始。"
     },
     {
       "lab": "Apple ML",
@@ -1911,8 +1911,8 @@ window.papersData = {
       "summary": "Latent 3D representations have significantly expanded the capabilities of modern shape modeling, enabling compact encoding of 3D scenes and supporting powerful 3D generative models. Despite this progress, current representations struggle to capture the fine details of complex objects, fundamentally limited by the capacity of their latents. However, scaling latent capacity at training time is computationally expensive and often infeasible under memory limits, and naively increasing the number of latents at inference fails to make effective use of the added capacity. In this paper, we address…",
       "url": "https://machinelearning.apple.com/research/split-scale-latent-3d",
       "published": "2026-11-16T09:00:00+09:00",
-      "title_ja": "Split-and-Scale：潜在3D表現の拡張",
-      "summary_ja": "計算コストを抑えつつ、従来の限界を超えて複雑な3Dオブジェクトの微細なディテールを捉える新しい3D生成手法。"
+      "title_ja": "Split-and-Scale：潜在3D表現の分割とスケール",
+      "summary_ja": "計算負荷を抑えつつ潜在容量を拡張し、複雑な物体の細部まで再現可能な3Dモデリング。"
     },
     {
       "lab": "Google Research",
@@ -1920,8 +1920,8 @@ window.papersData = {
       "summary": "Education Innovation",
       "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
       "published": "2026-11-14T05:47:18+09:00",
-      "title_ja": "Antigravityの/teamworkによる科学・工学の進歩",
-      "summary_ja": "教育イノベーションの文脈で、Antigravityの共同作業機能を用いて科学や工学の発展を促進。"
+      "title_ja": "Antigravityのチームワーク機能で科学と工学を推進",
+      "summary_ja": "教育革新の一環として、共同作業を支援する機能を活用し、科学・工学分野の発展を促進。"
     }
   ]
 };
