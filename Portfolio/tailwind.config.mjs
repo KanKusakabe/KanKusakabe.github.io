@@ -13,8 +13,6 @@ export default {
         // design A palette
         forest: { DEFAULT: "#2f4b35", deep: "#243a29" },
         cream: "#f5eddf",
-        tangerine: "#ef6a3a",
-        rust: "#c96b3c",
         mustard: "#f6ae1c",
         ink: "#151515",
       },

@@ -5,10 +5,11 @@
 .a-page {
   --a-green: #2f4b35;
   --a-cream: #f5eddf;
-  --a-orange: #ef6a3a;
-  --a-rust: #c96b3c;
   --a-mustard: #f6ae1c;
   --a-ink: #151515;
+  /* 配色の比率は クリーム 70 : グリーン 25 : マスタード 5 が目安。
+     マスタードはアクセント。上に載せる文字はインク（白は読みにくい）。
+     クリーム地の文字はマスタードにしない（読みにくい）。リンクの hover はグリーン */
   --a-display: var(--font-anton), var(--font-plex-jp), Impact, sans-serif;
   /* サイト全体の左右の最大到達距離（ヘッダーのナビに合わせる）
      --a-max: 中身を収める箱の最大幅 / --a-gutter: 箱の左右の余白
@@ -384,7 +385,7 @@
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: var(--a-orange);
+  background: var(--a-mustard);
 }
 .a-timeline .yr {
   font-family: var(--a-display);
@@ -590,28 +591,11 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: grayscale(1) contrast(1.1);
-  mix-blend-mode: multiply;
-  transition:
-    transform 0.4s,
-    filter 0.4s;
+  /* 写真は元の色のまま見せる。カーソルを乗せると少し拡大する */
+  transition: transform 0.4s;
 }
 .a-card:hover .pic img {
   transform: scale(1.06);
-  filter: none;
-  mix-blend-mode: normal;
-}
-.a-card:nth-child(4n + 1) .pic {
-  background: var(--a-orange);
-}
-.a-card:nth-child(4n + 2) .pic {
-  background: var(--a-green);
-}
-.a-card:nth-child(4n + 3) .pic {
-  background: var(--a-mustard);
-}
-.a-card:nth-child(4n + 4) .pic {
-  background: var(--a-rust);
 }
 .a-card h3 {
   font-family: var(--a-display);
@@ -688,7 +672,7 @@
   text-underline-offset: 3px;
 }
 .a-pub-list .pubr a:hover {
-  color: var(--a-orange);
+  color: var(--a-green);
 }
 .a-pub-list .v {
   font-size: 12px;
@@ -697,8 +681,8 @@
 .a-award {
   display: inline-block;
   margin-top: 6px;
-  background: var(--a-orange);
-  color: #fff;
+  background: var(--a-mustard);
+  color: var(--a-ink);
   font-size: 11px;
   font-weight: 600;
   padding: 2px 10px;
@@ -707,8 +691,9 @@
 
 /* ---------- footer ---------- */
 .a-footer {
-  background: #000;
-  color: var(--a-cream);
+  /* 地はページと同じクリーム。上のセクションとは線で区切る */
+  border-top: 2px solid var(--a-ink);
+  color: var(--a-ink);
   padding: 90px 0 40px;
   overflow: hidden;
 }
@@ -725,7 +710,7 @@
   -webkit-text-stroke: 1.4px var(--a-mustard);
 }
 .a-big-cta a:hover {
-  color: var(--a-mustard);
+  color: var(--a-green);
 }
 .a-foot-row {
   display: flex;
@@ -745,7 +730,7 @@
   padding: 0;
 }
 .a-foot-row a:hover {
-  color: var(--a-mustard);
+  color: var(--a-green);
 }
 
 /* ---------- project page ---------- */
@@ -857,7 +842,7 @@
   text-underline-offset: 4px;
 }
 .a-proj-link:hover {
-  color: var(--a-orange);
+  color: var(--a-green);
 }
 .a-pub-list.compact li {
   grid-template-columns: 64px 1fr;
@@ -871,8 +856,8 @@
 .a-proj-back {
   display: inline-block;
   margin-top: 8px;
-  background: var(--a-orange);
-  color: #fff !important;
+  background: var(--a-mustard);
+  color: var(--a-ink) !important;
   border-radius: 999px;
   padding: 10px 24px;
   font-weight: 600;
