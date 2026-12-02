@@ -11,6 +11,7 @@ Portfolio/.env
 # local design work (mockups) and preview config
 Portfolio/idea/
 Portfolio/.claude/
+.claude/launch.json
 
 # Illustrator working files
 *.ai
