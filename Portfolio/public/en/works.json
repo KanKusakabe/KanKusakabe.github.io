@@ -7,24 +7,7 @@
     "venue": "UbiComp 2026 · Best Poster Runner-up",
     "title": "Enhancing Object Retrieval via Phase-Aware 3D Spatial Guidance for Blind and Low-Vision Users",
     "youtube": ["https://youtu.be/7epeFhqvPVA"],
-    "publication": [
-      {
-        "title": "PhaseNav: Assisting Object Retrieval for Blind and Low-Vision People via Phase-Aware Spatial Guidance (in Japanese). ",
-        "authors": "***Kan Kusakabe***, Yuki Abe, Jaylee Soh, Karthick Anandan, Daisuke Sakamoto, Kotaro Hara.",
-        "year": 2026,
-        "publisher": "The 34th Workshop on Interactive Systems and Software (WISS’26), Japan Society for Software Science and Technology, Demonstration. December 2026.",
-        "url": "[link](https://www.wiss.org/WISS2026/demo.html)",
-        "date": "20261209"
-      },
-      {
-        "title": "Enhancing Object Retrieval via Phase-Aware 3D Spatial Guidance for Blind and Low-Vision Users",
-        "authors": "***Kan Kusakabe***, Yuki Abe, Karthick Anandan, Daisuke Sakamoto, Kotaro Hara.",
-        "year": 2026,
-        "publisher": "The 2026 ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp 2026), Poster, Shanghai, October 2026. **Best Poster Award Runner-up**.",
-        "url": "DOI: TBD",
-        "date": "20261013"
-      }
-    ]
+    "publications": ["phasenav-wiss2026", "phasenav-ubicomp2026"]
   },
   {
     "id": "handheld-styleHMD",
@@ -35,16 +18,7 @@
     "title": "Understanding Usability of VR Pointing Methods with a Handheld-style HMD for Onsite Exhibitions",
     "abstract": "Handheld-style head-mounted displays (HMDs) are becoming increasingly popular as a convenient option for onsite exhibitions. However, they lack established practices for basic interactions, particularly pointing methods. Through our formative study involving practitioners, we discovered that controllers and hand gestures are the primary pointing methods being utilized. Building upon these findings, we conducted a usability study to explore seven different pointing methods, incorporating insights from the formative study and current virtual reality (VR) practices. The results showed that while controllers remain a viable option, hand gestures are not recommended. Notably, dwell time-based methods, which are not fast and are not commonly recognized by practitioners, demonstrate high usability and user confidence, particularly for inexperienced VR users.We recommend the use of dwell-based methods for onsite exhibition contexts. This research provides insights for the adoption of handheld-style HMDs, laying the groundwork for improving user interaction in exhibition environments, thereby potentially enhancing visitor experiences.",
     "youtube": ["https://youtu.be/eAdcVU5cGNM"],
-    "publication": [
-      {
-        "title": "Understanding Usability of VR Pointing Methods with a Handheld-style HMD for Onsite Exhibitions",
-        "authors": "Yuki Abe*, ***Kan Kusakabe****, Myungguen Choi*, Daisuke Sakamoto, Tetsuo Ono. *Joint first authors.",
-        "year": 2025,
-        "abstract": "Handheld-style head-mounted displays (HMDs) are becoming increasingly popular as a convenient option for onsite exhibitions. However, they lack established practices for basic interactions, particularly pointing methods. Through our formative study involving practitioners, we discovered that controllers and hand gestures are the primary pointing methods being utilized. Building upon these findings, we conducted a usability study to explore seven different pointing methods, incorporating insights from the formative study and current virtual reality (VR) practices. The results showed that while controllers remain a viable option, hand gestures are not recommended. Notably, dwell time-based methods, which are not fast and are not commonly recognized by practitioners, demonstrate high usability and user confidence, particularly for inexperienced VR users.We recommend the use of dwell-based methods for onsite exhibition contexts. This research provides insights for the adoption of handheld-style HMDs, laying the groundwork for improving user interaction in exhibition environments, thereby potentially enhancing visitor experiences.",
-        "publisher": "ACM CHI Conference on Human Factors in Computing Systems (CHI 2025), ACM, 2025. **Honorable Mention Award (top 5% of submitted papers)**.",
-        "url": "[URL](https://doi.org/10.1145/3706598.3713874)"
-      }
-    ]
+    "publications": ["handheld-chi2025"]
   },
   {
     "id": "ringsense",
@@ -55,29 +29,7 @@
     "title": "RingSense: Exploring User-defined Gestures for Phone Ring Holders",
     "abstract": "We present RingSense, a phone ring-holder-style device equipped with eight pressure sensors for back-of-device (BoD) interaction on smartphones. The phone ring holder is a ring-type smartphone accessory attached to the back of the smartphone, and RingSense can be easily affixed to the smartphone, similar to a standard smartphone accessory. RingSense serves as both a smartphone input device and a safety accessory for fall prevention. To develop RingSense, we first conducted a gesture elicitation study and created a user-defined gesture set for the phone ring holder. Next, we prototyped RingSense using 8 pressure sensors and a machine-learning-based gesture classification system. We then evaluated our system using the gesture data from 10 participants. Consequently, our system achieved 92.7% accuracy for within-user validation and showed the feasibility of gesture classification by our approach. Finally, we demonstrated some potential applications of RingSense.",
     "youtube": ["https://youtu.be/KSve5uYrvyc"],
-    "publication": [
-      {
-        "title": "RingSense: Exploring User-defined Gestures for Phone Ring Holders",
-        "authors": "***Kan Kusakabe***, Daisuke Sakamoto, Tetsuo Ono.",
-        "year": 2025,
-        "abstract": "We present RingSense, a phone ring-holder-style device equipped with eight pressure sensors for back-of-device (BoD) interaction on smartphones. The phone ring holder is a ring-type smartphone accessory attached to the back of the smartphone, and RingSense can be easily affixed to the smartphone, similar to a standard smartphone accessory. RingSense serves as both a smartphone input device and a safety accessory for fall prevention. To develop RingSense, we first conducted a gesture elicitation study and created a user-defined gesture set for the phone ring holder. Next, we prototyped RingSense using 8 pressure sensors and a machine-learning-based gesture classification system. We then evaluated our system using the gesture data from 10 participants. Consequently, our system achieved 92.7% accuracy for within-user validation and showed the feasibility of gesture classification by our approach. Finally, we demonstrated some potential applications of RingSense.",
-        "publisher": "Transactions of the Information Processing Society of Japan, Vol. 66, No. 2",
-        "url": "[DOI](https://doi.org/10.20729/0002000028)",
-        "type": "journal",
-        "nation": "ja",
-        "date": "20250215"
-      },
-      {
-        "title": "Design and Implementation of a Phone-Ring-Type Device for Back-of-Device Gesture Interaction (in Japanese). ",
-        "authors": "***Kan Kusakabe***, Daisuke Sakamoto, Tetsuo Ono.",
-        "year": 2022,
-        "publisher": "The 30th Workshop on Interactive Systems and Software (WISS’22), Japan Society for Software Science and Technology, pp.8-14, December 2022. (Long-press, acceptance rate: 12.5%).",
-        "url": "[link](https://www.wiss.org/WISS2022Proceedings/data/02.pdf)",
-        "type": "peer",
-        "nation": "ja",
-        "date": "20221215"
-      }
-    ]
+    "publications": ["ringsense-ipsj2025", "ringsense-wiss2022"]
   },
   {
     "id": "BodSockets",
@@ -88,19 +40,7 @@
     "title": "BodSockets: Enabling Back-of-Device Interaction on Smartphones with Socket-based Interface",
     "abstract": "We present BodSockets, an interface utilizing the form factor of collapsible phone grips, which is a smartphone accessory. BodSockets enables Back-of-Device interaction on smartphones through gestural input. We clarified the usage patterns of oﬀ-the-shelf collapsible phone grips through a crowdsourced study (N=300). Based on these findings, we prototyped BodSockets with 56 gestures categorized into IMU-based, touchscreen-based, and combined gestures. Our gesture recognition system achieved an accuracy of 91.5% for IMU-based, 91.0% for touchscreen-based, and 90.1% for combined-based gestures, respectively. Through a workshop, four promising use cases of BodSockets were revealed: (1) improving one-handed interaction; (2) reducing repetitive operations; (3) enabling error-free smartphone operation by utilizing both front and back inputs; and (4) enhancing intuitiveness and physical engagement through elastic feedback. Finally, we discuss the implications of our findings for the design of BodSockets-based interfaces.",
     "youtube": ["https://www.youtube.com/watch?v=BmsjW-C0b5k"],
-    "publication": [
-      {
-        "title": "BodSockets: Enabling Back-of-Device Interaction on Smartphones with Socket-based Interface",
-        "authors": "***Kan Kusakabe***, Kaori Ikematsu, Daisuke Sakamoto, Tetsuo Ono.",
-        "year": 2025,
-        "abstract": "Handheld-style head-mounted displays (HMDs) are becoming increasingly popular as a convenient option for onsite exhibitions. However, they lack established practices for basic interactions, particularly pointing methods. Through our formative study involving practitioners, we discovered that controllers and hand gestures are the primary pointing methods being utilized. Building upon these findings, we conducted a usability study to explore seven different pointing methods, incorporating insights from the formative study and current virtual reality (VR) practices. The results showed that while controllers remain a viable option, hand gestures are not recommended. Notably, dwell time-based methods, which are not fast and are not commonly recognized by practitioners, demonstrate high usability and user confidence, particularly for inexperienced VR users.We recommend the use of dwell-based methods for onsite exhibition contexts. This research provides insights for the adoption of handheld-style HMDs, laying the groundwork for improving user interaction in exhibition environments, thereby potentially enhancing visitor experiences.",
-        "publisher": "Transactions of the Information Processing Society of Japan, Vol. 66, No. 12, Feb. 2025",
-        "url": "[DOI](https://doi.org/10.20729/0002006344)",
-        "type": "peer",
-        "nation": "ja",
-        "date": "20251215"
-      }
-    ]
+    "publications": ["bodsockets-ipsj2025"]
   },
   {
     "id": "game-2-X",
@@ -111,16 +51,7 @@
     "title": "Game-2-X: A System Connecting Different Types of Gameplay (in Japanese). ",
     "abstract": "Communication through gameplay can enhance trust between parents and children and facilitate ice-breaking among strangers. However, opportunities for such interactions may be missed when not all participants are familiar with the same game's rules. To address this issue, we propose ''Game-2-X,'' a system that dynamically adjusts the difficulty of one game based on players’ activities in a different type of game environment. By using Game-2-X, each user can continue playing a game they are adept at while still connecting to another player's distinct game—enabling cross-game communication that was previously difficult. As an initial implementation, we focused on board games, demonstrating a working prototype that connects specific board games in real-time.",
     "youtube": [],
-    "publication": [
-      {
-        "title": "Game-2-X: A System Connecting Different Types of Gameplay (in Japanese). ",
-        "authors": "***Kan Kusakabe****, Yuki Abe*, Daisuke Sakamoto, Tetsuo Ono. *Joint first author.",
-        "year": 2023,
-        "publisher": "The 31st Workshop on Interactive Systems and Software (WISS’23), Japan Society for Software Science and Technology, Demonstration. December 2023.",
-        "url": "[link](https://www.wiss.org/WISS2023Proceedings/data/1-A03.pdf)",
-        "date": "20231220"
-      }
-    ]
+    "publications": ["game2x-wiss2023"]
   },
   {
     "id": "BeMyARm",
@@ -129,18 +60,9 @@
     "summary": "A smartphone and gimbal pairing that helps blind and low-vision users aim the camera.",
     "venue": "WISS 2025 · Demo",
     "title": "BeMyARm: The Assistive Technology for Camera Aiming for the blind and Low-Vision People (in Japanese). ",
-    "abstract": "Searching for objects in a space is important for blind and low-vision people in daily life. However, with existing smartphone-based systems, \u201ccamera aiming\u201d, pointing the camera accurately toward the region to be searched, is difficult. To address this, we propose BeMyARm, a system that links a smartphone with a gimbal so that the aiming operation is achieved cooperatively. Rather than searching fully automatically, the system leaves the rough region to explore to the user\u2019s intention and assists with the steps that require delicate aiming. This aims to reduce the user\u2019s operational load and to enable active, user-driven object search. In the demonstration, visitors experience searching for a target object in a real space in cooperation with the system.",
+    "abstract": "Searching for objects in a space is important for blind and low-vision people in daily life. However, with existing smartphone-based systems, “camera aiming”, pointing the camera accurately toward the region to be searched, is difficult. To address this, we propose BeMyARm, a system that links a smartphone with a gimbal so that the aiming operation is achieved cooperatively. Rather than searching fully automatically, the system leaves the rough region to explore to the user’s intention and assists with the steps that require delicate aiming. This aims to reduce the user’s operational load and to enable active, user-driven object search. In the demonstration, visitors experience searching for a target object in a real space in cooperation with the system.",
     "youtube": ["https://youtu.be/nBAqErN81gE"],
     "pdf": "/image/BeMyARm.pdf",
-    "publication": [
-      {
-        "title": "BeMyARm: The Assistive Technology for Camera Aiming for the blind and Low-Vision People (in Japanese). ",
-        "authors": "***Kan Kusakabe***, Yuki Abe, Daisuke Sakamoto.",
-        "year": 2025,
-        "publisher": "The 33rd Workshop on Interactive Systems and Software (WISS’25), Japan Society for Software Science and Technology, Demonstration. December 2025.",
-        "url": "[link](https://www.wiss.org/WISS2025Proceedings/)",
-        "date": "20251203"
-      }
-    ]
+    "publications": ["bemyarm-wiss2025"]
   }
 ]

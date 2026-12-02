@@ -10,7 +10,7 @@ export default function Home() {
       common={common}
       projects={projects}
       samplePublications={samplePublications}
-      lang="ja/"
+      locale="ja"
     />
   );
 }

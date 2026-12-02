@@ -21,7 +21,7 @@ export function Lines({ text }) {
 
 // 写真の1層。WebP（1200 / 2000px）と、古いブラウザ向けの PNG（1200px）。どちらも透過あり。
 // 背景は人物を抜いた写真、手前は人物だけ。
-// 画像と public/hero-photos.json は scripts/make-hero.sh で作る（元写真と切り抜きは public/face）
+// 画像と public/hero-photos.json は scripts/make-hero.sh で作る（元写真と切り抜きは photo-sources ブランチの Portfolio/face）
 function Layer({ basePath, id, kind, className }) {
   const base = `${basePath}/image/hero/${id}-${kind}`;
   return (

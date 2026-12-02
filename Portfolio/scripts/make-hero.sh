@@ -3,7 +3,10 @@
 #
 # usage (from anywhere):  Portfolio/scripts/make-hero.sh [id ...]
 #   id ...     photos to build, e.g. kan02 kan03 kan06 (default: the ids already in public/hero-photos.json)
-#   HERO_SRC   folder with the source photos (default: public/face)
+#   HERO_SRC   folder with the source photos (default: face)
+#
+# The source photos are not on main (they would be deployed with the site): they live on the
+# photo-sources branch. To get them:  git restore --source=photo-sources -- Portfolio/face
 #
 # For each id, the source folder must contain:
 #   <id>.jpg / .png            the original photo
@@ -17,7 +20,8 @@
 set -euo pipefail
 cd "${0:A:h}/.."  # the Portfolio folder
 
-src=${HERO_SRC:-public/face}
+src=${HERO_SRC:-face}
+[[ -d $src ]] || { print -u2 "make-hero: $src がありません。git restore --source=photo-sources -- Portfolio/face で取り出してください"; exit 1 }
 out=public/image/hero
 ids=("$@")
 if (( ${#ids} == 0 )); then

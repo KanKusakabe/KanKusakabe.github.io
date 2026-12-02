@@ -1,5 +1,6 @@
 [
   {
+    "id": "phasenav-wiss2026",
     "title": "PhaseNav: 段階的な空間誘導による視覚障がい者の物体取得支援",
     "authors": "***日下部 完***, 阿部 優樹, Jaylee Soh, Karthick Anandan, 坂本 大介, 原 航太郎.",
     "year": 2026,
@@ -10,6 +11,7 @@
     "venue": "WISS 2026 · デモ"
   },
   {
+    "id": "phasenav-ubicomp2026",
     "title": "Enhancing Object Retrieval via Phase-Aware 3D Spatial Guidance for Blind and Low-Vision Users",
     "authors": "***Kan Kusakabe***, Yuki Abe, Karthick Anandan, Daisuke Sakamoto, Kotaro Hara.",
     "year": 2026,
@@ -21,6 +23,7 @@
     "award": "Best Poster Runner-up"
   },
   {
+    "id": "bodsockets-ipsj2025",
     "title": "BodSockets：スマホソケット型インタフェースを用いたスマートフォンの背面領域を活用した操作手法の提案",
     "authors": "***日下部 完***, 池松 香, 坂本 大介, 小野 哲雄.",
     "year": 2025,
@@ -32,6 +35,7 @@
     "venue": "情報処理学会論文誌 66(12)"
   },
   {
+    "id": "kanashark-wiss2025",
     "title": "KanaShark: SHARK2に基づく日本語ジェスチャ入力手法の検討",
     "authors": "豊田 真吾, ***日下部 完***, 坂本 大介.",
     "year": 2025,
@@ -43,6 +47,7 @@
     "venue": "WISS 2025"
   },
   {
+    "id": "redirection-wiss2025",
     "title": "座位での物理的な制約の緩和を目指した知覚されない閾値に基づいたリダイレクション手法の提案と評価",
     "authors": "小林 広夢, 鈴木 湧登, ***日下部 完***, 坂本 大介.",
     "year": 2025,
@@ -54,6 +59,7 @@
     "venue": "WISS 2025"
   },
   {
+    "id": "bemyarm-wiss2025",
     "title": "BeMyARm：カメラエイミングを補助する視覚障がい者のための物体探索システムの提案",
     "authors": "***日下部 完***, 阿部 優樹, 坂本 大介.",
     "year": 2025,
@@ -64,6 +70,7 @@
     "venue": "WISS 2025 · デモ"
   },
   {
+    "id": "handheld-wiss2025",
     "title": "展示空間における手持ち型ヘッドマウントディスプレイのVRポインティング手法の検討",
     "authors": "阿部 優樹*，***日下部 完****，崔 明根*，坂本 大介，小野 哲雄. *共同第一著者.",
     "year": 2025,
@@ -74,6 +81,7 @@
     "venue": "WISS 2025 · 招待発表"
   },
   {
+    "id": "handheld-fit2025",
     "title": "展示空間における手で掴むヘッドセットのVRポインティング手法の検討",
     "authors": "阿部 優樹*，***日下部 完****，崔 明根*，坂本 大介，小野 哲雄. *共同第一著者.",
     "year": 2025,
@@ -84,6 +92,7 @@
     "venue": "FIT 2025 · TCS"
   },
   {
+    "id": "handheld-chi2025",
     "title": "Understanding Usability of VR Pointing Methods with a Handheld-style HMD for Onsite Exhibitions",
     "authors": "Yuki Abe*, ***Kan Kusakabe****, Myungguen Choi*, Daisuke Sakamoto, Tetsuo Ono. *Joint first authors.",
     "year": 2025,
@@ -96,6 +105,7 @@
     "award": "Honorable Mention（投稿論文の上位5%）"
   },
   {
+    "id": "ringsense-ipsj2025",
     "title": "RingSense：スマートフォン背面のジェスチャ入力を実現するスマホリング型インタフェースの設計と実装",
     "authors": "***日下部 完***, 坂本 大介, 小野 哲雄.",
     "year": 2025,
@@ -107,6 +117,7 @@
     "venue": "情報処理学会論文誌 66(2)"
   },
   {
+    "id": "game2x-wiss2023",
     "title": "Game-2-X: 種類が異なるゲームプレイ間を繋ぐシステムの提案",
     "authors": "***日下部 完****, 阿部優樹*, 坂本 大介, 小野 哲雄. *共同第一著者.",
     "year": 2023,
@@ -118,6 +129,7 @@
     "venue": "WISS 2023 · デモ"
   },
   {
+    "id": "ringsense-wiss2022",
     "title": "スマートフォン背面のジェスチャ入力を実現するスマホリング型デバイスの設計と実装",
     "authors": "***日下部 完***, 坂本 大介, 小野 哲雄.",
     "year": 2022,
@@ -130,6 +142,7 @@
     "award": "採択率 12.5%"
   },
   {
+    "id": "stepless-sighci2022",
     "title": "無段階調整インタフェースのためのハンドジェスチャによる操作手法の探索的研究. ",
     "authors": "***日下部 完***, 崔 明根, 坂本 大介, 小野 哲雄.",
     "year": 2022,

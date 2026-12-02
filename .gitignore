@@ -13,6 +13,10 @@ Portfolio/idea/
 Portfolio/.claude/
 .claude/launch.json
 
+# ヒーロー写真の元データ（元写真・手作業の切り抜き）。photo-sources ブランチで管理する。
+# 取り出すとき: git restore --source=photo-sources -- Portfolio/face
+Portfolio/face/
+
 # Illustrator working files
 *.ai
 ~ai-*.tmp

@@ -10,6 +10,7 @@ import Topbar from "@/app/components/a/Topbar";
 import Footer from "@/app/components/a/Footer";
 import ContactCard from "@/app/components/a/ContactCard";
 import { TalkIcon } from "@/app/components/a/icons";
+import { localeBase } from "@/app/lib/site";
 
 // 新しい順に並べるための表示年と並び替えキー
 const pubYear = (p) => (p.date ? p.date.slice(0, 4) : String(p.year));
@@ -37,12 +38,11 @@ function Timeline({ items, yearKey = "year" }) {
   );
 }
 
-export default function HomePage({ common, projects, samplePublications, lang }) {
+export default function HomePage({ common, projects, samplePublications, locale }) {
   const BASE_PATH = nextConfig.basePath || "";
   const a = common.design_a;
   const { sections } = a;
-  const isJa = lang.startsWith("ja");
-  const prefix = isJa ? "/ja" : "";
+  const prefix = localeBase(locale); // "" か "/ja"
 
   // 種類（国際会議・論文誌など）で分けず、すべて新しい順に並べる
   const pubs = [...samplePublications].sort((x, y) => pubKey(y).localeCompare(pubKey(x)));
@@ -50,7 +50,7 @@ export default function HomePage({ common, projects, samplePublications, lang })
   return (
     <div className="a-page">
       <RevealObserver />
-      <Topbar nav={a.nav} isJa={isJa} homeHref={isJa ? "/ja" : "/"} enHref="/" jaHref="/ja" />
+      <Topbar nav={a.nav} locale={locale} homeHref={prefix || "/"} enHref="/" jaHref="/ja" />
       <Hero a={a} basePath={BASE_PATH}>
         <ContactCard title={sections.contact} cvLabel={a.hello.cv_label} cvHref={`${BASE_PATH}/${common.cv}`} />
       </Hero>
@@ -166,8 +166,8 @@ export default function HomePage({ common, projects, samplePublications, lang })
         <div className="a-wrap">
           <h3 className="a-sec-title a-reveal">{sections.publications}</h3>
           <ul className="a-pub-list">
-            {pubs.map((p, i) => (
-              <li className="a-reveal" key={i}>
+            {pubs.map((p) => (
+              <li className="a-reveal" key={p.id}>
                 <span className="yr">{pubYear(p)}</span>
                 <div>
                   <div className="t"><CustomMarkdown>{p.title}</CustomMarkdown></div>

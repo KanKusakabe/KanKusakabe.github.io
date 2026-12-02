@@ -7,6 +7,8 @@ import { CustomMarkdown } from "@/app/components/CustomMarkdown";
 import Topbar from "@/app/components/a/Topbar";
 import Footer from "@/app/components/a/Footer";
 import RevealObserver from "@/app/components/a/RevealObserver";
+import { publicationsOf } from "@/app/lib/publications";
+import { localeBase, otherLocale } from "@/app/lib/site";
 
 const BASE_PATH = nextConfig.basePath || "";
 
@@ -31,16 +33,19 @@ function Section({ title, children }) {
   );
 }
 
-// otherProjects / otherBase: もう一方の言語の作品一覧とパス（言語切り替えの行き先に使う）
+// publications: その言語の業績一覧（public/{en,ja}/publications.json）。作品は id で参照する
+// locale: "en" か "ja"
+// otherProjects: もう一方の言語の作品一覧（言語切り替えの行き先に使う）
 export default async function ProjectPage(props) {
   // props.params は Promise で渡される可能性があるので、await してから利用する
   const { id } = await props.params;
-  const { projects, commons, otherProjects = [], otherBase = "" } = props;
+  const { projects, publications, commons, locale, otherProjects = [] } = props;
   const project = projects.find((p) => String(p.id) === id);
 
   const a = commons.design_a;
-  const isJa = commons.path.startsWith("/ja");
-  const here = isJa ? "/ja" : "";
+  const isJa = locale === "ja";
+  const here = localeBase(locale);
+  const otherBase = localeBase(otherLocale(locale));
   // もう一方の言語に同じ作品が無ければ、その言語のトップへ
   const other = otherProjects.some((p) => String(p.id) === id) ? `${otherBase}/works/${id}` : otherBase || "/";
   const anchorBase = `${BASE_PATH}${here}`; // トップのセクションへのリンク（/Portfolio#works など）
@@ -48,7 +53,7 @@ export default async function ProjectPage(props) {
   const topbar = (
     <Topbar
       nav={a.nav}
-      isJa={isJa}
+      locale={locale}
       anchorBase={anchorBase}
       homeHref={here || "/"}
       enHref={isJa ? other : `/works/${id}`}
@@ -70,7 +75,7 @@ export default async function ProjectPage(props) {
 
   const name = project.short_title ?? project.title;
   const videos = project.youtube ?? [];
-  const pubs = project.publication ?? [];
+  const pubs = publicationsOf(project, publications);
 
   return (
     <div className="a-page">
@@ -132,8 +137,8 @@ export default async function ProjectPage(props) {
           {pubs.length > 0 && (
             <Section title={a.project.publications}>
               <ul className="a-pub-list compact">
-                {pubs.map((pub, index) => (
-                  <li key={index}>
+                {pubs.map((pub) => (
+                  <li key={pub.id}>
                     <span className="yr">{pub.year}</span>
                     <div>
                       <div className="t"><CustomMarkdown>{pub.title}</CustomMarkdown></div>

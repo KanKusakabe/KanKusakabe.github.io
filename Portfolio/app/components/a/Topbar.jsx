@@ -2,9 +2,11 @@
 // サイト共通のナビ。スマホ以外では画面上部に追従する（design-a.css の .a-topbar）。
 import Link from "next/link";
 
+// locale: "en" か "ja"
 // anchorBase: セクションへのリンクの前につけるパス（トップでは ""、プロジェクトページではトップの URL）
 // enHref / jaHref: 言語切り替えの行き先
-export default function Topbar({ nav, isJa, anchorBase = "", homeHref, enHref, jaHref }) {
+export default function Topbar({ nav, locale, anchorBase = "", homeHref, enHref, jaHref }) {
+  const isJa = locale === "ja";
   const to = (hash) => `${anchorBase}#${hash}`;
   return (
     <div className="a-topbar">

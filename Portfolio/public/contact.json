@@ -1,8 +1,29 @@
 {
-  "xacount": "https://x.com/kusakabekanv5",
-  "mail": "mailto:kusakabe.kan.v5@elms.hokudai.ac.jp",
-  "instagram": "https://www.instagram.com/kusakabekanv5",
-  "linkedin": "https://www.linkedin.com/in/kan-kusakabe-a83589239/",
-  "facebook": "https://www.facebook.com/profile.php?id=100075413030238",
-  "github": "https://github.com/KanKusakabe"
+  "email": "kusakabe.kan.v5@elms.hokudai.ac.jp",
+  "social": {
+    "github": {
+      "name": "GitHub",
+      "handle": "/KanKusakabe",
+      "url": "https://github.com/KanKusakabe"
+    },
+    "x": {
+      "name": "X",
+      "handle": "@kusakabekanv5",
+      "url": "https://x.com/kusakabekanv5"
+    },
+    "instagram": {
+      "name": "Instagram",
+      "handle": "@kusakabekanv5",
+      "url": "https://www.instagram.com/kusakabekanv5"
+    },
+    "linkedin": {
+      "name": "LinkedIn",
+      "handle": "/kan-kusakabe",
+      "url": "https://www.linkedin.com/in/kan-kusakabe-a83589239/"
+    },
+    "facebook": {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=100075413030238"
+    }
+  }
 }
