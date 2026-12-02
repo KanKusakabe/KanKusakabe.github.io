@@ -17,8 +17,10 @@ const plexSans = IBM_Plex_Sans({
   variable: "--font-plex",
   display: "swap",
 });
+// 日本語フォントは太さごとに約120個の定義が CSS に入る（4つの太さで 383KB、描画を止める）。
+// 太さは 400 と 700 だけにする。CSS で 500 を指定した所は 400、600 を指定した所は 700 で表示される
 const plexSansJp = IBM_Plex_Sans_JP({
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "700"],
   subsets: ["latin"],
   variable: "--font-plex-jp",
   display: "swap",

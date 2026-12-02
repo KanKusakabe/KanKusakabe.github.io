@@ -11,6 +11,7 @@ import Footer from "@/app/components/a/Footer";
 import ContactCard from "@/app/components/a/ContactCard";
 import { TalkIcon } from "@/app/components/a/icons";
 import { localeBase } from "@/app/lib/site";
+import { cardImage } from "@/app/lib/images";
 
 // 新しい順に並べるための表示年と並び替えキー
 const pubYear = (p) => (p.date ? p.date.slice(0, 4) : String(p.year));
@@ -150,7 +151,8 @@ export default function HomePage({ common, projects, samplePublications, locale 
             {projects.map((work) => (
               <Link key={work.id} className="a-card a-reveal" href={`${prefix}/works/${work.id}`}>
                 <div className="pic">
-                  <Image src={`${BASE_PATH}${work.thumbnail}`} alt="" width={400} height={300} />
+                  {/* カードは小さい画像（scripts/make-thumbs.sh）。作品ページは元の画像を使う */}
+                  <Image src={`${BASE_PATH}${cardImage(work.thumbnail)}`} alt="" width={400} height={300} />
                 </div>
                 <h3>{work.short_title ?? work.title}</h3>
                 {work.summary && <p>{work.summary}</p>}

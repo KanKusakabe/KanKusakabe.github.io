@@ -13,7 +13,7 @@
 | CV | `latex/`（[latex/README.md](latex/README.md)） |
 
 - **業績を足す**: `publications.json` に 1 件足す。`id` は英語版と日本語版で同じにする。作品ページにも出すなら、`works.json` のその作品の `"publications"` に `id` を足す。
-- **作品を足す**: `works.json` に 1 件足し、サムネイルを `public/image/` に置く。
+- **作品を足す**: `works.json` に 1 件足し、サムネイルを `public/image/` に置いて `scripts/make-thumbs.sh` を実行する（カード用の小さい画像を作る）。
 
 ## ヒーロー写真を作り直す
 

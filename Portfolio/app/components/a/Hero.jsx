@@ -3,6 +3,8 @@
 // 人物とシルエットは背景より少し大きくし、人物だけを横にずらしてシルエットを覗かせる
 // （design-a.css の --cut-scale / --cut-dx）。
 // 写真は public/hero-photos.json の候補から、アクセスごとにランダムで選ぶ。
+// 選ぶのはページの読み込み中に動く小さなスクリプト（pickScript）。HTML には写真の URL を書かないので、
+// 選ばなかった写真を読み込むことがなく、選んだ写真は React の起動を待たずに読み込みが始まる。
 "use client";
 import { useEffect, useRef, useState } from "react";
 import photos from "@/public/hero-photos.json";
@@ -22,22 +24,54 @@ export function Lines({ text }) {
 // 写真の1層。WebP（1200 / 2000px）と、古いブラウザ向けの PNG（1200px）。どちらも透過あり。
 // 背景は人物を抜いた写真、手前は人物だけ。
 // 画像と public/hero-photos.json は scripts/make-hero.sh で作る（元写真と切り抜きは photo-sources ブランチの Portfolio/face）
+// id が null（まだ選んでいない）の間は、URL を付けずに <img> だけ置く。
 function Layer({ basePath, id, kind, className }) {
   const base = `${basePath}/image/hero/${id}-${kind}`;
   return (
     <picture>
-      <source type="image/webp" srcSet={`${base}-1200.webp 1200w, ${base}-2000.webp 2000w`} sizes="100vw" />
+      {id && <source type="image/webp" srcSet={`${base}-1200.webp 1200w, ${base}-2000.webp 2000w`} sizes={SIZES} />}
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className={className} src={`${base}-1200.png`} alt="" decoding="async" />
+      <img className={className} src={id ? `${base}-1200.png` : undefined} alt="" decoding="async" />
     </picture>
   );
 }
 
+// JS が動かない環境では1枚目をそのまま見せる
+function NoScriptLayer(props) {
+  return (
+    <noscript>
+      <Layer {...props} id={photos[0].id} />
+    </noscript>
+  );
+}
+
+const SIZES = "100vw";
+
+// ページの読み込み中に写真を選び、その写真（背景と切り抜き）の先読みを始めるスクリプト。
+// 選んだ番号は自分の data-picked に残し、Hero が読む。?photo=kan03 のように指定すると、その写真に固定（確認用）。
+// 先読みの srcset / sizes は Layer の <source> と同じにする（同じファイルが選ばれ、二重に読み込まない）
+const pickScript = (basePath) => `(function(){
+var ids=${JSON.stringify(photos.map((p) => p.id))};
+var i=ids.indexOf(new URLSearchParams(location.search).get("photo"));
+if(i<0)i=Math.floor(Math.random()*ids.length);
+document.currentScript.dataset.picked=i;
+["bg","cut"].forEach(function(kind){
+var base=${JSON.stringify(basePath)}+"/image/hero/"+ids[i]+"-"+kind;
+var link=document.createElement("link");
+link.rel="preload";link.as="image";link.type="image/webp";
+link.setAttribute("imagesrcset",base+"-1200.webp 1200w, "+base+"-2000.webp 2000w");
+link.setAttribute("imagesizes",${JSON.stringify("100vw")});
+document.head.appendChild(link);
+});
+})()`;
+
 export default function Hero({ a, basePath, children }) {
   const mediaRef = useRef(null);
-  // サーバーでは1枚目を描き、読み込み後にランダムで選び直す（選ぶまでは写真を隠す）
+  const pickRef = useRef(null);
+  // どの写真かは pickScript が決める。それを読むまでは null（写真は置かず、位置の計算には1枚目の値を使う）
   const [index, setIndex] = useState(null);
   const photo = photos[index ?? 0];
+  const shownId = index === null ? null : photo.id;
   // シルエットのマスクに使う切り抜き画像（人物の <img> が実際に読み込んだもの）
   const [silSrc, setSilSrc] = useState(null);
   // 選んだ写真の背景・切り抜き・シルエットが読み込み終わるまで false（その間は写真を隠す）
@@ -45,9 +79,9 @@ export default function Hero({ a, basePath, children }) {
   const silOk = silSrc && silSrc.includes(`/${photo.id}-cut-`);
 
   useEffect(() => {
-    // ?photo=kan03 のように指定すると、その写真に固定（確認用）
-    const forced = photos.findIndex((p) => p.id === new URLSearchParams(window.location.search).get("photo"));
-    setIndex(forced >= 0 ? forced : Math.floor(Math.random() * photos.length));
+    // pickScript が選んだ番号を使う。サイト内の移動でこのページに来たときはスクリプトが動かないので、ここで選ぶ
+    const picked = Number(pickRef.current?.dataset.picked ?? NaN);
+    setIndex(picked >= 0 && picked < photos.length ? picked : Math.floor(Math.random() * photos.length));
   }, []);
 
   // object-fit: cover で写真が切り詰められる位置を計算し、
@@ -132,11 +166,16 @@ export default function Hero({ a, basePath, children }) {
           className={`a-hero-media${ready && silOk ? "" : " is-pending"}`}
           style={{ "--hair": photo.hair }}
         >
-          <Layer basePath={basePath} id={photo.id} kind="bg" className="a-layer a-layer-bg" />
+          {/* 写真の <img> より前に置く（読み込み中にここで写真が決まる）。
+              data-picked はスクリプトが足すので、その差分は警告しない */}
+          <script ref={pickRef} suppressHydrationWarning dangerouslySetInnerHTML={{ __html: pickScript(basePath) }} />
+          <NoScriptLayer basePath={basePath} kind="bg" className="a-layer a-layer-bg" />
+          <Layer basePath={basePath} id={shownId} kind="bg" className="a-layer a-layer-bg" />
           {silOk && <div className="a-layer a-layer-sil" style={{ "--sil": `url("${silSrc}")` }} />}
           <div className="a-hero-shade" />
           <h1 className="a-hero-name">{hero.headline}</h1>
-          <Layer basePath={basePath} id={photo.id} kind="cut" className="a-layer a-layer-cut" />
+          <NoScriptLayer basePath={basePath} kind="cut" className="a-layer a-layer-cut" />
+          <Layer basePath={basePath} id={shownId} kind="cut" className="a-layer a-layer-cut" />
         </div>
         {children}
       </div>
