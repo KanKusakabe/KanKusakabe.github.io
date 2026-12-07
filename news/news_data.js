@@ -7,6 +7,39 @@ window.newsData = {
           "title": "グローバル情勢・マクロ経済",
           "topics": [
             {
+              "headline": "イスラエル元軍参謀総長アイゼンコット氏が新政権樹立を宣言、ネタニヤフ退陣の可能性",
+              "content": "イスラエルの元軍参謀総長ガディ・アイゼンコット氏が、ネタニヤフ首相に代わる新政権を樹立する準備が整ったと発表した。これにより、長年政権を維持してきたネタニヤフ氏が追放される可能性が高まっている。ガザでの戦闘が続く中、国内政治の主導権争いが激化している。",
+              "impact": "戦時下のイスラエルにおける政権交代は、ガザおよびレバノンでの軍事戦略や停戦交渉の行方に甚大な影響を及ぼす。中東情勢の不確実性が高まる一方、より穏健なアプローチへの転換が期待される側面もあり、国際的な外交関係の再構築を迫る可能性がある。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlNFaG9jcmVPSnBPUXFXNlJ0aDVBajN2QnA4VUNGc1FxelNlZ0JYYlFJTXlXVW5yT0dMSlFFa3ZERUFhRWRpcXVkWnd0RjJ2TENuVUNDWVZ3cmF5OWR1ckVXZDQ3WjJRaTdZeFlXNkRQRTJ0UGtBaXBTN3NJMjFyYll3cjhOMnE0UXp3MFpDVWh1dGtxUndsTUFhVVc2V3JzbWpKX0xXYXZkZ3ZvRXFMMWFaZw?oc=5",
+              "importance": 5,
+              "novelty": 5,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "フーシ派がリヤドの象徴的超高層ビルをドローン攻撃、中東情勢が一段と緊迫",
+              "content": "イランが支援するフーシ派が、サウジアラビアの首都リヤドにあるアル・ファイサリア・タワーや発電所を標的にドローン攻撃を実施した。リヤドのランドマークが直接攻撃を受けたことは、地域における紛争の激化を象徴している。",
+              "impact": "サウジアラビアの心臓部への攻撃は、エネルギー供給の安定性に対する重大な脅威となる。原油価格のボラティリティを高めるだけでなく、中東全体の地政学的リスクを一段階引き上げ、物流網や保険コストへの波及が避けられない。日本にとってはエネルギー安全保障に直結する重大事案である。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5",
+              "importance": 5,
+              "novelty": 5,
+              "japan_relevance": 4,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "ホルムズ海峡付近でタンカーが攻撃、UAE沖で正体不明の飛翔体が着弾",
+              "content": "UAEのフジャイラ沖で、LNGタンカーを含む複数の船舶が正体不明の飛翔体による攻撃を受けた。英国海事貿易操作部（UKMTO）が報告し、地域における航行の安全性が深刻に脅かされている。",
+              "impact": "世界の石油・ガス輸送の要衝であるホルムズ海峡付近での攻撃は、即座にエネルギー価格高騰を招くリスクがある。保険料の上昇や航路変更を余儀なくされることで、サプライチェーン全体にコスト転嫁が生じる。日本へのエネルギー供給の生命線であるため、経済への打撃は必至である。",
+              "date": "12/05",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkp6YUloV2poc0JUSW5KallveHFzMk5ZRS1TTkVPVThTbDdhaHJzSzliNnQ1ajdFWE9XQ0ZON0xUV0ZfdFFnWlpTd1FqYXRVRzEzMVAxME8wUnRTVDhxajJ6X25WZGdNelF4azVEdFE2dGVTLThkaDFoRmpMcmNjaC1wUXUxbHQ1bkFzcks3cFpsNksyUGNSRkJoNnFmaFlRUDZPMnFyZUx1WG4zVlVHMWtDcmZseGtCTGJlWVVPalo?oc=5",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 5,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
               "headline": "ロシア核研究施設での爆発事故、5名死亡。クレムリンへの不信感再燃",
               "content": "ロシアの核研究施設で爆発が発生し、少なくとも5名が死亡した。WSJやNBCなどが報じたところによれば、この事故はロシア政府による情報開示の不透明さや、核管理体制への疑念を改めて浮き彫りにしている。",
               "impact": "核施設での事故は周辺諸国への環境リスクだけでなく、ロシアの核管理能力に対する国際的な懸念を強める。不正確な情報開示が続けば、対ロシア外交や軍縮交渉における信頼醸成が一段と困難になる。",
@@ -106,70 +139,37 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "米国次期国務長官候補ルビオ氏、ロシアのウクライナ和平への不誠実さを警告",
-              "content": "マルコ・ルビオ上院議員（次期国務長官候補）がNATO当局者に対し、ロシアはウクライナにおける和平交渉に真剣ではないとの見解を示した。ウクライナ戦争が他国へ拡大するリスクも警告している。",
-              "impact": "トランプ次期政権の外交方針を占う重要な指標。ロシアへの強硬姿勢が維持される可能性を示唆しており、NATO諸国との足並みを揃える狙いがある。地政学リスクの長期化は、エネルギー価格や防衛関連株に直接的な影響を及ぼす。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
-              "importance": 5,
+              "headline": "米議員がハワード・ルトニック氏の監視責任を追及、エヌビディアを巡る不祥事で",
+              "content": "米連邦議会議員らは、エヌビディアを巡るスキャンダルに関連し、次期商務長官候補であるハワード・ルトニック氏の監督責任について疑問を呈している。エヌビディアの調査が進む中、商務省による半導体業界への規制能力が問われている。",
+              "impact": "世界最大の半導体メーカーと次期米政権幹部の関わりは、米中ハイテク覇権争いや輸出管理政策に直接影響する。調査の結果次第では、AI半導体の供給網や株価に多大な影響を及ぼし、日本の半導体関連企業にとっても事業戦略の修正を迫られるリスクがある。",
+              "date": "12/07",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+              "importance": 4,
               "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "米労働市場の強靭さ継続、週間失業保険申請件数が約57年半ぶりの低水準に",
-              "content": "米国の最新の週間失業保険申請件数が、過去57年半で最低の水準にまで落ち込んだ。労働市場が依然として極めて強固であることを示している。",
-              "impact": "インフレ抑制を目指すFRBの金利政策に大きな影響を与える。労働市場の過熱は利下げサイクルの鈍化を招く可能性があり、ドル安・円高基調への反転を抑制する要因となる。日本のマクロ経済政策や輸出企業の業績予測にも直結する。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-              "importance": 5,
-              "novelty": 3,
               "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "NVIDIAのジェンセン・ファンCEOが米上院で尋問、規制と汚職疑惑が焦点に",
-              "content": "NVIDIAのジェンセン・ファンCEOが米上院議員による厳しい尋問を受けた。エリザベス・ウォーレン議員はトランプ氏のNVIDIA株所有を「巨大な汚職スキャンダル」と呼ぶなど、政治的な追及も強まっている。",
-              "impact": "AI半導体王者に対する規制リスクが表面化している。米政権との癒着疑惑や独占禁止法関連の議論は、ハイテク株全体のセンチメントを悪化させる恐れがある。半導体サプライチェーンの中核を担う日本企業への波及効果も極めて大きい。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "中朝首脳会談：金正恩氏の訪中と習近平氏との会談による地政学的緊張の再編",
-              "content": "北朝鮮の金正恩総書記が中国を国務訪問し、習近平国家主席と首脳会談を実施した。随行員には軍・政府の高官が含まれており、経済支援や軍事協力の強化が主な焦点となっている。両首脳は地域情勢や米国への対抗軸についても協議したとみられる。",
-              "impact": "東アジアの安全保障環境における「北中露」の連携がより強固になることを示唆している。特にトランプ次期政権を控えた米国に対する牽制の意味合いが強く、日本の安全保障政策や防衛予算、さらには半導体などの対中輸出管理にも長期的な影響を与える可能性がある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0p5MnJ5MXZNTUdTU0N2ckZjOXlUY0RVWUtKejlQZEtOTS1feHFSdlJSZTF2YmtYbzdzaDhKZnZ3Ry0zUXRyX2ZxcFhpM3BGcG92UHdDZm91TnlBX2dFZk9aRThUODYyTkhDdjN3ZkEwN3NMNHBRXzBRTU83QXE0QURhUTd1ODEyVHQ3WnpnYWRlMW81TldubllKOXdkYVk?oc=5",
-              "importance": 5,
+              "headline": "謎の米政府専用機がモスクワに短時間着陸後に出国、水面下の外交憶測呼ぶ",
+              "content": "米政府登録の航空機がモスクワに一時着陸し、短時間で出国したことがフライトデータで判明した。ロシアのウクライナ侵攻が続く中、この異例の訪問の目的について公式な説明はなく、密使による秘密交渉の可能性が浮上している。",
+              "impact": "米露間の直接的な接触は、ウクライナ紛争の終結に向けたバックチャネル交渉の存在を示唆している。交渉内容次第では、世界のマクロ経済を揺るがす地政学的な転換点となる可能性があり、インテリジェンスの観点から最重要の動向である。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
+              "importance": 4,
               "novelty": 5,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "ウクライナ軍事衝突の激化：キーウへの攻撃でドイツ大使館関連施設が損壊",
-              "content": "ロシアによるキーウへのミサイル攻撃により、10名が死亡し、欧州諸国の外交施設（ドイツ大使館関連ビル）が被害を受けた。これを受け、ポーランドなど隣接するNATO加盟国からは、ロシアのミサイルに対する迎撃能力の強化や、紛争拡大への警戒感が急速に高まっている。",
-              "impact": "外交施設への被害はNATO諸国を直接的な軍事緊張に引き込むリスクを孕んでいる。エネルギー供給の不安定化を通じた欧州経済の停滞が懸念されるほか、米国がウクライナ支援の範囲をどこまで広げるかが焦点となる。日本にとっては、防衛装備品移転や復興支援の在り方に再考を迫る事態である。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdC1NQzBjZUZNdXY3MG9WMW1mbVZTemJvX2kzeG5reU5TemhCTC1CTjJQUmFuRnAxV1gxU3V5RnBYZ3h0cVZndXlxSjM0ZWlOODgwa0xnMW1OcmtQeF9GaEZjaUw5akc2UkVKbHBuSExnWWR4Nk9UT3BZRUVaQjhuR3FqUzUybVkyanlOQWY4OHU1ZFRSSS0xZ3BmeWJTTmZYQ1NiLUhzeXNna0U?oc=5",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "中東緊迫と原油高：リヤドへのフーシ派ミサイル攻撃と海運リスクの増大",
-              "content": "イエメンのフーシ派によるミサイルがサウジアラビアの首都リヤドのオフィスビル付近で迎撃され、破片により4名が負傷した。ペルシャ湾周辺での船舶への攻撃も増加しており、供給不安から原油価格が3日連続で続伸している。",
-              "impact": "エネルギー供給の要衝である中東の不安定化は、直接的に世界のインフレ再燃リスクを伴う。日本は原油の9割近くを中東に依存しており、ガソリン価格の上昇や輸入コスト増を通じた企業収益の圧迫、消費者物価への転嫁が避けられない情勢となる。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
-              "importance": 5,
+              "headline": "台湾と米国、中国へのAIサーバー不正転送を巡り共同調査を開始",
+              "content": "台湾当局は、高性能なAIサーバーが第三国を経由して中国へ不正に輸出されている疑いについて、米国と協力して調査を進めていることを明らかにした。輸出規制の網をかいくぐるサプライチェーンの脆弱性が浮き彫りとなっている。",
+              "impact": "米中対立の核心である先端技術流出防止策が、より厳格化されるシグナルである。台湾の製造能力と米国の規制が連動することで、中国のAI開発能力を封じ込める狙いがある。日本企業も「みなし輸出」やサプライチェーンの再点検を迫られることになり、技術ガバナンスの影響は甚大である。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+              "importance": 4,
               "novelty": 4,
               "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
               "headline": "OpenAIとAnthropic、暗号解読攻撃を防ぐための対策を加速",
@@ -238,92 +238,15 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "テスラ株主総会を前にSpaceXとの合併交渉が浮上、マスク氏の帝国統合へ",
-              "content": "テスラの株主総会が控える中、イーロン・マスク氏が率いるSpaceXとの合併に関する協議が進行中であると報じられた。巨大企業グループの再編が現実味を帯びている。",
-              "impact": "EVと宇宙開発という巨大市場の統合は、資本市場に前代未聞のインパクトを与える。テスラの財務構造や評価額が劇的に変化する可能性があり、日本の自動車産業や宇宙関連ベンチャーの競争環境を根本から塗り替える可能性がある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "ポーランド国防相、NATOの対ロシア防空能力の欠如を警告",
-              "content": "ポーランドの国防責任者が、NATOはロシアの脅威に対処するための十分な防空能力を欠いていると書簡で警告した。欧州の安全保障体制に警鐘を鳴らす内容となっている。",
-              "impact": "欧州東部における軍事的緊張の再認識を促す。欧州諸国の防衛予算増額を加速させる要因となり、防衛産業における需要拡大が予測される。日本の防衛装備移転や協力関係の議論にも影響を及ぼす可能性がある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
-              "importance": 4,
+              "headline": "仏ルペン氏と伊メローニ氏がローマで会談、欧州右派同盟の形成へ",
+              "content": "フランスの極右指導者マリーヌ・ルペン氏がイタリアのジョルジャ・メローニ首相とローマで会談した。欧州議会における保守・右派勢力の結集を視野に入れ、次なる政治戦略について協議した。欧州政治の右傾化が一段と加速している。",
+              "impact": "EU主要国の右派リーダー同士の連携は、欧州の統合深化や環境規制、移民政策にブレーキをかける要因となる。ウクライナ支援や対ロシア政策の足並みが乱れる可能性もあり、欧州経済の安定性や対外政策に長期的な構造変化をもたらす。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmVWS3M5aDI3UGU4RHhnRTJJSGd0aDRuOHdUVWp6azJVNGp4MEphVG1ZZjRZdHA1OFlsVXJtSFRqbzJ6Qmlvd0VUZ01FR2szaWdsVlg4b0lyWHFRNjRWVGVqbkluTlNxZ3NNWXJEUjl3dUU4T0lMSzZDa1VmOUJPY0dNWDV5VDhoZmpLc1JKWTQwNy1NR0g0UlRiQlVrWFkzYk1ReHJocm5sMXhz0gGyAUFVX3lxTE1Jamo5bUlDSDVfRFAycThHSjAtTEg2WlJieGE1MFZCd0F2UE45akRTbUVJMHBURHBHc01TeG04cnlOMm8zaldfSjhkM1g4dE1PWkIxcjdzNnlSVUFZb21JUXN2Vlk2U3FGajhFQlo2Y29pTjRrN0xVX1pvUFY2bzQ3Z2FRMVBBRkhYc3JUYUE4dzdRQnZpVjlsV2lxTWdXdzc2dk5OTWlJRzNKSnRFcjdkZVE?oc=5",
+              "importance": 3,
               "novelty": 4,
               "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "イスラエル野党がネタニヤフ政権打倒に向け結束、アイゼンコット氏が政治的障害を克服",
-              "content": "イスラエルのアイゼンコット元参謀総長が、ネタニヤフ首相を更迭するための野党連立形成を加速させている。長期政権の終焉に向けた動きが活発化している。",
-              "impact": "中東情勢の不確実性が高まる一方で、新政権発足による停戦合意への期待も生じ得る。イスラエルの政局安定は原油価格や地政学リスクプレミアムの減少に寄与するため、エネルギー輸入依存度の高い日本市場にとって注視すべき動向である。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX3BKSl90NHNreXJaZzZPRnNXQ1o0ci16aTlTanNzT2pCNjFSd3o3U1U4XzdfZWRNM1BSdm50b0dUakl6a2hvSVJrLWFEb2hvWXNtazR2UnhSb1BhSWV0VmtXc21TdjBVWWlsQmxobW5xU2hmSUFVQy1SNTNMV3pHa1FnaDMwcmc?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "インドのモディ首相、選挙区改定の議会承認を得て権力基盤を再強化",
-              "content": "数ヶ月の苦闘を経て、モディ首相はインドの選挙区地図を塗り替える改革案の承認を獲得した。野党はこれを「権力掌握」と批判しているが、与党BJPの支配力が強まっている。",
-              "impact": "グローバル・サウスの盟主であるインドの政治的安定（あるいは強権化）は、外国投資の呼び込みとサプライチェーン再編に影響する。日本の「自由で開かれたインド太平洋」戦略において、インドの政治体制の変容は重要な変数となる。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTJWME9VWmItcHU5ZkRiN3VDbUMyamxkRVZxRkdVSmt0dmFwbWM5OFpxMm9YbWZxMF9IeUZjTWVDT3pwOGx3X2d4Xzk1VWVUTmRnSktVREVUei1FSFBUWklvTkRaV0hZeEhaZUFGQVFmckhTM0VseENqQmNVX2I0QWh2amNyd2F3X3pCYXNmZnBQVUxLQVJ2U2xkQmMwQ21SN01UenFmbkQweF84b1ZYU0x30gG3AUFVX3lxTE1aRFFWbzBESk93T1NCbEl3eGpHb01PMmh5MTMzd0Y5Z1hPTVB0VHVxellBNmRYSGJiajBDOUFBR3JBQXI5b19Zb2s1RWZEWnhaaGI5VWc1LXpHV1E3VXgxMGhvd0Z4aUxDVUpmY2F1XzhBQWZPRjIzeEVabnZWYlY3X0xaM19kTFlESzAxREgyT3AzM0ZrcHprdTE2MUpwR01GakZKN0J5eGdzVXpZSTNfX3FCUlNiYw?oc=5",
-              "importance": 4,
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "イスラエル政局の混迷：アイゼンコット氏によるネタニヤフ追放工作が難航",
-              "content": "イスラエルのアイゼンコット氏がネタニヤフ政権の退陣を目指し新連立工作を急いでいるが、連立相手の超正統派政党が新たな要求を提示し、合意期限が迫る中で交渉が難航している。ベネット元首相も厳しい条件を突きつけており、政権交代の道筋は不透明となっている。",
-              "impact": "ネタニヤフ政権の存続可否は、ガザおよびレバノンでの軍事作戦の出口戦略に直結する。政局の混乱が長引けば、中東和平交渉が停滞し、地政学リスクが長期化する。日本の商社やエネルギー企業にとっても、地域の安定性は投資判断の重要指標である。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVhkT3MzV01jQ1JYbjgxY1lCVU5RMDBvak9vS2pLRXdPNVMwcjYwWGJSMUxVa2NGVXozOVh5MVZldzJ3SlRVc0RoYUJBc0ZlZmtSSmljNXo2Snk0dVpvc01yOHhYckV2cXZtc00wbmwwSTFNZWFjeG1RaDMzYkN3S2h4UVlLZS1yVE9MMEM4MzRGRm8ydENTMTRsOG1vZUM3N2gteTVQbzVGVnQ1MUlFT3R3MWxJNGFWSmJPRjJnQzAyYmM?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "インドの選挙制度改革：モディ首相による2029年を見据えた抜本的見直し",
-              "content": "モディ政権は、議会の拡大と選挙区の再画定を含む大規模な選挙制度改革を計画している。人口動態の変化を反映させる狙いがあるが、野党側は与党BJPに有利な区分けになるとの批判を強めており、国内の政治対立が激化している。",
-              "impact": "世界最大の民主主義国家であるインドの統治構造が変わることは、長期的な経済政策の継続性に影響する。モディ氏の権力基盤が強化されれば、外資導入や製造業振興（Make in India）が加速する一方、民主主義の質に関する国際的な議論を呼ぶ可能性があり、日本企業のインド投資戦略にも注視が必要である。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlhqczJQUnR0bWltWGMySXNDMmdhUDJ6dDNTeE41aTl6UnVZbkZxN1I4dkd0SW9XdkhPY1dXWEtfbG9aaXltVUx2UXBoMG9UYlVGeUI0dWtPOExhaU5MYlVhY1JJdHliaWpQQnhUcTV5cWFaMGhJaGtwT3NDM210cXVsZGlET0NwMmNDdXpISzFEX0Q4TjBsVFBKNWEtcEFDWEc2Y1BnY2VLdVBfaTlwdURqR1BWQlFw?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "スペインの政権交代：右派勢力がサンチェス首相を退陣へ追い込む",
-              "content": "スペインで右派勢力がペドロ・サンチェス首相を権力の座から引きずり下ろした。極右政党Voxの台頭と保守層の結集が背景にあり、長年続いた左派政権の終焉を迎える形となった。",
-              "impact": "欧州全体で加速する右傾化の流れを象徴する出来事である。EU内での移民政策や環境規制に対する反動が強まる可能性があり、欧州の経済統合や対外政策の一致が難しくなる恐れがある。欧州市場を重視する日本の輸出企業にとっては、規制環境の変化を注視すべき局面である。",
-              "date": "12/01",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYk4tMm1EdExwc09sellXY2FjcE9lUUNteU5jV20tSVE4OWRRS0luSmtWYWhaOVRyM2Zhbl8ydno3VXBKVEJNa1d3dXF5ekY2LVN0cEpGMUEzNTlCelR6d3pOUV9CRnNZd2pLQ3oxUU5PR0xGVkQtVUxlcnd3cUxaTHNMT0dEN3BCQ09CMA?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "テスラ、AI4.5チップの開発計画を断念：メモリ帯域幅の技術的課題が露呈",
-              "content": "テスラがメモリ帯域幅の問題により、次世代AIチップ「AI4.5」の開発を断念したと報じられた。自動運転技術（FSD）の基盤となる計算能力の向上にブレーキがかかる可能性が懸念されている。",
-              "impact": "AI半導体競争において、設計上の物理的制約がボトルネックになっていることを示している。エヌビディア等の競合他社に対するテスラの優位性が揺らぐ可能性があり、EV業界全体の自律走行技術の開発スピードに影響を与える。日本の車載半導体メーカーや自動車メーカーにとっても技術トレンドの転換点となる可能性がある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dBYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
               "headline": "ビットコインが13.8%の急落、41,399ドル付近で推移",
@@ -335,28 +258,6 @@ window.newsData = {
               "novelty": 2,
               "japan_relevance": 4,
               "fetched_at": "2026-12-06T10:45:16.097421+09:00"
-            },
-            {
-              "headline": "AI新興のAnthropic、IPO後の低迷を脱し時価総額が最高値を記録",
-              "content": "AI企業のアンスロピック（Anthropic）が、上場後の低迷を脱却し、株価が過去最高値を記録した。生成AI市場への投資家心理が依然として旺盛であることを裏付けている。",
-              "impact": "OpenAIの対抗馬としての地位を固めており、AI開発競争が一段と激化することを示唆する。米テック株の牽引役として、ナスダック市場や日本のハイテク銘柄の株価形成にもポジティブな影響を与える可能性がある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "OpenAIの戦略転換：イーロン・マスク傘下「Grok」へのモデルアクセス遮断を撤回",
-              "content": "OpenAIは、SpaceX傘下のGrok Buildによる同社モデルへのアクセスを遮断する計画を撤回した。一時は競合排除の動きを見せていたが、批判や実務上の判断から方針を転換した模様である。",
-              "impact": "AI開発のエコシステムにおけるプラットフォーマーの影響力と、独占的行為に対する警戒感の強さを物語っている。開発者コミュニティや法人向けAI市場において、特定の基盤モデルへの依存リスクを再認識させるニュースであり、日本のエンジニアにとっても利用規約や提供継続性の重要性を再確認させる事例である。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
             }
           ]
         },
@@ -364,6 +265,39 @@ window.newsData = {
           "genre": "BUSINESS",
           "title": "ビジネス・経済動向",
           "topics": [
+            {
+              "headline": "NVIDIAのファンCEOに虚偽証言の疑い、米司法省の調査も継続中",
+              "content": "NVIDIAのジェンスン・ファンCEOが米議会で行った証言に対し、共和党議員から「真実を語っていない」との批判が噴出している。米司法省のトッド・ブランチ司法長官は、現時点でファン氏や同社による犯罪の証拠はないとしつつも、調査を継続していることを明かした。ホワイトハウスの弁護士が証言前にファン氏側に指導を行っていたことも報じられている。",
+              "impact": "AI半導体で圧倒的シェアを誇るNVIDIAの経営不透明感は、ハイテク株全体のボラティリティを高める要因となる。米政府・議会による規制や調査の行方は、AIインフラへの投資意欲やグローバルなサプライチェーン戦略に多大な影響を及ぼす。日本市場においても、半導体関連銘柄の動向に直結する極めて重要なリスク要因である。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2wzd3ZPNk56NmFwSHpCQ2VFaDN3cmRaa2E3YURmYmJ0Z2xYN016dTdWQ1BUa2lLZ0UtUGViTnBydFNyU2FsNUd0cmd4bTNGQ2J6R1FpSk1GcWctV2dnVmZpdzlBOWRYNmozZ0FyZEU0R0lIN0FBN2ZQNjFNaWdwMFFlcFh5RkdUSkpkYkdTdWcwdnZNR3JaZzhkaDJnQ0czdGJpMmFrZWVvUlJBaXNRMTZsSTc0dXJfUkQ0R2w1ZzQwLUt4ZUMyWlNscGF2UQ?oc=5",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 5,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "トランプ氏、FOMCを前に「大幅利下げ」を要求しFRBに圧力",
+              "content": "トランプ次期大統領は、連邦公開市場委員会（FOMC）の開催を前に、連邦準備制度理事会（FRB）に対して「巨大な」利下げを行うよう要求した。FRBは利上げを検討しているとの観測がある中、政治サイドからの露骨な介入姿勢が強まっている。",
+              "impact": "中央銀行の独立性に対する懸念が再燃し、金融市場における将来の金利予測やインフレ期待に混乱をもたらす可能性がある。ドル安・ドル高のトレンドを左右するだけでなく、日本の金融政策（日銀の利上げ判断等）にも間接的に影響を与えるため、マクロ経済の動向を左右する重大局面といえる。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMHpRZEt2d3dEa0dnQUNhc2JpczBERmEtV184dThWRlYyb0hOWkhQSFVEY0hOZ0NiZTl4eFFrd0JrblRiM2FweC1SRjZMWUZidjZxbzQxOG5mYmtyUG9iR0d3cTVzNXVTMjBUWEpuX2pncVZROFdvVmpHb3pQM0Rabm1tUjlyX2lMSlJZQ3VpT1lVWjBISnNUaFhkR2VUQ2o2bm9GZkw3LWlkRkXSAbABQVVfeXFMUE41SFhhcGJMVWduV3lsSS12bjFRQ3YtNnJPb2NYZWowb0F2OGxydFMzVDZnOUdrUmlGZ2s3OGVOZk5OWWNQbjZBZFZwX0s3ZVVIdFREQU9ETWhzY1Qyc0Z2NHoyLWJ6dWFRRW85Q0pJU0thaWlSYTlIX2lqd3c4N29VWnNXbkJ1M00yQXNlV1pFRFAtVFpFdGNoVkNTbHU0b1hFVnRCWWh0bDVHa0lRLXM?oc=5",
+              "importance": 5,
+              "novelty": 3,
+              "japan_relevance": 4,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "イスラエル新政権樹立へ、ネタニヤフ政権終焉の可能性が高まる",
+              "content": "イスラエルのアイゼンコット元参謀総長が、議会の承認に向けた新政権樹立に合意したと発表した。これにより、長期間政権を維持してきたネタニヤフ首相が退陣する公算が大きくなっている。同時にイスラエル軍はハマスの軍事トップ殺害を発表しており、軍事・政治両面で大きな転換点を迎えている。",
+              "impact": "中東の政情不安はエネルギー価格（原油相場）の不透明感に直結する。新政権の対パレスチナ・対イラン政策の変化は、地域情勢の沈静化かさらなる激化かを分ける分岐点となる。サウジアラビアでのドローン攻撃など周辺リスクも依然として高く、グローバルな地政学リスクとして最優先の監視対象である。",
+              "date": "12/07",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSeExTRE5wYTJod3UwLTdDSTJmbFZCV3NmdGRwV1g5RnhUU2JabFViS24zWlVqYUY1cVpvcUpyQlJkT2VCS2JacjdBYWNXS0dGWnJudWFJdENXZ0RqUUg2TzFUV3ROdk9wRV9YbA?oc=5",
+              "importance": 5,
+              "novelty": 5,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
             {
               "headline": "エヌビディア、CEO証言の不透明感と内部統制の不備で株価急落",
               "content": "エヌビディアのジェンスン・ファンCEOが米下院の非公開公聴会で「Megaspeed」等の重要事項について「記憶にない」と証言したことが判明。さらに同社は内部統制の重大な欠陥を理由に四半期報告書（10-Q）の提出延期を発表した。これによりファンCEOの退任観測が浮上し、株価は急落している。",
@@ -431,81 +365,37 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "AIによる暗号解読懸念で仮想通貨急落、米当局がサイバーセキュリティ警告",
-              "content": "NSAの警告を受け、AI技術が従来の暗号化技術を突破し、デジタルセキュリティを根底から損なう懸念が浮上。ビットコインをはじめとする仮想通貨市場から約1.5兆ドルの時価総額が消失したほか、ゴールド価格が約3%上昇するなどの資産逃避が見られた。",
-              "impact": "金融システム全体および暗号資産の安全性に対する信頼が揺らいでいる。今後、ポスト量子暗号（PQC）への移行が全産業における緊急課題となり、サイバーセキュリティ関連銘柄への資金流入と技術刷新が加速するだろう。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYmhfcGlYLUdtZWxMbW96UXZYVGItQXFBSlE2S0VlcVRCQVF2X3c3dThSTDlCVDJUck9WZzdsMVJnUk5vLXppTFJtLTk4LTRSbVFvNmhJcXc1Vk10UjE5c3RIUlhRMjA3MVR1dUlmektsTXRxYndPSXhqcGJEdHk0WkpQT3NzSlVSSE85QndBTTg?oc=5",
-              "importance": 5,
+              "headline": "米株式市場が「23時間取引」を開始、週5日のほぼ連続取引へ移行",
+              "content": "米国市場において、月曜から金曜まで1日23時間の取引を可能にする「23/5」体制が歴史的なローンチを迎えた。従来の取引時間外でも現物株の売買が可能になり、24時間稼働するグローバル経済に即した市場構造への転換が進む。",
+              "impact": "投資家が地理的・時間的制約を超えてリアルタイムでニュースに反応できるようになり、市場の流動性と価格形成の効率性が向上する。一方で、深夜時間帯のボラティリティ拡大やシステム負荷の増大といった課題も懸念される。日本の投資家にとっても米株取引の利便性が劇的に向上する画期的な変化である。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5",
+              "importance": 4,
               "novelty": 5,
               "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "テスラとスペースXが合併検討、イーロン・マスク氏が巨大帝国統合へ",
-              "content": "イーロン・マスク氏が率いるテスラとスペースXが、クリスマスまでの合併発表を目指して協議中であることが報じられた。自動車、宇宙開発、通信インフラを統合する前例のない巨大企業の誕生が現実味を帯びている。",
-              "impact": "製造業からサービス、宇宙インフラに至る垂直統合モデルの究極形となる。テスラの時価総額評価を根本から変えるだけでなく、今後の宇宙ビジネスの独占的地位を決定づける可能性がある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9STUItM3BGWlRpNVhBZ1hpdUlfOGtIN1ViVm14Q1RWZ0dWWHFZSF96MDVqOUh0SGxuUVlGN0JYc0pDSVJmZm1DUV9FXy0tcHhGQ2FJTUI3MW5LSFRvSkhNSFFIeFFfalRBMW5UXzFR0gFzQVVfeXFMTl9tOTRLcmZGLWdiOGotZVBEWWljd1c3ZEkwOGZBcHhDaklJcXZQR3ZoNXo1d2tyM0NEQWwybVZpdWhPQ1ZHTHJ4MWdvdVpKbmhHclV2ZVV5Sjdhc2RGOWhKZnFhZ0syZ1I3T0ZUNmFQWDlRTQ?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "片山財務相と次期米財務長官ベッセント氏、為替動向で日米連携を確認",
-              "content": "日本の片山財務大臣と、トランプ次期政権の財務長官候補であるベッセント氏が協議。急速な為替変動に対し「高い警戒感」を持ち、日米が緊密に連携して対応する方針で一致した。",
-              "impact": "トランプ次期政権の経済閣僚との早期接触により、日本の通貨政策の安定性が期待される。ドル円相場における過度な円安進行を牽制する効果があり、日本の輸出入企業や金融政策に直結する重要な外交成果である。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pdDVGelI0WDhtOXp2U1k4bm9LLXdJZG0zUWNRTll2cGFSVmF3TmQ0VDRLdklfM3VpdHJWSnU4RDVWbUdRWVVVSWZRNTQ0RW9jY0F1a1NxQThlYkVZZXJXRFZ4dS1NcXhkUW5BNQ?oc=5",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "ロシア、AI搭載の自律飛行ドローンをキーウへ投入。戦況の質的変化",
-              "content": "ロシア軍がAIによる自律飛行が可能な新型無人機を投入。キーウ中心部への攻撃に使用されており、被害が拡大している。GPS妨害や電子戦を回避してターゲットに到達する能力を持つとされる。",
-              "impact": "現代戦におけるAI武器の実用化が一段階進んだ。自律型致死兵器システム（LAWS）の脅威が現実化しており、国際的な軍備管理議論や、防衛産業における対ドローン技術の開発競争を激化させる。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XN1pGT3NrV3NtbWVKOXY2bzZOaUhHQVR4NHBQV2dXUVNYUmplWDVjMHNYbVZKWE9HZWl6UTFCNV96X25LbkFlUWNRZjNaQVdOM0tJUFFYajJMZ1Fqc1FHSUNkX3RxdGNIaWJtNw?oc=5",
-              "importance": 5,
+              "headline": "ビットコインが「量子パニック」で急落、最高値の3分の1に低迷",
+              "content": "AIを用いた暗号解読（量子コンピューティングへの懸念含む）への恐怖から、ビットコイン価格が1ヶ月で半減し、最高値から3分の1の水準まで下落した。市場ではボラティリティ指数（BVIV）が過去最高を記録するなど、投資家の恐怖感がピークに達している。",
+              "impact": "暗号資産の根幹をなすセキュリティ（暗号化技術）への信頼が揺らぐことで、デジタル資産市場全体からの資金流出を招く恐れがある。Web3やブロックチェーン技術に関連する日本企業や、暗号資産を保有する個人投資家にとって、資産価値の激変リスクを突きつける事態となっている。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jQ1AtaTl0aHl0akszQmlYNEktdXJsQ1hzNXBnbjQ0U2MxNy1ORlp6OGxzbjV0aEhKV0Q4akd4ZGtRZDM1M3pnNy1lc0xsekJZQ1ZBVlgwQ1VSLUczREtnZEdjaEREb2Qtb2k5RQ?oc=5",
+              "importance": 4,
               "novelty": 4,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "米司法省、Nvidiaに召喚状。AIチップの中国密輸疑惑でCEO証言との矛盾を追及",
-              "content": "米司法省がAIチップの対中密輸疑惑に関連し、Nvidiaに召喚状を送付したことが明らかになった。米下院共和党議長らによると、同社の法務担当者がジェンセン・ファンCEOによる議会証言と矛盾する内容を述べており、迂回輸出の有無を巡る捜査が本格化している。",
-              "impact": "世界最強の半導体企業に対する司法当局の介入は、米中ハイテク覇権争いの激化を象徴している。捜査進展次第では対中輸出規制がさらに厳格化され、世界的な半導体サプライチェーンとNvidiaの業績に甚大な影響を及ぼす可能性がある。日本市場においても半導体関連銘柄のボラティリティを高める要因となる。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3F_eGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "東京電力が抜本的組織再編、原発除く新会社に外部資本を過半受け入れへ",
-              "content": "東京電力が原子力発電事業を除く事業部門を新会社として分離し、外部資本を50%以上受け入れる方針を固めた。国は重要事項への拒否権を持つ「黄金株」を保有することで関与を維持しつつ、民間資金の導入により経営の効率化と福島第一原発の廃炉費用の捻出を図る。",
-              "impact": "日本のエネルギー政策における歴史的な転換点となる。実質的な国有化状態からの脱却を目指す動きであり、電力業界全体の再編や、将来的な送配電・小売り部門の競争環境に大きな変化をもたらす。投資家にとっては、東電の資本構成の変化が大きな注目点となる。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByYlFtY3BNTDQyWUc1Y254allWQVV2dEg0WVN0SHp1ZEdDSENrNldtaXdtN29oWWhtMFc5cU1EN3VGWmFQVnpPMmRWS3E5ZXBOdFBLM2pJUlUzNmpIVW1RWFpHM000YVNfMERITFE?oc=5",
-              "importance": 5,
+              "headline": "キオクシア、最大2.2兆円の巨額自社株買いを発表",
+              "content": "半導体大手のキオクシアが、最大2.2兆円にのぼる大規模な自社株買いを実施することが分かった。この動きを受けて日経平均株価を支える要因になるとの見方が強まっている。また、世界の防衛企業売上ランキングでは、三菱重工業が日本勢トップの28位に入るなど、日本の製造業の再評価が進んでいる。",
+              "impact": "国内史上最大級の株主還元策であり、投資家心理を強力に下支えする。キオクシアの親会社であるソフトバンクグループや関連するデバイス産業への波及効果も大きい。日本の半導体産業が構造改革と資本効率向上に舵を切っている象徴的なニュースである。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0talQyNk9DMkFsWnNFeTNXSVhhOUlybXAwTWpfSVJSN2d3WWduTll3bGlzZUlfVVdsd2VFQURiUUd4ZE5WQk1xSjR2OUR2NThEUEhIVmVVZ2h5NjdPblRvVENYMl8yQ2hpSm5XUg?oc=5",
+              "importance": 4,
               "novelty": 5,
               "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "米NSA、AIによる暗号解読リスクを警告。耐量子計算機暗号への即時移行を要請",
-              "content": "米国家安全保障局（NSA）は、フロンティアAI企業からの警告を受け、政府機関および重要インフラ運営者に対し、暗号化システムの即時アップグレードを求めた。AI技術の進展により既存の暗号が突破される懸念が高まっており、耐量子計算機暗号（PQC）への移行を急ぐよう通知している。",
-              "impact": "AIがサイバーセキュリティの根幹を揺るがす段階に入ったことを示している。金融、防衛、通信などあらゆるデジタル経済活動の基盤が再構築を迫られる。技術的には暗号資産やブロックチェーン、さらには機密通信の将来に決定的な影響を与える、グローバルな技術的課題である。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsNDJROW9PQ3k3dGJiQ1c5cXVNazhSbC1HR1diVUpXZXdMemxKSENDZV81R1FjVi00WjRXaU40RjdJTEpCdV9GcG1vaGNQV2RiblkzekVCMldUcHgtODBfU1kxemZoNFFaVFZHX1U1eW5NbTZK?oc=5",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
               "headline": "米国株式市場が23時間取引へ移行、投資環境が世界規模で激変",
@@ -596,70 +486,15 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "エヌビディアCEO、米議会で証言。投資家への虚偽説明を巡り追及受ける",
-              "content": "エヌビディアのジェンセン・ファンCEOが米議会公聴会で証言。ウォーレン上院議員らから、AI市場の見通しや供給体制に関し、公衆および投資家に対して不適切な説明を行ったとする激しい追及を受けた。",
-              "impact": "AIブームの牽引役であるエヌビディアに対する政治的・法的リスクが露呈した。当局による規制強化や訴訟リスクが強まれば、半導体セクター全体の投資心理を冷え込ませ、サプライチェーンにも波及する恐れがある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUJBa0F3aVpiMkwzbFF2R1gySzNIMm95dUZBQTIzZUVaNTF6bHZvOFFBYUcyYVQ3Q1JCdGo5cHh0ODZRWXhKOFFYYVFuZUFNUjBVVnlqaHBwU3dJR01FYTIzSHJIOEZpcmxwOE9NNDI4bWtJWnd6WWVNMXV6UUwxWjA0VzBVRl9DWlpQODhTVHMwM01RTGMwOU80d1Nua2hPWE1Ca3E5bWVrdjUyMk1jdURpVFpIZlBoVjdCT1pTbmZfbWVHRnRpQXRDTzlHWG8xT04yMw?oc=5",
-              "importance": 4,
+              "headline": "NSAがAI駆動の暗号化研究の制限を検討、サイバーセキュリティの脅威に対応",
+              "content": "米国家安全保障局（NSA）は、AIを活用した暗号解読・暗号化技術の進展に伴い、関連する研究や業務への制限を検討している。OpenAIやAnthropicなどのAI大手も、暗号攻撃への悪用を防ぐ取り組みを加速させており、AIとセキュリティの境界線が再定義されている。",
+              "impact": "AI技術の軍事・インテリジェンスへの応用が制限されることで、民間のAI開発のスピードや方向性にも規制の枠組みがかかる可能性がある。サイバー防衛は国家安全保障の核心であり、ITインフラを担うエンジニアや企業にとって、技術開発の倫理的・法的基準が変わる大きな局面となる。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5",
+              "importance": 3,
               "novelty": 4,
               "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "キオクシア、北上工場拡張と米ADR活用による投資家層拡大を計画",
-              "content": "半導体大手のキオクシアが、岩手県北上工場の隣接地に新用地を取得し事業を拡大する。同時に、米国預託証券（ADR）の活用を検討しており、海外投資家のアクセスを容易にする狙いがある。",
-              "importance": 4,
-              "novelty": 3,
-              "japan_relevance": 5,
-              "impact": "日本の半導体供給能力の強化に加え、資本政策のグローバル化を象徴する動き。国内製造拠点の強化は、地政学リスクの中での半導体安定供給において極めて重要な意義を持つ。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TckhKaHI2SXYxbEd0ZnlwZnVNOXpGNXpkZTBxUkR4bFV6N3Z4YnJELWpLYlhheHRoUEM0OFI1T1B5Y2ZTM3dwdC1tWXJuTHRYbjVndmhPTWMwX0VoQklaczVEWG9YZ2NuQTlrLQ?oc=5",
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "マイクロソフト、6万人規模の早期退職優遇措置が最終局面へ",
-              "content": "マイクロソフトが提示した過去最大規模のバイアウト（従業員買い取り）オファーの期限が迫っている。AI分野への戦略的投資の原資確保と、組織のスリム化を狙った異例の規模の人員削減策として米産業界が注視している。",
-              "impact": "テック業界における「AIへのシフト」に伴う痛みを伴う構造改革を象徴している。同様の動きが他のビッグテックにも波及し、エンジニアや一般職の労働市場構造を劇的に変化させる可能性がある。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iekxlRkJHbDI1Nk41aVpQYWpxdUdrWXdSYXVwSjZNeEM3X2JJLUg5aUNuaWYydHFfNWxYNk9reGFhazZmcTZleE9YSEFaQnlIMTloYTlQb0ZIeEtwQnFzY0JQYU9rLXpKN1phMkI5RHRYeUYzVFVOVGx3Z9IBgAFBVV95cUxOaVVVSzRDaThpNnpGWHRfaXJFMGFBRHpKWlVrX0NaUFlOVjlOcW9MT280V1lpNlBKS2Q4YU9zUmk2MndDT1pfcjRGc0hyV25tWXUzRnNHWU1FTl9rYS1zVWxHLXhFZ0F5dGdYbGVCSmVEZllzVnFkejNnUEV1cGl5bw?oc=5",
-              "importance": 4,
-              "novelty": 3,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "米議会、中国製電気自動車（EV）の米市場完全閉め出しに向けた採決へ",
-              "content": "米連邦議会の議員らは、中国の自動車メーカーを米国市場から実質的に排除するための法案について採決を行う準備を進めている。中国政府による補助金や国家安全保障上のリスクを理由としており、中国製車両のみならず、メキシコ等を経由した迂回輸入も阻止する構えだ。",
-              "impact": "米中貿易摩擦の新たな激化ポイントであり、世界の自動車産業のサプライチェーンを分断する決定的な動きとなる。日本の自動車メーカーにとっては米国市場での競合が減る一方で、部品調達のグローバル最適化がさらに難しくなる。自由貿易体制のさらなる形骸化を示唆している。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXN1M0QxaDdMOTRSSV9helpiYkdqOWFvMElXTHR0b1dMZXYwb1RJRElMQUp3eDhJaE1kSkk1dm16LWliYUxKOVZEV2NNVXhxM1o4aVJCbkt4b05ueVE3UExrVlU4eWdLMzctNzlOU1d4OGpmUlFIY29wOW53M3JZR9IBhgFBVV95cUxPZmlVVVp6X3AxQVNxYmI3Zkl1V1h1UldCUHV5Y3JIRUVwc3BiUzgyemZka3RiVDFQNHdsYmVheHFlYm05NlpDQ2ZQN2JYWEcySzNLbVg5emdDejBrY2NpR3dBYnl5YzJ4VUJwTEdnaFVqWDZ6dzY2SklQUVZoRXkyRlZXVXlrQQ?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "日本政府、社債市場を300兆円規模へ倍増計画。銀行融資を補完する成長投資を促進",
-              "content": "政府は、現在約150兆円の国内社債市場を300兆円規模へ拡大させる成長投資計画を策定した。企業の機動的な資金調達を支援するため、発行手続きの簡素化や投資家層の拡大を促し、間接金融依存からの脱却とスタートアップ・GX分野への資金供給加速を目指す。",
-              "impact": "日本の金融構造を大きく変えるマクロ経済政策である。長期的な低金利環境下での資金循環を改善し、経済全体の成長底上げを図る狙いがある。金融機関にとっては融資業務の在り方の変化を迫られる一方、資本市場の活性化は証券業界にとって大きな商機となる。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2UnVtN25hTlB2R1h1VWJkNDZqSTlQcmxGNWdUdm1BVncwd2xFTmdxT2J4Ri1QX1hJVUdib08tZmxYb0lrSWJGdUo1ZU16SEYwTlFTTGROWmFrd3lLWUVZb0JRQnNaTkJvWVVKZA?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "ラピダス、主力AI半導体の量産時期を延期。2027年度の先行顧客向け試作は維持",
-              "content": "次世代半導体の国産化を目指すラピダスが、主力となるAI向け最先端半導体の量産計画を後倒しすることが判明した。ただし、2027年度に予定している先行顧客向けの小規模な供給計画は維持する。巨額の資金確保や製造技術の確立に時間を要していることが背景にある。",
-              "impact": "日本の半導体戦略の成否を握るプロジェクトの停滞は、国家的な産業競争力に影響する。先行するTSMCやサムスンとの格差を縮める難しさを浮き彫りにしており、今後の追加の財政支援や民間投資の判断に厳しい目が向けられることになる。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9icmtmLWlKeVFzcGtQYjdwbkszQkhUZmd3MWhfb0dRNmstN01VQ3B3WkRrV0dXVTBrX1hxcmNZaGVqWEp6WDFhbXB4NnBtREpXMDJ3MmxENDZPSzJjaTNGOUxUNnhYZ0dQcWdGNQ?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
               "headline": "三菱商事、米国で「ガシャポン」100店舗展開へ。セガ・タカラトミーと新会社",
@@ -671,39 +506,6 @@ window.newsData = {
               "novelty": 4,
               "japan_relevance": 5,
               "fetched_at": "2026-12-06T10:45:16.097421+09:00"
-            },
-            {
-              "headline": "EU、Metaを公式に非難。AI詐欺広告からのユーザー保護に失敗",
-              "content": "欧州連合（EU）の規制当局は、FacebookやInstagram上で蔓延するAI生成の詐欺広告からユーザーを守る十分な措置を講じていないとしてMetaを非難した。改善が見られない場合は多額の制裁金が科される可能性がある。",
-              "impact": "デジタルサービス法（DSA）に基づくプラットフォーム規制の具体例。AIを悪用した世論操作や金融詐欺に対する企業の責任が強化され、SNSビジネスの収益モデルに修正を迫るものだ。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZkY3aEs1eVdoaUdseFpuVFJLNm1lNTU0b1BiUlZueDhtWXJJNTlUdVZuN1huNXk1OUFOcy1qUjFpUWIwYk1ObEI2bU04NDJMdW94SnlmOHFNdmtnR1pXcklBLUo4ODJLVkRTMUVLZ1VCMTExeDB5ck1Zd0FfS2pCM2plbzNMQUc5NVU1WEZxN3Bwdi1yazlxYUlNbDA3YTZRQVBJNDhUNnQ4MndaU2F6SzVuZ2Z4aTREVzdJ?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "公取委がウーバーイーツを調査。飲食店への「価格同一」要求による独禁法違反疑い",
-              "content": "公正取引委員会は、ウーバーイーツが加盟飲食店に対し、店頭価格とデリバリー価格を同一にするよう求めたり、他社との契約を制限する専属契約を強要したりした疑いで調査を開始した。プラットフォーマーによる「最恵国待遇（MFN）条項」の濫用が争点となっている。",
-              "impact": "急成長したギグ・エコノミーにおける独占禁止法の適用事例として重要である。プラットフォーム運営企業による優越的地位の濫用が規制されることで、配送手数料の構造や消費者が支払う価格設定に影響を与える可能性がある。他国のプラットフォーム規制の動向とも連動する動きである。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1icFZuNTNOM1F6QWF5XzBFRHZNWnNTVERyR0NEaC16SW5henJIb0ExckpEM3E3UHh4eFRETlRmZjREbXI2MTIyaDdPZWw1M0MzNGlDcXhMVFIzNjVIM2NBb3VpMi1UZi1yNVNNTg?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "ヤンマー、北欧のサーモン養殖設備大手を買収。1000億円で食料生産事業を強化",
-              "content": "ヤンマーは、ノルウェーのサーモン養殖設備大手企業を約1000億円で買収することを発表した。北欧の高度な自動化・デジタル化技術を取り込み、農機具中心のビジネスモデルから、グローバルな食料生産ソリューション企業への転換を加速させる狙いがある。",
-              "impact": "日本企業による戦略的な海外M&A事例。気候変動や人口増加に伴う食料需要の高まりを背景に、成長性の高い水産テック分野へ進出する意義は大きい。日本の製造業が持つハードウェア技術と北欧のソフトウェア・システム技術の融合が注目される。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wclRqRWQzRl9aZ1dPZ1dYcFB2QXdXVl9tZnRWbkRCRXBpTzFMMjZoVFUwVG5hSU41VkxnZXUyOEVsUlNBMngwV0RlSXMzZlh4LThjcHVBUk14WXotaDZrdnlpbndQYl9aaGh4RA?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
             }
           ]
         },
@@ -711,6 +513,39 @@ window.newsData = {
           "genre": "TECHNOLOGY",
           "title": "テクノロジー最前線",
           "topics": [
+            {
+              "headline": "Apple、AIエージェント向けApp Storeを検討か",
+              "content": "AppleがAIエージェントのための新しいApp Storeの構築を検討しているとの報道。単なるアプリ配布を超え、AIによる商品購入などの商取引（AIコマース）への関与が示唆されている。",
+              "impact": "モバイルプラットフォームの収益モデルが、従来のアプリ内課金からAIエージェントによる行動・購買代行へとシフトする可能性があり、プラットフォーマーとしての戦略転換点となる。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5",
+              "importance": 5,
+              "novelty": 5,
+              "japan_relevance": 4,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "Intelの複数世代にわたるCPUに修正不能なハイパースレッディングの脆弱性",
+              "content": "Intelは、複数のCPU世代に影響を及ぼす新しいハイパースレッディングのバグ（脆弱性）を確認したが、修正プログラムを提供する予定はないと発表した。",
+              "impact": "修正されない脆弱性の存在は、企業のサーバー運用やクラウドインフラにおける長期的なセキュリティリスクとなり、ハードウェアのリプレースを早める要因になる可能性がある。",
+              "date": "12/05",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWXR6OUJvdURtWmp0YTJpRFFDLXlmX2lsVHBkNFIxZHZiWl9ZVEE0LTFwV0FQTkpPV3FzZDA2ckdkd3dVNHFibFhZY3lOS0ltLVl4WjliT1NLQXpGYm1tRzJpbHl5WlVkcklNOGlYazlQZmxHajc3UnNreHBmNm9IR1BQOGwtR084TWZESTdrZ3N4MWttempmOXRfa1BEY3ZIcGlvS05CMXBYM1pMMUZuQVdIVTRhQkZHYnFpRDdEQ04?oc=5",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "司法次官、Nvidiaの犯罪性は「現時点で認められない」との見解",
+              "content": "トッド・ブランチ司法次官は、Nvidiaに対して進められている独占禁止法関連の調査において、同社が犯罪行為を犯したとは考えていないと発言した。",
+              "impact": "AI半導体市場を独占するNvidiaに対する米政府の姿勢が、過度な規制や訴追よりも、産業競争力の維持を重視する方向に軟化する可能性を示している。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVdOUDBBS2Ftbk90eF8weFZYUXFrall6X2FVMDY4QTZPdVIyUDFBQldzOVdjOFgxWjVydnFIcmVjdFB6T0JTTW11VUt5c25MdGhvZUhIVUd4M3cxS2EtTnJweE5Oc0JuMC01bXMybk9meXg4SUNJOTNxNlozLW1LTEV1RTRZbUQ3SnZyR2RWQjJUWEdlSVJYWDlJQmdmWGxJbGs0Z0JYdDc?oc=5",
+              "importance": 5,
+              "novelty": 4,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
             {
               "headline": "Intelの複数世代CPUにハイパースレッディングの脆弱性が判明、修正予定なし",
               "content": "Intelは、複数のCoreプロセッサ世代にわたるハイパースレッディング機能に脆弱性があることを認めた。現時点でこの問題に対する修正プログラムの提供は予定されていないことが報じられている。",
@@ -778,59 +613,59 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "Googleが新AIモデル「Gemini 4」を発表、応答速度の向上と能動的な発話を実現",
-              "content": "Googleは最新の音声AIモデル「Gemini 4 Live」および「Gemini 4 Live Translate」を発表しました。従来のモデルよりも応答速度が大幅に向上しており、ユーザーが話し終わる前にAIが先読みして発話を開始できるレベルに達しています。",
-              "impact": "リアルタイム対話におけるレイテンシ（遅延）の解消は、AIとのインターフェースをより人間に近づける画期的な進歩です。カスタマーサポートや同時通訳、パーソナルアシスタント分野での実用性が飛躍的に高まり、音声AI市場の競争をさらに激化させます。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zdmFuWlNENV96LVpJY1RJNjItaHd0REFwNG4zZUIzWlBvWWVQVTF2WDJvdE5JLWhOQzFiSllkVUIyNzJzRExPNnJZS0gxY2k4MnFCa2pBOER4M0g5V0p3LUlyaFhHR2lEc0FqV1FHWWcyTDg?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "Amazon、AIエージェントによるサイバー侵入実験を報告　12.7分で94のアクションを完遂",
-              "content": "Amazonの観測によると、自律的なAIエージェントがわずか12.7分間で94回もの侵入試行アクションを実行し、複雑なサイバー攻撃を完遂したことが明らかになりました。人間が行うよりも圧倒的に高速かつ組織的な攻撃が可能です。",
-              "impact": "AIが悪意を持って利用された際、従来の防御策が追いつかない「AI兵器化」の脅威を実証しています。企業はAIによる攻撃を想定し、AIを活用した動的な防御システムの構築を急ぐ必要があります。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3hIRUFqTlU5MUVYaTFkV1pmWHBNMVM0MVNsZlEyRkNtU2RfbTJMeG9vbDdaYW9IQnRKam1iT2pnZUVhV1B2WE9nRXRNX2NGbkU2Y3Q3bENnMEIwa2JtVjFJUjRJd0liS3M1SzQ2R3owT1JWMXRNeWdDQjdGcjlFU1ZVVm9hNEtjMU9PUTdqSWNnVmx0UG1CNXc2UWhPQk5uUnBreEE4UEo1QmtJbnZOYmxqbDVacmlJZWZhMXJPdGJpbzBKaUFfajJjb1dBUQ?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "Zoho、開発者トレーニングを中止　AIがプログラミング職種を代替すると判断",
-              "content": "ビジネスソフトウェアのZohoは、今後の雇用確保が困難になるとの予測から、開発者の育成トレーニングを停止しました。AIがコーディング作業の大部分を自動化し、ジュニアレベルの開発者への需要が激減すると見込んでいます。",
-              "impact": "生成AIの普及がエンジニアの教育モデルや労働市場に根本的な変革を迫っていることを示唆しています。エンジニアには単なるコーディングスキルではなく、AIを活用した設計や高度な問題解決能力が求められる時代への転換点です。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOazV1QWJBbWlLbnFsNXkxRERSak9Ccnlta3ZfU2dma2tPd3JRcHFDaHAzQVVqRUp6YlFzeF94d1duXzhzSlE3YjJ2YUszUzZLaGJHTXd0QVlDN3dvVDQ4c0tmMFZMcVNuSlJqY1dqRm01SXZ6dU44TUJ1a1pBTjhXb3dpTWZVNEVZc1hjSFNzUS1qQzJpYmtnTWFmWE8tT0xpcVJTa09RcUd1Zno2YzNzSFg0WnVJUW5mcVZPSnhNNXI5NFNa?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "Amazon、Blue Originに120回の大型ロケット打ち上げを発注　衛星網構築を加速",
-              "content": "Amazonは、ジェフ・ベゾス氏が率いるBlue Originに対し、大型ロケット「New Glenn」による計120回の打ち上げを正式に発注しました。衛星インターネットサービス「Project Kuiper」のインフラ構築に向けた巨額のコミットメントです。",
-              "impact": "Starlinkを擁するSpaceXに対抗する衛星通信インフラの構築が本格化します。物流から通信、クラウドまでを垂直統合するAmazonの戦略は、将来的に日本のリモートエリアや災害時通信手段にも大きな影響を与える可能性があります。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYm0yNVdqZGtYcWdCSlpxVlR4aVhtaDhXZDhUWjdhNGs0Q21CVm5VZnJKZm03cVprdTJleUVlZmNiTjNZcDBFZFBFZUdQdGZYeGY3ZnV2c2oydnAwRVRIZmJOdzJFeUhtUFRKV2lqNnZXb0h4QkNNVzA1blNlZF9PMWQzSUMySy1xcGh6MEpvZmR1RnVlLWpTQnpaM2pMSmdMcC1FU2tOa25vRmdFb2MxNURpWQ?oc=5",
-              "importance": 5,
-              "novelty": 5,
+              "headline": "Steam、大量の「AIスロップ」により開発者イベントを中止",
+              "content": "Valveは、AIによって粗製濫造された低品質なコンテンツ（AIスロップ）の氾濫に対応できず、2月の「Steam Next Fest」を中止。インディー開発者のサバイバルが脅かされている。",
+              "impact": "生成AIによるコンテンツ制作の民主化が、逆にプラットフォームのキュレーション機能を麻痺させ、正規のクリエイターの露出機会を奪うという負の側面を浮き彫りにしている。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRjViWTdYT21tQjNWQTVpQ3JPVFRzX0M1YXNCZnNWbmRrNE9iVkpSR3RKbFI3MFpLVEs5QTdQNFQ4MjVOQzRLUDM1bVFqWkJScnd2N0ljTDc1d3NteDlRd1RhdHNkTko5aWxuOWVkMHpoYmp5Y0dQTVk1eEJBRjNRN2phZkJTQllwSm94N2otQjF1aU9Ha1k4ZDg1aHNCNTN5SmUxY05VUGEyMy1xQUt6LQ?oc=5",
+              "importance": 4,
+              "novelty": 4,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "英サイバー当局CTOが警告、現在の暗号技術に「未公表の脆弱性」が存在",
-              "content": "英国の国家サイバーセキュリティセンター（NCSC）のCTOが、現在の暗号技術に未公表の問題があることを示唆しました。直ちに脅威となるわけではないとしつつも、将来的なリスクを見越した注視が必要であると述べています。",
-              "impact": "量子コンピュータ時代の到来を前に、現在の暗号プロトコルの信頼性が揺らぎ始めています。暗号資産、機密通信、オンライン取引の根幹に関わる問題であり、耐量子暗号（PQC）への移行議論をさらに加速させるでしょう。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVHNEUzJwaWgyNHp0bGFUWUlmN1VqQzFpaF9uRnM5cjFSbU9yY05ZLWV5UjVOaWIwQ3ZwaG5wNzl0MVdTSGdQeGtnX0tKU1laQmwwT0gwem1hQ0Zoby1qblMtQktCUW9lblZPTWliQUtIcVJRZkt0djY3MEN2SGtWaDdjTjBUQUpsUlF6NXFpb3JsXzY3QmZmckxmZ3ZTZHlPRjJqWnh4ajFXVlY4dXM0Y1NrNFJPWmtzdG1vSmhmb3NxQjRieWJzbHZvejVYQy02eV95OWFvZ3lrMVk0MjF6UmZiNC1ZM2NTX2x0eFNKaw?oc=5",
-              "importance": 5,
+              "headline": "Vibe-codingの旗手「Anything」が閉鎖、1億ドルの評価額から1年",
+              "content": "AIアプリビルダーを提供し、いわゆる「Vibe-coding（雰囲気コーディング）」で注目を集めたスタートアップAnythingが、1億ドルの評価額に達してからわずか1年で事業を終了した。",
+              "impact": "AIによるノーコード開発への期待値が極端に高まった「AIバブル」の一角が崩れたことを示しており、実装力のないAIツールの淘汰が始まっていることを示唆する。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbFNkZV9nR3ktRUV3UVpHanNLeGN2NXdWVzRVdzVEVGdFZlVNa1Nuck5GR0RGa181MExHS19iM093bjVic1VaS1RyQnVCaVBDRUc2b25HVXpkbUowZ1NxSEdaNnVxdm1FYTVIbmwtM0lJZUt6Q1ZrVnAycS1PcXg5WnJOTS1ma3Y4M0FYc2ttTWNJWG9FdFRleEJDUkhHZ1FLYXdmaUl1Q0dhU245Y0NVQWNYQWNYUXBOUTBhS3NNMDF5RHY2c25EWnVn?oc=5",
+              "importance": 4,
               "novelty": 5,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "Infosys創業者、AIを理由とした新卒採用見送りは「ビジネスを殺す」と警告",
+              "content": "インドIT大手Infosysの創業者は、AIの普及を理由にエントリーレベル（新卒・若手）の採用を控える動きに対し、将来のリーダー育成を阻害し企業を破滅させると批判した。",
+              "impact": "AIによる労働代替が進む中で、いかにして次世代のIT人材に経験を積ませ、組織の持続可能性を担保するかという、IT業界全体の構造的な課題を指摘している。",
+              "date": "12/07",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOVdpSHFLQXk3amdDaFNCS0VVaHhwNnJtY2VWcElTTnhnMXhiNXc5VzFual9KQ1E3QlV0dFI2dnRpeGk5bU9GY1JYVU11b1k5S001Zk83OGU0RU9oTGZXUXJrWVVpaEcwU0xCY0g4VjM2dmpYaHhjYUpuVDVjTXR5U0sxVWY3V0tRMzZmSDBGYVd5Uy1uN0p6MVZLdGFmTFJDOVBHbHJnQ1FWdTI0T213MEUyc3lIOHd3VmdPWUlSc2lpMUZWRFpta3h5M3poc2l5?oc=5",
+              "importance": 4,
+              "novelty": 4,
+              "japan_relevance": 5,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "Apple、iPhoneの代替ではなく「AIのためのiOS再構築」が必要との分析",
+              "content": "Bloombergの分析によると、AppleはiPhoneというハードウェアをAIデバイスに置き換えるのではなく、OSレベルでAIファーストな体験を再定義する必要に迫られている。",
+              "impact": "AppleのAI戦略が単なる機能追加に留まらず、ユーザーインターフェースやアプリの在り方そのものを根本から変える可能性を示唆している。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWo5Nm41OVY3UzE2bU9zbUxUOVRWeUlCQUlldzkxaDRZanZnN3poeHFRcU9mTFptb3RTdDVaQ3N6WTM3dGM1aFF4YjF5eExnWC1zajdXTEV1MEctVlRHLThPZFpyeWJDRmRUNXJMektkMGJaci1uZFBVLUFObVRNZlRxeVREY3lUejNENVJobHJNX09pcl9KU01qeDJMZlExOWNyaGNTNDBnd29mUGlVVTNZTkZmblpKRVgwamtpM1d2OGYtd1J1WHJtQ0JlUQ?oc=5",
+              "importance": 4,
+              "novelty": 3,
               "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "Motional CEO、Hyundaiとの連携によるロボタクシーのスケーリングを議論",
+              "content": "自動運転開発のMotionalのCEOが、Hyundaiの製造力とAI技術を組み合わせたロボタクシーの商用展開と拡大戦略についてTechCrunchで語った。",
+              "impact": "自動運転技術の社会実装において、ソフトウェア開発力だけでなく、Hyundaiのような伝統的自動車メーカーの量産能力と統合されることがスケーリングの鍵となることを強調している。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbFFWUGtjeUl0OThWRDdIQm4zZUpKTkZTQWZwOVJreGFJenlWWEhObnlaQ09HWmxGSC1NaWZVYzU2QnY4bnVQeGJmSXNENWlzQ2taNThzSXl1RC15RVZDTjdpeHRqVWh3Tk5kRnBPZzFHYnA5OUxlY3gya3ktU3FyOVNSX2EyZDVQOW4tQmZOQWhWQ3pRTDNaY1NMQzhoVV9Za3RGVlQzdm9hUGZxcEd4TDFnRzZESTM3?oc=5",
+              "importance": 4,
+              "novelty": 3,
+              "japan_relevance": 4,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
               "headline": "OpenAIとAnthropic、暗号技術の新たな脆弱性はAIへの「即時の脅威ではない」と表明",
@@ -932,50 +767,6 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "Nvidiaのジェンセン・ファンCEO、中国向けチップ販売を巡りエリザベス・ウォーレン上院議員から追及",
-              "content": "米国上院のウォーレン議員が、Nvidiaの中国向けチップ販売およびトランプ次期政権との関係についてファンCEOを厳しく批判しました。輸出規制の回避疑惑や、国家安全保障上のリスクを懸念した政治的な圧力が高まっています。",
-              "impact": "AI半導体の王者であるNvidiaに対する政治的監視の強化は、同社のグローバルサプライチェーンと成長戦略に影を落とします。米中テック冷戦の激化により、日本の半導体関連企業も輸出管理の更なる厳格化を迫られるリスクがあります。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXdEOHNTV3JvdVdXdEpKUEhEN2ZwbS1yUnNyNDhyNDhQUlppbDdYaTlxVDdXQ3hKdW9NWGtyRjV1elpTOVZxUG1uYURnbThEQ0ZxUmtqNmExc0x3dkdZd1d1aUpRU1lEUHBnWEJTOF9PNDltUzd0V3ZRQU1XdEdFNmtCelhET1NOakdKbkdxRG4tMmxCNjdWc1B6QWRoVllYNldncWdR?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "欧州のサイバーセキュリティ企業Aikido、評価額40億ドルでユニコーン企業へ",
-              "content": "ベルギー拠点のAikidoが最新の資金調達により、評価額を4倍の40億ドル（約6,000億円）に引き上げ、欧州で最も価値のあるサイバーセキュリティ・スタートアップとなりました。開発者向けに簡素化されたセキュリティプラットフォームを提供しています。",
-              "impact": "ソフトウェア開発とセキュリティを統合する「DevSecOps」の需要が世界的に急拡大していることを裏付けています。複雑化する脅威に対し、専門知識がなくても導入可能なセキュリティツールの台頭は、国内企業のDX推進においても重要なトレンドとなります。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdBcjRESlVfdURzRGtSbUx2UnAwSGZFVTdLeE5lWENtZlFpVUZJMlpzME5kb21tV3dhMVA2WVptcF9KYUs4UnJtdzcxMEVyMnVMWUdoQ0E2RXZJeHA4OG9kaFV1NFFqeTdXUGFwUUZySFNpeFRZZWk2dXdpMEJEWVUxWkcxM1hWeTZvV3lMdVhzaHpCY1pianY4ODZQVUYwck4tYmgyTFZ2NlhrajhPaXVsLXFyX01NYldNOWZFOHgxTXc?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "Foxconnがサイバー攻撃の被害を確認、攻撃グループは1,500万ドルの身代金を要求",
-              "content": "電子機器受託製造最大手のFoxconn（鴻海精密工業）がサイバー攻撃を受け、システムの一部に影響が出たことを認めました。攻撃を行ったグループは、データの公開を盾に1,500万ドルの支払いを要求しています。",
-              "impact": "Apple製品などの製造を担う同社の被害は、世界的なハードウェア・サプライチェーン全体に遅延や混乱を招く恐れがあります。製造業におけるIT・OTインフラの堅牢化が改めて問われる事案です。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcko1b1JFUmdLWDlNTDNDaXAyOUllV0M4SWt5NWphenlmYWt5bTNGa0htV2F0UkJLT3BUR1N1OF91R09YampLQmF6TEhvcGRVMGRRSWVsTWhacWZ3TUJjX1FtbmgxTHpPTG12d2RHOG1jT0lRN2M5UzNoSnNrQ1dSZ3dKNGNGbTFDbzZjeEZkUDRWX2ZtalNzSmd4WDdZOExLR1V4N3RNX2NPZkkzd09tMTlVZWQxdXdw?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "Ford、新型電気トラック「Fathom」でチップレベルから自動運転を再設計",
-              "content": "Fordは、次世代電気トラック「Fathom」において、独自の半導体設計を軸としたハンズフリー運転システムを導入します。車両の演算基盤から見直すことで、より高度で統合された自律走行性能の実現を目指します。",
-              "impact": "自動車メーカーが単なる「車作り」から「チップからソフトウェアまでを統合するテック企業」へと進化していることを象徴しています。SDV（ソフトウェア定義車両）化の加速により、従来の自動車部品サプライヤーの構造が再編される可能性があります。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRVFra295U3M1Mi0yV01ZX0VuN3cxQVZBRDBhajI5UzlLdUZJMjBxU2kxaHBjcW1HX3ZwUWxNUkw1UnVTd3dBSmk1Y3YzVDRmRE5HWkJCUWZXYURXODJzUGtMVWdPeFpVX0NIYUIyQ1JWRU5JYWEtOWtkWFlvaVVrNjNDLVo0VlZIQU01N2dETFQwUDBIQ3FSaHFBV0F2SUVsWDl4VmRFWVdKczkzejhNVUZvUHFyQkQ3eG1vVEVIYWhBQQ?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
               "headline": "テキサスA&M大学、光駆動の極薄宇宙船を開発。20年でアルファ・ケンタウリ到達と推定",
               "content": "テキサスA&M大学のエンジニアが、髪の毛よりも細い光駆動の飛行体を構築した。この技術を応用すれば、地球から約4光年離れたアルファ・ケンタウリへ約20年で到達できる可能性があるという。",
               "impact": "従来の化学ロケットでは不可能だった恒星間航行を実現しうるディープテックである。深宇宙探査のコストと時間を劇的に削減し、次世代の宇宙開発および通信技術にパラダイムシフトをもたらす可能性がある。",
@@ -1037,6 +828,17 @@ window.newsData = {
           "title": "ディープテック・サイエンス",
           "topics": [
             {
+              "headline": "van der Waals物質における室温量子もつれの実現",
+              "content": "パデュー大学の研究チームが、van der Waals材料内のスピンにおいて室温での量子もつれを観測した。これまで量子情報の維持には極低温環境が必須とされていたが、この発見により常温下での「不気味な遠隔作用（spooky action）」が確認された。",
+              "impact": "量子センシングや量子コンピューティングの冷却コストを劇的に削減し、より効率的で実用的な量子デバイスを一般環境で運用可能にするための重要なマテリアルサイエンスのブレイクスルーである。",
+              "date": "12/04",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vbUk4X0xuNnVfcVEtcWZrbHppOFlWdmtMdDNLRUE2QjJ2X1JoSVdMaFo4Q2Y1R0FBY1kwb3hmdzNiUFZzMTcyLWstMGVra2VsN25pODdIa3M2R09Qd2lj?oc=5",
+              "importance": 5,
+              "novelty": 5,
+              "japan_relevance": 3,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
               "headline": "2026年「Method of the Year」にゲノム規模の細胞摂動技術が選出",
               "content": "Nature誌は、ゲノム全体を対象とした大規模な細胞摂動技術（Genome-scale cell perturbation）を、2026年を代表する科学的手法として選出した。これは多数の細胞に対して網羅的に遺伝的・化学的な介入を行い、その反応を体系的に解析する技術である。",
               "impact": "従来の単一遺伝子解析から、全ゲノムレベルでの機能マッピングへとパラダイムシフトを引き起こす。創薬ターゲットの特定や病理プロセスの解明が飛躍的に加速し、バイオエンジニアリングおよび個別化医療の基盤技術としての定着が期待される。",
@@ -1092,92 +894,48 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "小惑星ベンヌの試料から非生物的なリン酸化の証拠を発見、生命誕生の謎に迫る",
-              "content": "小惑星ベンヌから回収されたサンプルの中に、DNAやRNA、エネルギー代謝の根幹をなすホスホエステル結合を持つ天然のリン酸エステルが初めて発見された。",
-              "impact": "地球生命の構成要素となる重要な化学的結合が、生命誕生以前の宇宙環境で非生物的に形成されていたことを示す決定的な証拠であり、生命の起源を探る宇宙生物学にパラダイムシフトをもたらす可能性がある。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QZ3Zobm90bERnTFFEYkRKdzBIMlNISklacFRhNVluVWhGVlVFZlNEZV9ZbUdvRUlyWTlubnJTQjhndXVmZkpSWXMxeE1KcnV4Umlsd3BmRlBveHEtQlFN?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "NSAが量子耐性暗号（PQC）への即時移行を勧告、サイバーセキュリティの歴史的転換点",
-              "content": "米国国家安全保障局（NSA）は、将来的な量子コンピュータによる既存暗号の解読リスクに備え、量子耐性暗号アルゴリズムへの速やかな移行を公的に推奨した。",
-              "impact": "国家機密から金融、インフラまでの通信保護手法が根本から更新されることを意味し、企業や開発者には新しい暗号学的アジリティ（俊敏性）の実装が求められる。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGxidnEzdno5VWNjc0V0YkFOejFRTFdzbUlaN0pSUVNnWnlYQkZiMGJlUE5sVmRFTDlKZGEzSGQ1SV9OU0VaY1c5Y1VCTC1ERmJ2a2txeUxFVzJDb0RZWkdYeW1qNWJXeW5EYzg3NmVXSS1UNVByZHp4V0lETlZEejZSOW5FaDB0cW15cDZ6WnB3c0J2N255UlJBUzM0cWJsSVZiX2VBNjIzMUdtRHRXaUZUbDI4S3JZZEE?oc=5",
-              "importance": 5,
+              "headline": "ガイア望遠鏡の28億個の星図データから地球に最も近いブラックホールを特定",
+              "content": "欧州宇宙機関（ESA）のガイア望遠鏡が作成した天の川銀河の最新マップの解析により、地球から最も近い距離にあるブラックホールが発見された。これは、銀河系の星々の運動を精密に観測した結果、目に見えない巨大質量の存在を突き止めたものである。",
+              "impact": "銀河系内に存在する未発見のブラックホールの推定精度を高め、恒星の進化やダークマターの分布など、宇宙物理学の根幹に関わる知見をアップデートする成果である。",
+              "date": "12/06",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbE5UZE5TRGJiTWJMRkhtbWtQRFNwcmdSdllDVFQxanlnNEUyeUdaTjNaUFNFV0hsclFCd3l6T29wcmhvaDVzd0JyNHFZcmlId0Q3WGtNblg4MmVvQVYtRk44WE1tUmNXdENPZk5Ma1ROYVNFTVg2NWJ4d3Z3ckVfWktZRDV3andDWGlsenFRQUFJOFM0Q3BTRy1SSVhDWlJnUWZ6aEdBeWdUcm5fX2Z6QXZDRnJubW5uZ1M2XzhwaW1lTEVZX2RUV2xJMVEwVnZ6bmN0dnlSV2JsTmc4TzhWRG9WRQ?oc=5",
+              "importance": 4,
               "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "Gaia探査機、28億個の天体を網羅する史上最大の銀河系地図を公開",
-              "content": "欧州宇宙機関（ESA）のGaia探査機が、2.8億個の恒星や惑星をチャート化した史上最大の天の川銀河マップを公開しました。これは前例のない規模の天文学データセットであり、銀河の構造、進化、そして天体の分布を精密に捉えています。",
-              "impact": "天文学におけるビッグデータの利活用を象徴する成果であり、銀河系の形成史の解明だけでなく、未知の太陽系外惑星の発見や暗黒物質の分布推定に向けた基盤インフラとしての意義を持つ。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3lzV2J5T1I0bjdDX21xbTAwZjB0c3dMN1dneGtaZ2pkdndxclZjMHBlOW9UYWV3VzZQQXVfNTdyRFVXYzJtOW9feHVQMVljakJVQlgtN0wycFBVMFhvYVctdjlVU0lxUXBKZWlLR0dCcEF2dDgxN0tUUHRNLS1TTHpVMmFaVHJjUks4MHRlY3JLRS1sRnV1WlQ4Z0t2V3ZXV3V2UWNnaFpnS0hCNVNwWHBpVUVOS3kzdTh4VThEcEtVbEVJSkszaVZTLTFFOGpURmE4dHl5c0laLTBST0tRWVlFNWowbFFxbVVEbVk1QWpaczNf?oc=5",
-              "importance": 5,
+              "headline": "イカの脳外器官における分散型ニューロン形成の発見",
+              "content": "イカが脳以外の隠れた器官で新しいニューロンを成長させていることが明らかになった。頭足類がどのようにして高い知能や複雑な行動を実現しているのか、その鍵が「脳の外」にもあるという驚くべき知見である。",
+              "impact": "脳の構造的定義を揺るがす発見であり、分散型知能の進化的解明や、再生医療における神経細胞生成プロセスの理解を深める可能性がある。",
+              "date": "12/03",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdU9YaGdMZG1iTnUyOEdnQVQ5SmNoYkt3TjFuRWpYc3pReWRBb2RVb2tRM24wemRmdkRzNVhvWVVqOXFqc05fZXZ5UHMzcFNPOUs3dHgtRXFRbUgxZTgxX2NsNjFyNmpWOEdhSGc0QUlFd1pncGZiMDQ2SF9YVl9WMTg5c0FScHhuQkd5QXgwdVBaRElwdjlIRm5ZMnN1YmdBb1RBUjJSS3BrMC11LUVZQzZR?oc=5",
+              "importance": 4,
               "novelty": 5,
               "japan_relevance": 2,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "小惑星ベンヌのサンプルから生命の重要構造であるリン化合物を発見",
-              "content": "NASAの小惑星探査機オシリス・レックスが持ち帰った小惑星ベンヌのサンプルから、生命の構成に不可欠な化学構造であるリン化合物が発見されました。Nature誌に掲載された研究では、非生物的なリン酸化プロセスの証拠が示されています。",
-              "impact": "地球上の生命が誕生する前に、宇宙から飛来した有機分子がどのように重要な化学反応を遂げたかという問いに直接的な証拠を与える。アストロバイオロジーにおける大きな進展である。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MWURsTmlzS1RhUElSR0N6UDJ1SGdOM3FZOGk3MElWeE9jbkZaNXRWZ0VBcnBOSjRMSjFlalZQc2ozcWQ2WW1KajE4VHo4ZXJaR1dueEtMZF9qNXFvT1dVUzVnRQ?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "細くなるほど導電性が向上するナノワイヤの開発に成功",
-              "content": "配線が細くなるほど電気抵抗が増大するという従来の常識を覆し、薄型化することで逆に導電性能が高まる新しいナノワイヤが開発されました。微細化の限界に挑む次世代配線技術として注目されています。",
-              "impact": "従来のオームの法則に基づく設計限界を打破し、半導体チップの超微細化と低消費電力化を同時に実現するブレイクスルーとなる可能性がある。物理学的にも極めて興味深いパラドックスを実証している。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHdQV1RobER1MmdKNjJUY1gzUnVnWEZFRnhHUy1ZX0Z6Y2Zvc1BBLURVNjgtSmwyZ1FDcFlQekxldnR3akNOeXQyNWwxbDJXUTlYdmRnakhmcjNoa3lxVDNsT2YtWGQ0SnZzTzNRSlRrODd6cDhPNnZqLXNDZTlMTUJoTG9wQVRncXVhcjlLLTk2RFd5QWFFdHVBRFU3bTVPcHo4QXpMdkV2aWR3YllJTg?oc=5",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "Google、処理速度を大幅強化した「Gemini 4 Live」およびリアルタイム翻訳機能を公開",
-              "content": "Googleが次世代AIモデル「Gemini 4 Live」を発表しました。特に応答速度が劇的に改善されており、リアルタイムでの会話翻訳機能も搭載。人間と遜色ないスピード感でのインタラクションが可能になっています。",
-              "impact": "AIエージェントの処理速度が「リアルタイム性」の閾値を超えたことを意味し、ウェアラブルデバイスやロボティクスにおけるAIの実装を加速させる決定的な一歩となる。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmhlbHY3QjNzbjRaSkNPR21JV21IbXVFSzJwYklBZzRQU0VvWVpzUEY4VnhjT2N1dTctWnJsS0U5QUpCdmN5Wm1kUWYxQTRaNGJ6ZkFyVzlyUnRENU9KYkZuM01uTDNBak53TzdscE5YX29WUVdSUURfZEZPakZId3hLdnZwTTVBZTBOM0V0cHc4cDNSYjJGZE9mQ2QxS3cyTFNKYkN2YVJyMGh4Unp5V2puYUJXUENn?oc=5",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "銅を超える次世代チップ配線用の新材料候補を検証",
-              "content": "現在の半導体チップ内部配線の主流である「銅（Cu）」に代わる新材料の探索が進んでいます。微細化に伴う銅の抵抗増大問題を解決するため、より低抵抗で信頼性の高い代替材料が、先端プロセス開発において重要な鍵を握っています。",
-              "impact": "ムーアの法則の維持には不可欠な技術であり、ポスト銅時代の配線材料決定は半導体製造サプライチェーンに数兆円規模の影響を及ぼす。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQejZ4SnNKa2ttU3d5UXdGenBoT1N6MmxuYkdXNkNXbGluYUttc2JuM3dxUmN3UGJWTmJvajJleUJRV1hFQjhJN2FwdjJIZTUxaVBKWFNrSDg5RnFmRzk4X3dBbGkwVGFRa3RtZXpHUXg5dTY5QXlrM3p6anAySkRaV1lhV1AxUEVSblRaZlJNZFA3a0ZfU1ZrTUxWZ1ZaZzNn?oc=5",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "中国による最新の宇宙兵器実験の分析結果が判明",
-              "content": "中国が行った最新の宇宙空間での兵器実験について、軍事・防衛アナリストらが詳細を明らかにしました。軌道上の物体を無力化する能力や、複雑な機動を行う衛星技術の進展が示されています。",
-              "impact": "地政学的なリスクが宇宙空間へ拡大していることを裏付けており、日米欧の宇宙資産の防護戦略や、国際的な宇宙軍縮の議論に強い影響を与える。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcThfeVFKdk93TEE0TXczM3I1VUV5bi14Sl9aeC05bTdXLWZiOXEyR2kzQ0dFVm0tbmlfaUhSTHhrNE9yVG90WURYR1oyc3FBZzRrbE9kN05TUUJCakdsQi15UEtTc1d0ZW1rdFN4YVVGNi1ZVUc0eXZ0QWhQNnVpdVU3eDhPdGQxZXZwSWZvQmhyb042SlQySFBMYWl0dHVjOFZJ?oc=5",
-              "importance": 5,
+              "headline": "12年間のDNA調査により深海の隠れた絶滅リスクを特定",
+              "content": "深海における12年間のDNA研究により、海洋汚染や気候変動に伴い、ランタンフィッシュ（ハダカイワシ類）などの深海生物の個体数が大幅に減少していることが判明。不可視だった深海生態系の危機がデータ化された。",
+              "impact": "深海採掘や環境政策の策定において重要な科学的根拠となり、地球全体の生物多様性保全における「深海モニタリング技術」の重要性を再認識させるものである。",
+              "date": "12/05",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVNrYkZPQnZKblN1VHR4bmwzN0JxTlpxakFkRzZPNGNWaWM3QUR2LWo5NUhqMWJKeUFHQmw1ZU5DZkVhRmpic3YtZUZ4Ml9nS0dxUEtRZHlaVTY5cnRKeEk0QUk0bEdUREZ6czVXbjBHM3JCUHJRSGpZZEl6UjRaLWJrd1N1bkxNYnZvUVNVcXB5V0JEYVAyWnhiT2V4TFFzS3c?oc=5",
+              "importance": 4,
               "novelty": 4,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
+            },
+            {
+              "headline": "SpaceXが米国家偵察局（NRO）向け情報収集衛星を連続打ち上げ",
+              "content": "SpaceXのファルコン9ロケットが、機密扱いの偵察衛星ミッション「NROL-132」の衛星群を打ち上げた。これは米政府の次世代衛星コンステレーション計画の一環であり、宇宙空間からの高頻度な情報収集能力を強化するものである。",
+              "impact": "商用宇宙技術が国家安全保障のインフラとして完全に統合されたことを示しており、宇宙産業の経済的・地政学的な重要性を加速させている。",
+              "date": "12/05",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRkd2NUNDMzA0OENhVkptdl8zVGlNVDdsbnhaRElVX2x2UUVkdVJoYm9IY29VSWtadG9wVHhIMmpXLTZORmV3eFF6dnZKbllUWVZsWGtnVUxpWVpreUpLdl8xdE9jeU91U1FYQUlXb1hlYk5vSjNnQWFMZEpVY2ZoNi1keEVBNmRrZFRJMDdsYUREZWhRNzlnZXRrOThYMnNMRXRQOHpmWVNHWG1CR3lSRFBNQ1dmZw?oc=5",
+              "importance": 4,
+              "novelty": 3,
+              "japan_relevance": 2,
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
               "headline": "ガイア衛星が20億個の星を網羅する史上最も精密な3D銀河マップを公開",
@@ -1279,92 +1037,37 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "天の川銀河の最新精密地図が完成、隠れたブラックホールや新惑星を特定",
-              "content": "Nature誌にて、数十億の恒星と未知の惑星候補を含む、これまでで最も詳細な天の川銀河のマップが発表された。未発見のブラックホールの兆候も捉えられている。",
-              "impact": "銀河の形成と進化プロセスの解明を飛躍的に加速させるだけでなく、将来的な恒星系探査における基礎インフラとしての価値を持つ膨大なデータセットである。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkZHN2YzlUSnBfSHdQcmRvREdpWDI3cXZOQ2VyLVdPWkZ4TjlZczNjQTVoTWllR1V6VHowSk5QXzgtUFVCNHp4QVc0RW5VdXRsY1dxN3VYa185c24zRnlJ?oc=5",
-              "importance": 4,
+              "headline": "クマムシの極限生存を支えるバイオメカニズムの最新研究",
+              "content": "火星のような極限条件でも生存可能なクマムシについて、脱水耐性を支える特殊なタンパク質や構造の解明が進んでいる。最新の実験により、乾燥状態での「休眠」が細胞をどのように保護しているかが明確になりつつある。",
+              "impact": "バイオテクノロジー分野において、生体組織や医薬品の常温保存、さらには人類の長期宇宙旅行における細胞保護技術への応用が期待される知的好奇心の高い分野である。",
+              "date": "12/05",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHQza29BSkRqeEpiay1YT2VYNG9ySnVWckxSOG91azJoUHdLVXFjQmJlS0FPOUZ1OGJQWnhkdlBZTmtSWk1sdTZ6dTBURmVhR19hNnRieXdlMVNjZy1tZndsb3dSSEktLUFYTWhfSUNuOGE1R3hTSDNfR2VQVmNHTHBLZi1wRlFRbW9PRDRTc0VDM1BJZmRCQ0VnUzgxTTNHR2diSnItOWtlQXhVRFFKb000aw?oc=5",
+              "importance": 3,
               "novelty": 4,
               "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "発酵食品が体内からナノプラスチックを排出する助けになる可能性、最新研究で示唆",
-              "content": "特定の伝統的な発酵食品が、生体内のナノプラスチックを物理的または生物学的にフラッシュ（洗浄・排出）するメカニズムを持つ可能性が研究によって示された。",
-              "impact": "深刻化するマイクロ・ナノプラスチック汚染に対し、食習慣を通じた生理学的な防御・デトックス手法を提案するもので、公衆衛生および食品工学に新たな視点を与える。",
+              "headline": "ボイジャー1号、160億マイル彼方でデータ送信トラブルが発生",
+              "content": "地球から最も遠い人工物であるボイジャー1号にて、科学データの送信が途絶える不具合が発生。45年以上運用されているレガシーな電子機器の維持管理において、NASAのエンジニアは極めて困難な復旧作業に直面している。",
+              "impact": "極限環境での長期運用における設計寿命の限界と、深宇宙プローブのリモート・デバッグ技術の最高峰を示す事例であり、エンジニアリングにおける保守・運用の究極の挑戦と言える。",
               "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xQ3FpXzJaOHdRZmxOZjBvRkFzREtVbWZ5NWdiX0Q1V0lEZ1R1Yk1IUDFYS3pOZXZVenQ1bG44eDZkaGx1cFc1SG1EN2IyVEhVeTFFSnlmQkpkckZSNEZXOUJVWk9UaXpNOXhsUjV3QQ?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "窒素不足下で植物成長を支える菌類と細菌の共生協力メカニズムの特定",
-              "content": "土壌中の窒素が制限された環境で、菌類と細菌が独自の協力関係を築くことで植物の成長を促進させる高度な生物学的相互作用が判明した。",
-              "impact": "化学肥料への依存を低減しつつ収穫量を維持する持続可能な農業技術や、荒廃した土地の環境再生に向けた微生物コンソーシアムの活用に道を開く。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0ejRCdUdRT2lMTzNuSXI2TXBmWTV0cEI1UjZBaFA4dDcyYkpUeW5kekV1cGlFeHAzbEVLeUxDYkJTSWw5QVNsTFhZbXJrUG9kd2owZkJGdVNHdlZGUHVN?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "時速約2.6万kmの衝撃を阻止する新型宇宙装甲の開発",
-              "content": "秒速7キロメートルを超える極超音速で衝突する微小デブリを効果的に停止・無力化する新しい宇宙機用防護素材が開発された。",
-              "impact": "低軌道におけるデブリ衝突リスクが急増する中、衛星インフラや将来の有人宇宙ステーションの生存性を向上させ、宇宙経済の持続可能性を支える重要なディープテックとなる。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXlnM1FpaTZwalpxU0JCSXZ5VGhicWVQWFc5WjdiRUwyQmZtUER6NHRxcU5LaDEySy1FY0Y0Nk43TUFvaVYyenU2bDd2MHdOTGdBbmVKbl9JLVVzeHdleWxjUzgzLVQxcHVQQnFSYTdIeXBxenFzdlRuXzNCcnZJQmdUOA?oc=5",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "ウクライナにおけるロボットミッションが過去最多を記録、AIによる戦域の自律化が加速",
-              "content": "戦場での無人地上車両（UGV）や自律型ドローンの任務遂行数が過去最高に達し、人間の介入を最小限に抑えたロボット作戦が実戦投入の主流になりつつある。",
-              "impact": "軍事技術におけるAIとロボティクスの統合が極限まで加速しており、今後の兵器開発や防衛戦略、さらには倫理的法規制の議論に多大な影響を与える。",
-              "date": "12/03",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFVQcUROZUF4RTFVTHFncUJ2eXBGOU1MenFJY0dUVXlBYWxLYlU4cXZGQnRkNXBlWndpaUYySmJjVXFFc2I1bmpPS0Fzbll6bHExM2pUYXQ3X3FHcC1Cem92YkFPWGlxUUF6UWoxY0JzRDVhMElVUExZc2NYV2k2LVcxOC1qYkRpWDhVSHVtZEt2SHdGVWM3S0pjdXd3azhhTHFNYUlHUmtmZzBNbC1PUEVsMFhHZw?oc=5",
-              "importance": 4,
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORU80eW41d0QxVW9UWHZoWUNOZndQc2NBMzRVbGNSYVd0T204Q3BRM25UUU9xOTRRZnRaRkY4UzZlYjdKQW5GM2J5Y3hGU0NMWDctZ0R6WHRQLXloTjNTdE5XME1ONkF1SUxZbXRwSW5kZ3YyMGpneXNDeEFQY18tZWI5WW01YlRY?oc=5",
+              "importance": 3,
               "novelty": 3,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "高分子をトポロジー的に選択して解体する新たな化学手法",
-              "content": "ポリマーの特定の幾何学的構造（トポロジー）を選択的に識別して解体する新しい手法がNature誌で発表されました。これまでのランダムな熱分解等とは一線を画す、精密なプラスチックのリサイクルを可能にする技術です。",
-              "impact": "マテリアル・リサイクルの質を劇的に向上させ、廃プラスチックを原料と同等の価値に維持したまま循環させる「ケミカルリサイクル2.0」への道を開くものである。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ka1hiSkVzaERHRkc0RGZ3NE5SVnVQYk1GZVlkcE51b0pIaU9DdFU5czZoVzJ5QmJwSVlEYVFUenhENnc2c2dlckFpcGV0LWM2OTV3YTVpbE93eUNseE1F?oc=5",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "クマムシの乾燥耐性を支える「細胞質の翻訳不活性化」メカニズムを解明",
-              "content": "極限環境に耐えるクマムシが完全な脱水状態でも生存できる謎を解明。脱水時に細胞質が「翻訳不活性状態」へと移行することで、細胞内のタンパク質合成プロセスを保護し、長期の休眠を可能にしていることが判明しました。",
-              "impact": "バイオテクノロジー分野において、常温での細胞・臓器保存技術や、タンパク質の劣化を防ぐ安定化技術の開発に応用できる可能性が高い。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pTldpbE5WSGVqR2o1N3pEdlNvSWJFYVRBZUlJMFY5cFJXMzkyX052bEhLM2YwYnFScDZPT2NHU3pRZUszUm15OVMwV3drYzF5SkwyT1l5RFpFaEZtSDBr?oc=5",
-              "importance": 4,
-              "novelty": 5,
               "japan_relevance": 2,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
-              "headline": "宇宙の膨張を宇宙網ノードの相互作用ネットワークとしてモデル化する新理論",
-              "content": "物理学者が、宇宙の膨張を相互作用する宇宙網（コズミック・ウェブ）ノードのネットワークとして記述する多層ニュートン重力モデルを提唱しました。既存の重力モデルでは説明が困難だった挙動を新たな視点で捉え直しています。",
-              "impact": "暗黒エネルギーの正体や宇宙論的な加速膨張の問題に対し、標準的な宇宙論モデル（Λ-CDM）を補完、あるいは代替する新しい数学的枠組みを提供する可能性がある。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12dE5MUS1iRE50R29INWdRelVHLTJNblFUSWl5ZnpZNlZrV1V2UkE4Q2puNTQ2SnB0SGF2czNNOGtKUjFQdFdvSnBiWkJLdFhGMXNVRmdHSDAwNWFra1hHZXMxVXpfNmhrN3RpM0pmZ25uMlZlelR0Q19PbWY?oc=5",
-              "importance": 4,
-              "novelty": 5,
+              "headline": "400年前の沈没船から発見された南京錠、CTスキャンで構造を解明",
+              "content": "16世紀の沈没船から引き揚げられた真鍮製の南京錠を、非破壊のCTスキャンにより解析。443年前の複雑な組み合わせ錠の仕組みが解き明かされ、当時の高度な金属加工技術が浮き彫りになった。",
+              "impact": "考古学と高度な画像解析技術の融合を示しており、歴史的遺物を損なうことなく古代・中世のエンジニアリングをリバースエンジニアリングする手法の有効性を証明した。",
+              "date": "12/05",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lWUdRV3hNOVZGbDRaU1JXbkNEMjVMT1otN2J2ajNHdXJDbi1Lc2F3UmxTZHVQZEdWbGxReUhNZHpUNGNLSEk4STZQbDJJaUJzWXhQd1FkTjlWSTVJRGhZQi05WVJBLXZ3TXkwQlJUUQ?oc=5",
+              "importance": 3,
+              "novelty": 4,
               "japan_relevance": 1,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
+              "fetched_at": "2026-12-07T10:55:20.774307+09:00"
             },
             {
               "headline": "卵の殻が「内側からは割れやすく外側からは強い」バイオメカニクスの謎を解明",
@@ -1409,39 +1112,6 @@ window.newsData = {
               "novelty": 3,
               "japan_relevance": 2,
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
-            },
-            {
-              "headline": "乾燥したクマムシが火星で1000年生存する可能性、細胞質の特殊な状態を解明",
-              "content": "クマムシが「乾眠」状態にある際、翻訳不活性な細胞質が保護機能を果たすメカニズムを解明。この状態ならば火星の過酷な環境下でもミレニアム単位で生存できる可能性がある。",
-              "impact": "極限環境耐性を持つ生物学的保護メカニズムの解明は、将来的な人間の冬眠技術や、デリケートな医薬品・生体試料の常温保存技術の開発に応用できる可能性がある。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBES1l3alFfWWhLZGtLT0w2VDNxWll1N1JXREg2UHAwZGlhTzUyUElfWEpUeEZlXzBka0pqaUhKTWRoTWtmbVY2N1o3Ykc3SERDTHVBemZjaUJkaGNNWkt4clZSeXZQVTNSSVhtVmpTalNIb1BNV1FrQQ?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "鳥の卵殻における生体模倣デザイン：強固な保護と容易な孵化を両立する構造",
-              "content": "Nature誌にて、外部の衝撃には極めて強く、内側からの雛の力には壊れやすいという、鳥の卵殻が持つバイオメカニカルな相反特性の構造的な理由が解明された。",
-              "impact": "マテリアルサイエンスにおいて、一方向の荷重には耐えつつ特定の条件下で計画的に崩壊・破壊する高効率な構造部材の設計にインスピレーションを与える。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05SXBIQmc3VlRONnFLUVlicjR6R1B1dS0teXgzOGVuTlptUFNWS2k4VEc0WVBrc3Brb3AyU1hydmVzWVdNN1ZxN3VYa185c24zRnlJ?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "ドイツIsar Aerospace、欧州初の超大型ロケット開発計画を発表",
-              "content": "欧州の宇宙スタートアップIsar Aerospaceが、従来の商業ロケットを凌駕する積載能力を持つ超大型ロケットの開発計画を公開。欧州の宇宙輸送自立を狙う。",
-              "impact": "米国主導の宇宙輸送市場に対し、欧州発のディープテック企業が参入することで、打ち上げコストの低減とグローバルな宇宙開発競争の多極化を促進する可能性がある。",
-              "date": "12/02",
-              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUGVqcWk1MFlvV2Y0U2I3a1VvdEVPWnlQaGwtdWluYzFNakhHOEZlQnBvTVN2VDh3VDNKZHRSdldHSENlc1FvRmNoaHpSakFfTGpzc0N3WTBZWFQyYmdfVEgyVGFOZ2dwSnkzRkhwQVlrb19TYVNOVWlsNTJrd3ZWS2JZT2UyM0JjQWEyRE1hQ3ZLYWY0NWRmeTVNYjNTLWhBVmRKLXVpZ1VIVmR5Y3lCaWFVdnhtZFFVSlpLQ19yWEJNcmtFaWdobEQwNXZ1SFMxUWtxZXBScXdvSDZ1S25Ud3kxYklDQQ?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
             }
           ]
         },
@@ -1492,39 +1162,6 @@ window.newsData = {
               "novelty": 4,
               "japan_relevance": 4,
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
-            },
-            {
-              "headline": "Cloudflareが2027年までに完全なポスト量子暗号（PQC）への移行を計画",
-              "content": "Cloudflareは、インターネットのセキュリティを次の段階へ進めるため、2027年までにネットワーク全体をポスト量子暗号（PQC）へ完全移行させる方針を発表しました。これは米国国家安全保障局（NSA）が国家安全保障システムの運用者やベンダーに対し、PQCへの移行を加速するよう勧告した動き（2026年12月2日付）に呼応するものです。",
-              "impact": "将来的な量子コンピュータによる既存暗号の解読リスクに備えるもので、通信インフラにおける耐量子セキュリティのデファクトスタンダード確立に大きく寄与します。",
-              "date": "12/03",
-              "url": "https://blog.cloudflare.com/project-quantum-leap/",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "DenoチームがCloudflareへ合流、独立系ランタイムとしての大きな転換点",
-              "content": "Denoの主要メンバーがCloudflareに合流することが明らかになりました。JavaScriptランタイム市場において、最も強力な競争相手の一つであったDenoの技術資産や思想がCloudflare Workersなどのエッジコンピューティング基盤に統合される流れを象徴しています。",
-              "impact": "Node.js、Bunと並ぶ主要ランタイムであったDenoの独立した勢力図が書き換わり、サーバーレス・エッジコンピューティングの技術スタックに大きな再編を促します。",
-              "date": "12/03",
-              "url": "https://kitsonkelly.com/posts/demise-of-deno",
-              "importance": 5,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "NSAが耐量子計算機暗号（PQC）への即時移行を強く勧告",
-              "content": "米国国家安全保障局（NSA）は、国家安全保障システム（NSS）の所有者やベンダーに対し、耐量子計算機暗号（PQC）への移行を直ちに加速させるようアドバイザリを発行した。移行の遅れは、機密情報の漏洩やミッションクリティカルなシステムの中断を招くリスクがあると警告している。",
-              "impact": "暗号技術の世代交代が「将来の懸念」から「直近の課題」に格上げされたことを意味する。OpenSSH 9.9でのデフォルト対応やWireGuard v2の動向と合わせ、通信プロトコルやデータ暗号化に関わるエンジニアは、長期的秘匿性の観点からPQC対応アルゴリズムへの切り替え計画を本格化させる必要がある。",
-              "date": "12/02",
-              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-              "importance": 5,
-              "novelty": 4,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
             },
             {
               "headline": "Googleが巨大Gitリポジトリを加速する「ABFS」をオープンソース化",
@@ -1615,116 +1252,6 @@ window.newsData = {
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
             },
             {
-              "headline": "2.74兆パラメータのオープン重みモデル「MiniMax M4」が登場、ハードウェア制約を設計で克服",
-              "content": "HBM容量や国内チップ供給の制約下で開発された、ネイティブマルチモーダルのMixture-of-Experts (MoE) モデルです。総パラメータ2.74T、アクティブパラメータ66B、コンテキストウィンドウ1Mトークンを誇り、メモリ不足という物理的制約をモデル・システム間の共同設計で解決しています。",
-              "impact": "ハードウェア資源が限られた環境下で、いかにして超巨大モデルを構築・運用するかというエンジニアリング上の重要なケーススタディとなります。",
-              "date": "12/03",
-              "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "AI強化学習における「Training/Inference Mismatch (TIM)」による精度劣化の解明",
-              "content": "LLMの強化学習（RL）において、学習エンジンと推論エンジンの実装上の微細な差異が確率分布の不一致を招き、学習の崩壊や精度劣化を引き起こすTIM問題が議論されています。同じ重みを使っていてもエンジンの差が致命的になるケースが指摘されています。",
-              "impact": "LLMの事後学習を行うエンジニアにとって、評価指標が改善しない際に見落とされがちなボトルネックを特定するための重要な知見です。",
-              "date": "12/03",
-              "url": "https://zenn.dev/noetra_techblog/articles/3a812979343f05",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "DigitalOceanが「MicroVMs」を提供開始、エージェントワークフローの隔離と再開を容易に",
-              "content": "AIエージェントのタスク実行に適した、軽量かつ隔離された仮想マシン（MicroVM）環境が発表されました。一時停止したワークフローのレジューム機能など、エージェントが自律的にコードを実行するためのセキュアなインフラを提供します。",
-              "impact": "AIエージェント開発において課題となる「信頼できないコードの実行」と「ステート管理」をインフラレベルで解決する手段となります。",
-              "date": "12/03",
-              "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "脳波信号を直接Qwen LLMへ転送し言語化する研究プロトタイプ",
-              "content": "公開されている脳活動の記録信号を小規模なアダプターを介してQwen LLMにマッピングし、人が頭の中で考えただけの文章を書き出す実験が行われました。現時点では電極の埋め込みと話者の協力が必要な限定的な実験段階です。",
-              "impact": "BMI（脳マシンインターフェース）とLLMの統合が加速しており、将来的なユーザーインターフェースやアクセシビリティの根本的な変革を予唆します。",
-              "date": "12/03",
-              "url": "https://ruxytrace.com/research/thought-transfer/",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "AIスウォーム（群知能）開発へのシフト：Antigravityによる並列タスク処理",
-              "content": "単一のエージェントによるチャット形式の開発から、複数のworkerエージェントが協調してバックログ全体を消化する「スウォーム開発」への移行が議論されています。/swarmコマンドによる自律的な複数タスクの並行処理が可能になります。",
-              "impact": "個別の機能実装レベルから、プロダクト全体の開発プロセスを自動化・スケーリングさせるための組織設計やフローの変革を促します。",
-              "date": "12/03",
-              "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "AIによるバイナリ直接最適化とLean 4による形式検証の成功",
-              "content": "AIエージェントにコンパイラの最適化（-O3）を上回る実行速度を実現するバイナリ編集を行わせ、そのプログラムの機能等価性を定理証明支援系Lean 4で数学的に証明した研究。NoCompilerというツールを用い、型システムをアセンブリレベルで導入している。",
-              "impact": "AIが生成したコードの信頼性を担保する究極的な手法の一つ。コンパイラの限界を超えた最適化をAIが行い、その安全性を形式手法で保証するワークフローは、将来的に高信頼性が求められるシステムプログラミングの在り方を根本から変える可能性がある。",
-              "date": "12/01",
-              "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "SHA-256の38ステップにおける初となる衝突の発見",
-              "content": "標準的な初期値（Standard IV）を用いたSHA-256の38ステップ分における衝突が報告された。2ブロックの差分攻撃を用いた手法で、先行研究のセミフリースタート衝突をさらに進展させた結果である。",
-              "impact": "直ちにSHA-256全体が破綻するわけではないが、世界で最も広く使われているハッシュ関数の耐性が理論的に削られ続けていることを示す。セキュリティエンジニアにとっては、暗号アルゴリズムの寿命管理や、より強力なハッシュ関数への移行タイミングを検討する上での重要な指標となる。",
-              "date": "12/02",
-              "url": "https://eprint.iacr.org/2026/2913",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "CloudflareがAIエージェント専用ブラウザエンジン「Kitesurf」をオープンソース化",
-              "content": "AIエージェントがWebサイトを効率的に操作・閲覧するために設計されたブラウザエンジン「Kitesurf」をCloudflareが公開。ヘッドレス環境での最適化やエージェント利用を前提とした設計が特徴。",
-              "impact": "AIエージェントが「ユーザー」としてWebを操作する時代へのインフラ整備が進んでいる。Web開発者は、人間だけでなくAIエージェントによるアクセスや操作を前提としたUI/UX設計（Agentic Design）を考慮する必要性が高まっている。",
-              "date": "12/02",
-              "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-              "importance": 4,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "AWSがエンジニアリング自律化のための「Factory Agents」をRustで公開",
-              "content": "AWS Strandsチームが、エンジニアリング業務を自律的に遂行するエージェント群「Factory Agents」をRust実装でプレビュー公開した。開発ワークフローの自動化を次のレベルへ引き上げることを目指している。",
-              "impact": "大手クラウドベンダーがCI/CDの先にある「自律的なエンジニアリング」の実装に踏み出した。開発者にとっては、単純なコード生成を超えて、タスクの実行、デプロイ、修正をAIが自ら行うプラットフォームの標準化が進むことを示唆している。",
-              "date": "12/01",
-              "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-              "importance": 4,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "Optimizelyを介したサプライチェーン攻撃によるマルウェア感染拡大",
-              "content": "主要グローバルブランドのWebサイトで利用されているOptimizelyのスクリプトが悪用され、マルウェアが配信されるサプライチェーン攻撃が発生した。信頼された外部スクリプトが攻撃の起点となった。",
-              "impact": "外部依存のスクリプトが持つリスクを再認識させる事件。フロントエンド開発者は、CSP（Content Security Policy）の設定、サードパーティ製ツールの権限制限、および動的なスクリプト読み込みに対する監視体制を徹底する必要がある。",
-              "date": "12/01",
-              "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-              "importance": 4,
-              "novelty": 3,
-              "japan_relevance": 4,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
               "headline": "ESLintをRustで書き換えるべきか？作者が語る課題と現状",
               "content": "JavaScriptエコシステムでRust製ツールへの移行が進む中、ESLintのRust化を求める声に対して、開発チームがその困難さを論じました。プラグインエコシステムの巨大さ、既存のJavaScriptベースのルールとの互換性、バイナリ配布の複雑さなどが高い障壁となっています。",
               "impact": "「Rustなら速い」という単純な議論を超え、長年続くOSSプロジェクトの保守性やエコシステム維持の難しさを浮き彫りにしています。ツール選定や自作ツールの技術スタック決定において、非常に示唆に富む設計判断のケーススタディです。",
@@ -1789,119 +1316,42 @@ window.newsData = {
               "novelty": 4,
               "japan_relevance": 5,
               "fetched_at": "2026-12-05T11:29:40.736953+09:00"
-            },
-            {
-              "headline": "役割と記憶を持つ常駐型エージェント「Orca Bots」ベータ版リリース",
-              "content": "複数のAIコーディングエージェントを管理・並列動作させるADE（AI Development Environment）において、Botごとに固有の役割、記憶、自己改善サイクルを持たせる機能が登場しました。MEMORY.mdを用いた自己フィードバックループが特徴です。",
-              "impact": "IDEが「人間の入力を待つツール」から「自律的にバックログを消化するエージェント群の管理ハブ」へと進化する過程を示しています。",
-              "date": "12/01",
-              "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "x86命令セットアーキテクチャの肥大化に関する定量的分析",
-              "content": "現代のx86 ISAがいかに膨大な「使われない命令」を抱えているかについての技術解説。Intel XEDの定義に基づき、実際のプログラムがISAの何パーセントを使用しているかを可視化する試みです。",
-              "impact": "プロセッサ設計の複雑化がソフトウェアに与える影響や、RISC-Vなどの軽量な代替アーキテクチャの優位性を理解するための深い理論的背景を提供します。",
-              "date": "12/03",
-              "url": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "NixOS 26.11 “Zokor” がリリース、7ヶ月間の長期サポートを提供",
-              "content": "宣言的な設定管理を特徴とするLinuxディストリビューションNixOSの最新安定版。パッケージリポジトリNixpkgsの改善と共に、開発環境の再現性を高めるためのバグ修正とセキュリティアップデートが含まれています。",
-              "impact": "インフラをコードとして管理する開発者にとって、安定した動作環境の提供はプロジェクトのメンテナンスコスト削減に直結します。",
-              "date": "12/03",
-              "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-04T05:35:15.171874+09:00"
-            },
-            {
-              "headline": "AIエージェントのコーディングに最適化された言語「Truss」の登場",
-              "content": "人間の書きやすさ（エルゴノミクス）ではなく、AIエージェントがコードを生成・保守・検証する際の信頼性とパフォーマンスを最大化するように設計された新しいプログラミング言語。AIの強みを活かすことに特化している。",
-              "impact": "「AIがコードを書く」という前提に基づいた言語設計という新しいパラダイム。冗長性や型システム、エラー通知の形式など、従来の言語がAIにとって「不親切」だった部分を解消し、より堅牢なソフトウェア開発を高速化する可能性がある。",
-              "date": "12/02",
-              "url": "https://github.com/finiteloop/truss",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "単一のラップトップで10億同時接続（C1B問題）を解決する検証",
-              "content": "特別なハードウェアを用いず、通常のラップトップ環境で10億もの並列接続を処理する構成についての検証記事。インフラチューニングと軽量なプロトコルスタックの限界に挑んでいる。",
-              "impact": "リソースが限られた環境でも、適切なカーネルパラメータの調整や設計次第で極めて高いスケーラビリティを実現できることを証明。効率的なAPIサーバーやリアルタイム通信システムを設計するエンジニアにとって、最適化の指針となる。",
-              "date": "12/02",
-              "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "Zig言語の浮動小数点数パーサ・フォーマッタの刷新による精度向上",
-              "content": "Zig言語において、最新のアルゴリズムを導入した新しい浮動小数点数処理の実装がプルリクエストされた。これにより精度とパフォーマンスの両立が図られ、数値計算の信頼性が向上する。",
-              "impact": "低レイヤのシステム言語において、数値の正確な文字列変換は極めて重要かつ困難な課題。Zigのこの改善は、バイナリ形式とテキスト形式の相互変換が必要なデータ集約型アプリケーションにおいて、エッジケースでの不具合を減らす大きな前進となる。",
-              "date": "12/02",
-              "url": "https://codeberg.org/ziglang/zig/pulls/37793",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
-            },
-            {
-              "headline": "Claude Codeのファイル特定速度を3倍に高めるキーワードマップの活用法",
-              "content": "Claude Codeを用いた開発において、.claude/rules/配下に「キーワード→ファイルパス」の対応表を配置することで、AIのファイル特定時間を約25秒から8秒へ短縮した実用的な手法。特に大規模で命名規則が複雑なコードベースで有効。",
-              "impact": "AIコーディングツールの性能は、モデルの能力だけでなく、いかに適切なコンテキスト（メタデータ）を与えるかに依存する。この手法は実務におけるAI活用の生産性を直結して改善させる具体的なTipsとして価値が高い。",
-              "date": "12/01",
-              "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 5,
-              "fetched_at": "2026-12-03T13:50:01.263665+09:00"
             }
           ]
         }
       ],
       "summary": {
-        "content": "本日、世界は地政学的緊張の連鎖と先端技術を巡るガバナンスの岐路に立たされています。中東ではフーシ派によるリヤド攻撃でエネルギー供給網のリスクが再燃し、ロシア・ウクライナ情勢も人的損失とインフラ破壊が激化しています。技術面では、AI市場を牽引してきたNVIDIAが米議会の公聴会で中国向け輸出や内部統制を厳しく追及され、株価と信頼性が揺らぐ事態となりました。日本にとっては、半導体サプライチェーンの再編、東京電力の抜本的な組織改革、そして米国の量子耐性暗号への移行勧告に伴うサイバーセキュリティの再定義が、喫緊の重要課題として浮上しています。"
+        "content": "本日は、地政学的リスクの質的変化と、AI・暗号技術の安全保障上の課題が交差する一日となった。特に英MI6が唱える「非平和（unpeace）」の時代を象徴するように、宇宙兵器、核施設事故、AIによる暗号解読の脅威が現実味を帯びており、従来の経済・安保の枠組みが揺らいでいる。日本にとっては、半導体サプライチェーンの米国シフト加速（TSMCの巨額投資）と、国内の社債市場倍増計画やインフラ再編（東電）を通じた、有事を見据えた経済耐久性の向上が急務となっている。"
       }
     },
     "week": {
       "key_trends": [
         {
-          "title": "AIリーダー企業への規制圧力と『信頼の経済』への転換",
-          "analysis": "NVIDIAのジェンセン・ファンCEOへの米議会証言や司法省の召喚状は、AIチップ独占への警戒が単なる市場競争の問題から、国家安全保障と不透明なガバナンスへの不信に発展したことを示しています。企業の急成長に対して法規制と内部統制が追いついておらず、今後は技術力だけでなく、透明性の確保が企業の時価総額を左右するフェーズに入ります。日本企業には、供給網の脱中国依存と同時に、高度なコンプライアンス体制の構築が求められます。"
+          "title": "ハイブリッド戦の常態化と「非平和」の加速",
+          "analysis": "ロシアのウクライナへの軍事的圧力に加え、フーシ派によるリヤド攻撃や中国の宇宙・サイバー攻撃といった「国境や戦場が曖昧な衝突」が激化している。これは単なる地域紛争ではなく、エネルギー価格（原油高）や海上物流（ホルムズ海峡）を直接脅かす世界規模の不安定要因となっており、企業は常に有事を前提としたBCPの再構築を迫られている。"
         },
         {
-          "title": "『量子脅威』の現実化と暗号技術のパラダイムシフト",
-          "analysis": "米NSAによる量子耐性暗号（PQC）への即時移行勧告は、仮想通貨市場の急落を招くだけでなく、既存の全デジタルインフラが脆弱化するリスクを浮き彫りにしました。量子コンピュータの実用化を待たずして、現在の暗号が『遡及的に解読される』リスク（Harvest Now, Decrypt Later）への対策がグローバル基準となります。金融機関や政府機関を持つ日本にとって、国家レベルでの暗号資産・通信保護のアップデートが急務です。"
+          "title": "AI覇権の陰り、ガバナンスとコストの壁",
+          "analysis": "これまで独走してきたNVIDIAに、内部統制の不備や米当局の召喚状、さらにAmazonやSKグループといった独自チップ開発による「脱エヌビディア」の動きが逆風となっている。AI開発のボトルネックが計算リソースのコストと電力、そして規制へと移行しており、AIブームは「期待」から「実益とガバナンスの厳格な評価」というフェーズに突入した。"
         },
         {
-          "title": "地政学リスクの複合化によるグローバル物流・エネルギーの不安定化",
-          "analysis": "フーシ派によるホルムズ海峡周辺での攻撃激化と、ロシア・ウクライナ戦況の質的変化（AI自律ドローンの投入）は、従来の安全保障の枠組みを無効化しつつあります。リヤドへのミサイル攻撃は原油価格に直接的な上昇圧力を与え、海運コストの増大はインフレ再燃の火種となります。エネルギー自給率の低い日本は、資源調達ルートの多角化と、防衛産業におけるAI活用などの技術的抑止力の検討が不可欠です。"
+          "title": "暗号技術のパラダイムシフトと仮想通貨の動揺",
+          "analysis": "NSA（米国家安全保障局）や英情報機関がAI・量子コンピュータによる既存暗号の解読リスクを相次いで警告したことで、金融市場に激震が走った。特にビットコインの急落は、技術的信頼性への疑念を反映している。耐量子計算機暗号（PQC）への移行は、もはや理論上の課題ではなく、現代の金融・情報インフラを維持するための最優先事項となっている。"
         }
       ],
-      "updated_at": "2026-12-06 10:45 JST"
+      "updated_at": "2026-12-07 10:55 JST"
     }
   },
   "glossary": {
-    "量子耐性暗号 (PQC)": "量子コンピュータが実用化されても解読が困難なように設計された次世代の暗号アルゴリズム。現在のRSA暗号などが量子計算によって容易に破られるリスクに対抗するために開発されています。",
-    "フーシ派": "イランの支援を受けるイエメンのイスラム教シーア派武装組織。紅海やサウジアラビアの重要拠点を標的とした攻撃を行い、世界の海運とエネルギー市場に大きな影響を与えています。",
-    "内部統制 (Internal Control)": "企業が業務の有効性、財務報告の信頼性、法令遵守を確保するために整備する仕組み。NVIDIAの四半期報告延期はこの欠陥が疑われたことによるものです。",
-    "ADR (米国預託証券)": "外国企業の株式を米国の銀行が保管し、その代わりに発行する証券。キオクシアが検討している手法で、日本企業が米国市場から直接資金調達を行い、投資家層を広げるために利用されます。",
-    "時間反射 (Time Reflection)": "光などの波が空間的な壁ではなく、時間の経過に伴う媒質の急激な変化によって反射される物理現象。光コンピューティングや通信技術に革新をもたらすと期待されています。",
-    "オープンウェイトAIモデル": "AIの「重み（学習済みパラメータ）」が公開されているモデルのこと。中国企業などが開発し、プロプライエタリな（非公開の）モデルとの性能差を急速に縮めていることで注目されています。",
-    "ラピダス (Rapidus)": "次世代半導体の国産化を目指す日本の新会社。2ナノメートル以下の最先端プロセスの量産を目指しており、日本の半導体戦略の中核を担っています。"
+    "非平和（unpeace）": "英秘密情報部（MI6）のムーア局長が提唱した概念。伝統的な戦争ではないが、サイバー攻撃、情報操作、暗殺、破壊工作などが常態化し、平時とも呼べない不安定な状態を指す。",
+    "耐量子計算機暗号（PQC）": "量子コンピュータが実用化されても解読が困難な、新しい数学的アルゴリズムに基づいた暗号技術。既存の通信や暗号資産の安全性を守るための次世代標準として注目されている。",
+    "内部統制（Internal Control）": "企業が業務の有効性と効率性を高め、財務報告の信頼性を確保し、法令を遵守するために整備する組織内の仕組み。NVIDIAはこれの「重大な欠陥」を指摘され、市場の不信を招いた。",
+    "フーシ派": "イランの支援を受け、イエメンの一部を支配する武装組織。紅海での商船攻撃やサウジアラビアへのミサイル攻撃を行い、世界的な海運リスクと原油価格高騰の主要因となっている。",
+    "ホルムズ海峡": "ペルシャ湾とオマーン湾を隔てる海域。世界の石油輸送の約3割が通過する海上交通の要衝（チョークポイント）であり、ここでの緊張は即座に世界経済に影響を及ぼす。",
+    "ハイパースレッディング": "一つのCPUコアで複数の処理を同時に行う技術。Intelの特定世代のCPUにおいて、この機能を悪用して情報を盗み取られる脆弱性が判明し、セキュリティ上の懸念が広がっている。",
+    "ADR（米国預託証券）": "米国外の企業の株式を米国内で売買可能にした証券。キオクシアなどがこれを活用し、米国の投資家から資金を調達しやすくする計画を進めている。"
   },
-  "updated_at": "2026-12-06 10:45 JST",
+  "updated_at": "2026-12-07 10:55 JST",
   "token_usage": {
     "2026-05": 1444521,
     "2026-05-27": 248362,
@@ -2096,14 +1546,16 @@ window.newsData = {
     "2026-11-28": 70156,
     "2026-11-29": 69417,
     "2026-11-30": 69786,
-    "2026-12": 386243,
+    "2026-12": 440534,
     "2026-12-01": 100277,
     "2026-12-03": 63177,
     "2026-12-04": 75557,
     "2026-12-05": 80063,
-    "2026-12-06": 67169
+    "2026-12-06": 67169,
+    "2026-12-07": 54291
   },
   "available_days": [
+    "2026-12-07",
     "2026-12-06",
     "2026-12-05",
     "2026-12-04",
