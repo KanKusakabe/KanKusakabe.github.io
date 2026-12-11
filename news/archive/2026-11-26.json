@@ -618,17 +618,6 @@
               "fetched_at": "2026-11-25T11:34:29.283162+09:00"
             },
             {
-              "headline": "Dellが好決算と250億ドルの自社株買いを発表、AIサーバー需要が牽引",
-              "content": "デル・テクノロジーズの第3四半期決算は、AIサーバーの力強い成長により市場予想を上回った。あわせて250億ドルの自社株買い枠を承認し、通期見通しを引き上げた。",
-              "impact": "エヌビディアのようなチップメーカーだけでなく、デルのようなハードウェアベンダーにもAI投資の恩恵が波及していることが実証された。巨額の自社株買いは株主還元への強い姿勢を示しており、AIインフラへの投資サイクルがハードウェア更新という形で結実し始めていることを示唆する好例である。",
-              "date": "11/24",
-              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNXdYbXBXQm8tYUZuY2hDWnZNRTVEc3kySW0wZFVTR2VUMW0wd0dkOWlrNF93Q2l4bDdpZEl5MzVCUzFlSm5QM0lmTjV2QnE0YXprTGxIeVFYa1lEVUxQSVo5TlNPUzhsejBTVGhmRm5CYnE3QmFxMjZoMEpDczluaUM1VQ?oc=5",
-              "importance": 3,
-              "novelty": 2,
-              "japan_relevance": 3,
-              "fetched_at": "2026-11-25T11:34:29.283162+09:00"
-            },
-            {
               "headline": "Sheinが1億ドル支払い和解、米顧客への欺瞞的行為めぐる当局の提訴受け",
               "content": "中国発のファストファッション大手Shein（シーイン）が、米国の顧客を欺いたとする連邦取引委員会（FTC）などの主張を解決するため、1億ドルの支払いに合意した。顧客サービスの不当な取り扱いや虚偽の主張が問題視されていた。",
               "impact": "急成長する越境ECプラットフォームに対する欧米当局の監視が厳格化していることを示している。ESG投資や消費者保護の観点から、コスト優位性を武器にするビジネスモデルが規制のリスクに直面しており、同業他社（Temu等）への波及や、物流・通関規制の強化に繋がる可能性がある。",
@@ -1042,17 +1031,6 @@
               "fetched_at": "2026-11-26T12:59:30.496576+09:00"
             },
             {
-              "headline": "英国政府、AI防衛スタートアップに投資し「仮想訓練場」の構築を支援",
-              "content": "英国政府は、AIモデルを軍事・防衛目的で安全に訓練・テストするための仮想シミュレーション環境を構築するスタートアップへの投資を発表した。",
-              "impact": "国防におけるAI活用の戦略的重要性が高まっており、実地訓練が困難なシナリオを仮想空間で学習させる「防衛用デジタルツイン」市場の拡大が予想される。",
-              "date": "11/24",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNckFqY1ExZWVNUHNLRTRvdnM1cWZ3bGFqX2NCYjFnTFZ6eHRHTy1NMjFuOEVVX3dheUxULTRDZEt0U1FUd0hTS185M0FEWEZkajZ1bUdULUxwWHFTazFlMVpzVFN2SEFCNWhveVRTdnJfbERMX01QdnRoemdELWxGdjhBcnhjZ0E0SjBoSTBVaWxXWWhfYWQ0bnp0ZFZSdk9jd3pWaENVNldvdHVmQXFuZWwwdWJ6MEh6WjdDN0haZ0JtRHZDLVdJ?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-11-25T13:48:12.838610+09:00"
-            },
-            {
               "headline": "Microsoft、FabricにサーバーレスPostgreSQLを統合し、トランザクションと分析を一本化",
               "content": "Microsoftはデータ分析プラットフォーム「Fabric」にサーバーレスPostgreSQLを導入し、OLTP（トランザクション）とOLAP（分析）の境界を排除する新機能を発表した。",
               "impact": "データエンジニアリングの複雑性を大幅に軽減。データのコピーや移動を最小限に抑え、リアルタイム分析の導入障壁を下げることで、エンタープライズのデータ活用スピードを向上させる。",
@@ -1094,17 +1072,6 @@
               "importance": 3,
               "novelty": 4,
               "japan_relevance": 5,
-              "fetched_at": "2026-11-25T11:34:29.283162+09:00"
-            },
-            {
-              "headline": "Walmart、MetaのAIエージェント「Muse」でブラックリスト特売を提供",
-              "content": "WalmartがMetaと提携し、AIエージェント「Muse」を通じてブラックフライデーのセール情報提供を開始した。ユーザーはAIとの対話を通じて、個別のニーズに合わせた最適な商品を検索・購入できる。",
-              "impact": "AIエージェントがコマースのフロントエンドとして機能する実例である。検索窓からの検索から、AIとの対話による購買体験への移行が始まりつつあり、小売業界におけるマーケティング戦略を根本から変える可能性がある。",
-              "date": "11/24",
-              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOblI0TVF2MWVsaGp3RmM1VEpuaHY1d1paaVg5WnFfRHlUa0Vucnpta3kwLUNzZDh4cmpRVnR6bzN3czJCMGQwVGx6cjgzUldYTnp3OFA5NGhseHFkTk9fNGhiNUxBU0FWU21mZjJRWHpuTDd0ZHU1cS0xNWpzRGtGdnlZY29VQndEbk5qbWZoVnNXck0zaTdhTURMR29BeGt0RmJHUEFuNDRQQQ?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
               "fetched_at": "2026-11-25T11:34:29.283162+09:00"
             },
             {
@@ -1433,17 +1400,6 @@
               "fetched_at": "2026-11-26T12:59:30.496576+09:00"
             },
             {
-              "headline": "ボイジャー1号、地球から「1光日」の距離に到達するもデータ不具合が発生",
-              "content": "打ち上げから半世紀近いボイジャー1号が、地球から光の速さで1日かかる距離に到達したが、同時に観測データを地上へ送れない深刻な不具合に直面している。",
-              "impact": "深宇宙探査における極限環境でのシステム保守限界を露呈している。未知の領域からの通信を維持するためのトラブルシューティング技術は、将来の恒星間探査の基礎知見となる。",
-              "date": "11/25",
-              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN095aGVFcUlIWmxpZ2JuTFlhaU5sUWNOcER2dkczNGtqcnFWeXNzel9FbTF1Z1llRHJtTkIxNTY2a1JOS1RCZ0o3MjQ2c29MN2JMV2diMHJIOVZLemNvMGY4ZFdpQkp1akdjV0M3NzYycEE5TUFsaFUwUE1CT0RyUGZVSnE0MmVaekE2aGJtVkFNTnk2c3VuQVFR?oc=5",
-              "importance": 3,
-              "novelty": 2,
-              "japan_relevance": 2,
-              "fetched_at": "2026-11-26T12:59:30.496576+09:00"
-            },
-            {
               "headline": "独自エンジン搭載ブラウザ「Ladybird」アルファ版公開、Web標準の再構築へ",
               "content": "既存のブラウザエンジンのフォークではなく、完全にゼロからC++と独自実装で構築されたLadybirdブラウザが実行可能なアルファ版としてリリースされた。",
               "impact": "Google、Apple、Mozillaなどの巨大勢力が支配するWebエンジン市場における技術的多様性の回復を目指す試みであり、ブラウザ開発のエンジニアリング的複雑さに挑むマイルストーンである。",
@@ -1455,28 +1411,6 @@
               "fetched_at": "2026-11-26T12:59:30.496576+09:00"
             },
             {
-              "headline": "超小型追跡デバイスが判明させたハチドリの史上最長移動記録",
-              "content": "バイオロギング技術の進歩により開発された超軽量の追跡装置が、ハチドリがこれまで知られていた距離を大幅に上回る渡りを行っていることを突き止めた。",
-              "impact": "センサーの極限的な小型化と省電力化が、これまで観測不可能だった微小生物の行動生態を解明する武器になることを示した。IoTやウェアラブル技術の極小化への応用も示唆される。",
-              "date": "11/24",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbl9OUFJSMEotcEZvVjNKWHhISUo2MUhsTEJtYzBKaWY0bmlBTG9oNURQQUIzaUp1bFRpSlR6UEZrMEVvYmVHV1JrZVhJZnZlNVk0LVd2aVgwWk1uV3NpWkFwLVdxYXFJSHBwVUdhWlczUjBET2licmNpTlQtMVhzU3JmV2haRWlZVTFpemRCTTVuejRsMGNVamZCNERFWWZGX3dyUU54OUNfV3JnLVJtLVNuYWliaU5iSERMQk9n?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-11-25T13:48:12.838610+09:00"
-            },
-            {
-              "headline": "「吸血鬼ラクダ」の発見、かつて北米を闊歩した牙を持つ異形の草食獣",
-              "content": "数十年前の博物館の化石の再調査により、鋭い牙を持つ特異なラクダの一種（通称：ヴァンパイア・キャメル）が北米に存在していたことが確認された。",
-              "impact": "既存の化石データの再解析（デジタルトランスフォーメーション）が、生物学的系統に関する新たな発見を促す好例。草食動物の初期の防御・攻撃メカニズムの多様性を知る手がかりとなる。",
-              "date": "11/20",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92ZkZPOFVBVHVxVl9FR0ZrM05XOWNyN25WTEFtdW9WLTI3eXJaaWdZRTQ3ekMzcEcwaVpjbFdSSHc0dldLTEpzb0JSUXBzRmsxT0U1MnBpR0J0bmFtV3Mzb0FYb250ZVhOaWtrOA?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 1,
-              "fetched_at": "2026-11-25T13:48:12.838610+09:00"
-            },
-            {
               "headline": "TidalがAI生成音楽の禁止と2,700万曲の削除を決定",
               "content": "音楽配信サービスTidalは、プラットフォーム上の品質維持と権利保護のため、AIによって生成された音楽トラックを禁止し、既存の2,700万曲を削除すると発表した。",
               "impact": "生成AIコンテンツの氾濫に対する配信プラットフォーム側の強い拒絶反応を象徴している。知的財産権の保護と、人間による創作物の価値定義を巡る議論において重要な判例となる可能性がある。",
@@ -1486,28 +1420,6 @@
               "novelty": 4,
               "japan_relevance": 4,
               "fetched_at": "2026-11-25T11:34:29.283162+09:00"
-            },
-            {
-              "headline": "アフリカ大陸の「古の亀裂」が1.8億年ぶりに再覚醒、地質学的新発見",
-              "content": "アフリカ南部で、かつて活動を停止していたと考えられていた1億8000万年前の古い地殻の裂け目（リフト）が再び動き出した兆候が確認されました。地質学的時間スケールでの沈黙を経て、大陸内部で新たなリフティング（分裂活動）が進行している可能性があります。",
-              "impact": "大陸プレートのダイナミクスに関する従来の常識を覆す発見です。地震リスクの評価再編だけでなく、資源形成や地形変動の予測モデルに大きな影響を与えるものであり、大陸がどのように分裂し再編されるかの生きた研究材料となります。",
-              "date": "11/23",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN0wta2ZKUHp5XzlrNi1UcHZGZ0xTS3NKc2lOX1dLLVp4YXlhRzJ1Rmc0amFHZnAxaURPNlhLejhuc1F6MTVZNEtBU1pZSjlxN1otMXpuaTk4ZmR1VFNHVkhZcGdSMFZYQjR1dW8tRjJENVhNcjVOLXExUU5sUU82UXNqUlNyeDYya1FCVUV3dEFVUUJIZGEtRkJ4YWVCM3psMEtZZ0puS3l1R2NQOGpYX0dtUlVTeGJSVHVtZ3lZeWI?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 1,
-              "fetched_at": "2026-11-24T14:46:06.479740+09:00"
-            },
-            {
-              "headline": "X線撮影により1億年前の「恐竜時代の花」の構造を精密に復元、Phys.org報道",
-              "content": "1億年前の琥珀に閉じ込められていた古代の花を、最新のX線技術を用いて非破壊でスキャンし、その詳細な解剖学的構造を明らかにしました。これにより、被子植物の初期の進化プロセスと当時の生態系に関する貴重な知見が得られました。",
-              "impact": "古生物学におけるイメージング技術の進歩を示すとともに、植物の多様化がどのように進んだかを解明する重要な手がかりとなります。遺伝情報の保存は難しくとも、形態学的な進化のミッシングリンクを埋める成果です。",
-              "date": "11/23",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yVTk5ZWRZTWs0eENlamF0bE54TnlJTG5VUlRUWWp2NVNBaEp0ZURoNVV2SWw0bkZvdzUwNU82Y0xubjhIM0FWYjQ0LXpRclRiRlNQeDJnVl9zdFRBVzlRVElwQWtpYVZGdzhWbFJYbEVLWFhkalE?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-11-24T14:46:06.479740+09:00"
             }
           ]
         },
@@ -1943,17 +1855,6 @@
               "novelty": 4,
               "japan_relevance": 5,
               "fetched_at": "2026-11-25T13:48:12.838610+09:00"
-            },
-            {
-              "headline": "AVX-512命令セットが字句解析とパースの高速化に与える影響",
-              "content": "現代的なCPUが備えるAVX-512を活用することで、コンパイラやデータ処理のボトルネックとなるレキシカル解析を劇的に高速化する手法についての考察。SIMD命令の活用がパース性能の限界を押し上げる。",
-              "impact": "クラウドやAIによって膨大なデータ処理が日常化する中、ソフトウェアの低レイヤ最適化がいかに重要であるかを示している。ハードウェアの機能を最大限に引き出すプログラミング技術の価値を再提示している。",
-              "date": "11/24",
-              "url": "https://mastodon.social/@pervognsen/117668394962974183",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-11-25T11:34:29.283162+09:00"
             },
             {
               "headline": "Claude Codeを用いたソルバーの9400倍高速化事例：エージェント開発の実践",
