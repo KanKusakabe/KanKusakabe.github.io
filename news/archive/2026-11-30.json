@@ -315,17 +315,6 @@
               "fetched_at": "2026-11-27T12:58:10.418160+09:00"
             },
             {
-              "headline": "スイス、武器輸出規制の緩和を国民投票で可決、中立政策に変化",
-              "content": "厳格な中立を掲げてきたスイスで、武器輸出ルールの緩和を問う国民投票が行われ、賛成多数で可決された。これにより、ウクライナ支援などを念頭に置いた第三国経由の武器再輸出などが柔軟になる道が開かれた。",
-              "impact": "欧州の安全保障環境の変化を受け、スイスが伝統的な中立政策の一部を修正した形。欧州における武器製造サプライチェーンの再編に寄与し、ウクライナへの軍事支援を間接的に後押しする可能性がある。",
-              "date": "11/29",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wZjNXQ1pZV0xPMk1obEI1bkpBZk1EcEFSZmNoNUpmUGdkZEJkSmdaUk5kRFRsVC1UUkdRdEoxWVgtQ1RzckprLTlILVF1cmRVdnBNbE9rTHlUemc?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 1,
-              "fetched_at": "2026-11-30T12:11:52.945010+09:00"
-            },
-            {
               "headline": "アパレル大手、バングラデシュの混乱を避けインドへ発注をシフト",
               "content": "バングラデシュで続く政情不安と暴動を受け、世界の主要ファッションブランドが製造拠点を隣国インドへ急速に移転させていることが明らかになった。",
               "impact": "「世界の工場」としてのバングラデシュの地位が揺らぎ、インドが代替地として浮上するサプライチェーンの構造的変化を示している。製造コストの変動は、デフレ脱却を目指す日本のアパレル小売価格にも影響を及ぼす可能性がある。",
@@ -335,17 +324,6 @@
               "novelty": 4,
               "japan_relevance": 3,
               "fetched_at": "2026-11-28T12:45:42.948306+09:00"
-            },
-            {
-              "headline": "コンゴのエボラ出血熱、感染者1.2万人超えと治安悪化による支援停止",
-              "content": "コンゴ民主共和国でのエボラ出血熱の感染が1万2000件を超えました。東部での戦闘激化に伴い、一部の救援隊が避難を開始しており、封じ込めが極めて困難な状況に陥っています。",
-              "impact": "紛争地での感染爆発は人道危機を深刻化させるだけでなく、医療体制の崩壊を通じてウイルスが越境拡散するリスクを著しく高めています。グローバル・ヘルスの観点から監視が必要な重大局面です。",
-              "date": "11/26",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uQzZ2Z05RVGJOSUNFUUc5MkFqWG01c2FkQjA0TllLdGY2cGc2MFplakYwWFVlcGFiWVlIdy1FWnAzVkJIejNtMk9FU0Z2QWhfUXFVSW9Qd2UwV1JiaGlKRjVVYi1qZ0NYOE1yT1BTRlNRdGc?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 1,
-              "fetched_at": "2026-11-27T12:58:10.418160+09:00"
             }
           ]
         },
@@ -998,17 +976,6 @@
               "fetched_at": "2026-11-27T12:58:10.418160+09:00"
             },
             {
-              "headline": "世界最大の電波望遠鏡SKA、50ペタフロップス級の計算インフラ構築へ",
-              "content": "Square Kilometre Array (SKA) が、膨大な天体観測データを処理するための計算フェーズ「Cycle Zero」に向けた準備を進めています。将来的に50ペタフロップスを超える演算能力を想定しています。",
-              "impact": "科学研究のみならず、極限規模のデータ転送やリアルタイム処理技術において、ハイパフォーマンスコンピューティング（HPC）の限界を押し広げる役割を果たします。関連する分散コンピューティング技術の進化を促します。",
-              "date": "11/30",
-              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlZvTnRRdllGVHhsYTVWSGo4Y2plNWt1cGg0RWoxSTNxeF9CUXFveXp1dEFVZ0J0UzlNbzRYQS1MWlJrMThLblBhYTA4dnFDUnBsQ3ZRemV4dlJNMTgyQmJNcGJrNUg2c1pvb09BOHkweDV0YnQzZHl6M1VTVGl6ZmUySkpsWlQ2djhDOFppTHluYXRuNUpEeDhuYS16eEt5VXlkUndPUTJDTUhrNWVaLW1qNUdxeHV1dFdKMzFYMVk?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-11-30T12:11:52.945010+09:00"
-            },
-            {
               "headline": "人気オンラインゲーム「RuneScape」で大規模データ侵害、全ユーザーに警告",
               "content": "ファンタジーMMORPG「RuneScape」においてハッキングが発生し、数百万人のユーザーメールアドレスが流出した恐れがあります。開発元は全ユーザーに即時のパスワード変更を求めています。",
               "impact": "ゲーム業界の脆弱性を狙った攻撃が増加しており、ユーザーベースの大きなプラットフォームにおける個人情報管理の重要性を再認識させています。アカウント連携を通じた他の金融・ITサービスへの波及リスクに注意が必要です。",
@@ -1029,17 +996,6 @@
               "novelty": 4,
               "japan_relevance": 5,
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
-            },
-            {
-              "headline": "英国バーミンガム市、Oracle製ERP導入の失敗で損失が約250億円に到達",
-              "content": "英国バーミンガム市が進めていたOracle製基幹業務システム（ERP）への刷新プロジェクトが難航し、最終的なコストが1億2800万ポンド（約250億円）に達することが明らかになりました。当初の計画を大幅に超過する事態となっています。",
-              "impact": "大規模なITシステム刷新におけるガバナンスの欠如と、カスタマイズ過多によるリスクを象徴する事例です。日本の自治体や大企業がDXを推進する上でも、パッケージソフト導入時の標準化の重要性を再認識させる教訓となります。",
-              "date": "11/27",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWxRdGZGemI1emR6aW90c2JsRjlheDZwZ3hySVlWYmYxTm5FRjItQ0N4OEUwcHBtc09rbWZDaElYVzNvZG1YSE1KRTlXckQ5WEtTWUhveVFQQ3pVSEU4UjJUNjRxNXlWX2ZlYUpFZnFyX0hMQlNnNTZLOGdCRE9pUnJibXM1TzUzcTRlYTZHY2FGTVBnQ0hDR250VkVLQWpNSnlCdVFNZDBLV0MzTWc?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-11-28T12:45:42.948306+09:00"
             },
             {
               "headline": "OnePlus、ColorOS 17にて有料AI機能の導入を示唆",
@@ -1400,17 +1356,6 @@
               "fetched_at": "2026-11-29T11:52:54.722754+09:00"
             },
             {
-              "headline": "赤色巨星が伴星を「捕食」する稀な瞬間を天文学者が目撃",
-              "content": "赤色巨星がその伴星（隣接する星）を飲み込むプロセスが詳細に観測されました。この現象は「包子（Bao bun）」のような形状を経て、激しい噴出を引き起こしました。",
-              "impact": "恒星が寿命を迎える際の連星系の力学変化を直接観測できた極めて稀なケースです。太陽系も将来、太陽の巨大化により惑星が飲み込まれる運命にあるため、惑星系の終焉を予測するための貴重な物理モデルとなります。",
-              "date": "11/27",
-              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRWlGWUJRWHFFc2tQaWE2T0lJWVJvOHlwYTFzYkNueWY4YThybDllSFdEbUtGVHFQU1N2MkVEdXNwWGIwbG9ZTGRERG90LU9oNXlLSlA5R3BBUFVCckJZNVVxbnlrVHJSTVNDMjVINjliSEpRUE96elV6eF9XUExuWmxLYS14Yk5DWFg4RDBLbWhoenRxTG1jUFlKQ1RTUWxQa0xVQ0h5TVFsZ0V1Nmp3aWdaMHFTVlc0S2FFYzNwTVFMSE5rcGtsYVFad1lta09JLXJ4ZWp1R2FodTN4RVppOXEtZzRBS3FMaGliVA?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 1,
-              "fetched_at": "2026-11-29T11:52:54.722754+09:00"
-            },
-            {
               "headline": "脳を持たない単細胞生物「粘菌」が物理法則を用いて最適経路を解くメカニズム",
               "content": "単細胞生物である粘菌が、神経系を持たずに物理的な法則のみを利用して複雑な問題を解決するプロセスが明らかにされた。この知見は、公共交通のルート最適化など、自律的な分散型システムの設計に活用され始めている。",
               "impact": "計算機科学におけるバイオミメティクスの進化を促し、低コストで高効率なインフラ設計やアルゴリズム構築に新たな視点を提供する。",
@@ -1431,17 +1376,6 @@
               "novelty": 3,
               "japan_relevance": 5,
               "fetched_at": "2026-11-27T12:58:10.418160+09:00"
-            },
-            {
-              "headline": "金塊と信じて数年保管した岩石、実は希少な隕石と判明",
-              "content": "オーストラリアの男性が金鉱探しの中で見つけた重い岩石を、金が含まれていると信じて数年保管していました。専門家の鑑定により、それは金よりもはるかに価値があり、太陽系の形成に関わる情報を持つ希少な隕石であることが判明しました。",
-              "impact": "一般的な岩石と隕石を識別することの困難さと、市民が偶然発見する科学的遺産の重要性を再認識させる事例です。初期太陽系の化学組成を保持する貴重なサンプルが、思わぬ形で科学コミュニティにもたらされました。",
-              "date": "11/26",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXZ5ME9tNEE0aU5Cb2YyRjhIeUQxTjU4aG1STjR5WnZvT3AxN21feDZnVDVBM0Noc2dUZ2xWUlBWUU5Fb01jbk8tTnppOEEzcFJWSmdBQkZILUdnOFpFSDJrdTN1RW1HQjRzQWljZDNRVjZ2V0lFbHNiWnJTdVJXdW96RGhTMDEwM3A4aGFOUQ?oc=5",
-              "importance": 2,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-11-29T11:52:54.722754+09:00"
             }
           ]
         },
@@ -1813,17 +1747,6 @@
               "fetched_at": "2026-11-30T12:11:52.945010+09:00"
             },
             {
-              "headline": "Clojureにおけるボローチェック導入：Native regionsの試み",
-              "content": "Clojureにおいて、不変性を維持しつつパフォーマンスを向上させるための命令的なエスケープハッチとして、ボローチェックを行うサブ言語「Native regions」を導入する提案です。Rustのようなメモリ安全性の仕組みを動的言語の利便性と融合させようとしています。",
-              "impact": "関数型言語のパラダイムを維持しながら、如何にシステムプログラミング並みの性能と安全性を両立させるかという高度な言語設計のトレンドを反映しています。Clojureユーザーのみならず、言語処理系に関心のあるエンジニアに示唆を与えます。",
-              "date": "11/28",
-              "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-11-29T11:52:54.722754+09:00"
-            },
-            {
               "headline": "PocketBaseがGitHubから離脱、独自ホスティングへ移行",
               "content": "軽量なバックエンド・アズ・ア・サービス（BaaS）として人気のPocketBaseが、開発拠点をGitHubから独自のドメイン（ganigeorgiev.com）へ移転しました。今後はGitHub上でのミラーリングも行われない可能性があります。",
               "impact": "OSSプロジェクトが特定のプラットフォーム（GitHub）に依存することのリスクや、メンテナンスの自律性を求める動きを象徴しています。利用者は今後のアップデート追跡のために通知サブスクリプションの変更が必要です。",
@@ -1842,17 +1765,6 @@
               "url": "https://neuralnetworksanddeeplearning.com/",
               "importance": 3,
               "novelty": 5,
-              "japan_relevance": 3,
-              "fetched_at": "2026-11-28T12:45:42.948306+09:00"
-            },
-            {
-              "headline": "楽観的アップデート（Optimistic Updates）のUIにおける弊害と議論",
-              "content": "サーバーの応答を待たずにUIを成功状態に更新する「楽観的アップデート」が、エラー時の不整合やユーザーの信頼毀損を引き起こす「腐食的」な手法であるという批判が注目を集めています。ソフトウェアの堅牢性とユーザー体験のトレードオフを再考する議論です。",
-              "impact": "モダンなWeb/モバイルアプリの標準的なプラクティスに対し、分散システムの信頼性の観点から「何が正しいUXか」を問い直しており、フロントエンド設計者に深い考察を迫ります。",
-              "date": "11/27",
-              "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-              "importance": 3,
-              "novelty": 3,
               "japan_relevance": 3,
               "fetched_at": "2026-11-28T12:45:42.948306+09:00"
             },
@@ -1886,17 +1798,6 @@
               "url": "https://devnull.land/amd-specific-llama-cpp",
               "importance": 3,
               "novelty": 4,
-              "japan_relevance": 3,
-              "fetched_at": "2026-11-27T12:58:10.418160+09:00"
-            },
-            {
-              "headline": "RustのMutex Poisoning仕様の擁護と安全設計の論理",
-              "content": "RustのMutexがパニック時に「毒性（Poisoned）」を持つ現行仕様を、デフォルトで非毒化しようとする提案に対し、強い擁護論が展開されています。不整合な状態のデータを後続のスレッドが読み取るリスクを、型システムレベルで強制的に阻止する「Rustらしさ」の重要性が論じられています。",
-              "impact": "並行プログラミングにおける障害耐性とデータ整合性のトレードオフという、低レイヤー開発の核心に触れる議論です。言語仕様の背後にある哲学を理解することは、堅牢な分散システムを設計するシニアエンジニアにとって不可欠な知識です。",
-              "date": "11/26",
-              "url": "https://sunshowers.io/posts/on-poisoning/",
-              "importance": 3,
-              "novelty": 3,
               "japan_relevance": 3,
               "fetched_at": "2026-11-27T12:58:10.418160+09:00"
             },
