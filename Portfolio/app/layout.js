@@ -1,31 +1,18 @@
 // app/layout.js
-import "@/app/globals.css";
-import "@/app/design-a.css";
-import { Anton, IBM_Plex_Sans, IBM_Plex_Sans_JP } from "next/font/google";
-
 // 見出し: Anton / 本文: IBM Plex Sans（英語）・IBM Plex Sans JP（日本語）
 // Plex は英日が同じ設計なので、日本語の中に英字が混ざっても揃って見える
-const anton = Anton({
-  weight: "400",
-  subsets: ["latin"],
-  variable: "--font-anton",
-  display: "swap",
-});
-const plexSans = IBM_Plex_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  variable: "--font-plex",
-  display: "swap",
-});
-// 日本語フォントは太さごとに約120個の定義が CSS に入る（4つの太さで 383KB、描画を止める）。
+import "@fontsource/anton/400.css";
+import "@fontsource/ibm-plex-sans/400.css";
+import "@fontsource/ibm-plex-sans/500.css";
+import "@fontsource/ibm-plex-sans/600.css";
+import "@fontsource/ibm-plex-sans/700.css";
+// 日本語フォントは太さごとに約120個の定義が CSS に入り、描画を止める。
 // 太さは 400 と 700 だけにする。CSS で 500 を指定した所は 400、600 を指定した所は 700 で表示される
-const plexSansJp = IBM_Plex_Sans_JP({
-  weight: ["400", "700"],
-  subsets: ["latin"],
-  variable: "--font-plex-jp",
-  display: "swap",
-  preload: false,
-});
+import "@fontsource/ibm-plex-sans-jp/400.css";
+import "@fontsource/ibm-plex-sans-jp/700.css";
+import "@/app/fonts.css";
+import "@/app/globals.css";
+import "@/app/design-a.css";
 
 // Next.js Metadata（app/layout.js または各ページに設定）
 export const metadata = {
@@ -76,7 +63,6 @@ export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${anton.variable} ${plexSans.variable} ${plexSansJp.variable}`}
       // 下の script が描画前に "js" クラスを足すので、その差分は警告しない
       suppressHydrationWarning
     >
