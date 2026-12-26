@@ -227,28 +227,6 @@
               "fetched_at": "2026-12-10T17:53:38.086975+09:00"
             },
             {
-              "headline": "セルビアの防衛施設で大規模爆発、700人以上が負傷",
-              "content": "セルビアの火薬・防衛関連工場で巨大な爆発が発生し、少なくとも700人が負傷、死者も確認されています。原因は現在調査中ですが、被害規模は極めて甚大です。",
-              "impact": "欧州における弾薬製造能力への影響が懸念されるほか、地政学的に緊張が高まる地域での爆発事案は、背後関係を含めた憶測を呼び、周辺国の安全保障意識を刺激する恐れがあります。",
-              "date": "12/12",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-12T19:35:00.159522+09:00"
-            },
-            {
-              "headline": "IMFがパキスタン向けに12億ドルの融資実行を承認",
-              "content": "国際通貨基金（IMF）は、経済危機に直面しているパキスタンに対し、12億ドルの融資を実行することを決定しました。これにより、同国の対外支払能力が一時的に維持されます。",
-              "impact": "新興国の債務危機の連鎖を防ぐための重要なステップですが、パキスタンは厳しい緊縮財政を強いられることになります。同国での資源開発（Barrick Gold等）の停滞など、実体経済への影響が注視されます。",
-              "date": "12/12",
-              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0NCVHA0U3RtUElSaHBhdW5WV2kwMG1tOUNRanB3N21kQkpCU0VhenhDR0NMR001ZTV1d09rbzFxTHYyWUhoYkNWTHBITFNGbzNYd2xPWVpBYVJRMi1aaElQYzdrUnluZ0t5cU1iMUk2SGpBNzZsMzF3MFNGbWJfWnBxeE1HMG5QQwc3N0tB?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-12T19:35:00.159522+09:00"
-            },
-            {
               "headline": "デジタル・ユーロの法的枠組みでEU機関が合意",
               "content": "EUの主要機関は、中央銀行デジタル通貨（CBDC）である「デジタル・ユーロ」を導入するための法的枠組みに合意した。",
               "impact": "通貨のデジタル化が加速し、既存の銀行システムや国際決済に大きな変革をもたらす。日本銀行が検討を進める「デジタル円」の議論にも多大な影響を与えるだろう。",
@@ -1081,39 +1059,6 @@
               "fetched_at": "2026-12-10T17:53:38.086975+09:00"
             },
             {
-              "headline": "ボイジャー1号の通信障害を解決、45年前のレガシーシステムをリモートで復旧",
-              "content": "NASAの技術チームは、通信トラブルが続いていたボイジャー1号に対し、システムの電源を入れ直すなどの高度なリモート操作を行い、データの再受信に成功しました。1977年に打ち上げられた探査機は、現在も太陽系外へと進み続けています。",
-              "impact": "150億マイル以上離れた極限環境において、1970年代の計算機アーキテクチャを現在のエンジニアが修復したことは、ソフトウェアの持続可能性とエラー耐性設計の究極の証明です。極限のレガシーシステム保守における知見は、将来の長期宇宙ミッションにおける信頼性設計に寄与します。",
-              "date": "12/11",
-              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkUtNHRXSFhFUXJHaUNQbUJVMTJKLW9ZaGtKb0pJYWN2UGp2MG5XUEFtYm9JY3k2bnJJS3ExNERLcVZnYXAyS3S3THZVU3FQNTcwMnZUa0RiOV9La2dzRlU2dFEtRF9sQ0pMaVdVRWhzUFJ1TnJkeENHR2hPbVI3SlNLSGJvbW9rS3ctRmZUd1l4b3ZlR1pJUEpQVGlJTkdiRjdabGFCT3BVZHdHWjdHR0VB?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-12T19:35:00.159522+09:00"
-            },
-            {
-              "headline": "衝突コースにある2つの超巨大ブラックホールを観測、宇宙物理学の常識を覆す発見",
-              "content": "天文学者が、将来的に衝突・合体する可能性が高い2つの超巨大ブラックホールを検出しました。これほど近接した巨大ブラックホールのペアは極めて稀です。",
-              "impact": "ブラックホールの合体は重力波の最大の発生源であり、銀河の進化過程を知る上で決定的な証拠となります。アインシュタインの一般相対性理論を極限状態でテストする場としても重要です。",
-              "date": "12/10",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNem5wNzZGVWtmczhZQjktendwOHMzb0pla0lBaHFScnVhc1JBMDkzbXp0MTdYLThoX3AzT1drLTNndGtudF91ckZ2N3Voc0lKZFh3OUlaUFRKWnFVeEJNNjhURU5HbzhQY0ktVjRJMkl3SXI3U0lyTTBxQ3ZxaUlOY1FMQUx6anBnOTZfeHNIQUpwcFE?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-11T19:21:42.397892+09:00"
-            },
-            {
-              "headline": "2億7000万年前の化石に「鼓膜」の証拠、陸上動物の聴覚の起源を更新",
-              "content": "リザードサイズの頭蓋骨の化石から、空気中の音を聴くための鼓膜が存在した最古の証拠が発見されました。これまでの定説を覆し、陸上での聴覚の発達が予想以上に早かったことを示しています。",
-              "impact": "動物が水中から陸上へ適応する進化の過程を再定義する発見です。感覚器官がいかにして環境に適応してきたかという生物学的な基本原理を理解する上で重要なピースとなります。",
-              "date": "12/10",
-              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzSTN6SHl2ek5OZGVVNEZITi1HOGFyOWJ2bDJ3NEZkU3lZMHVxWnNkdmRUeVk0dGNIWnJ3azR0M2NIeUxjTmw2Y2hfbEpjRVRTMnlrbmQyNGlEUWJYNXFzOVhhTkRRRy00QlFPRDlUeGp4MlBRemJzeA?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-11T19:21:42.397892+09:00"
-            },
-            {
               "headline": "「ハバナ症候群」の研究に操作と倫理違反の疑い、NIH所長が認める",
               "content": "米国立衛生研究所（NIH）の所長が、いわゆる「ハバナ症候群」に関する過去の研究において、データの操作や非倫理的な手法がとられていたことを認めました。外交官らが訴えていた健康被害の原因究明に暗雲が立ち込めています。",
               "impact": "科学的妥当性と倫理基準がいかに政治的思惑や集団バイアスに影響されやすいかを示す実例です。科学的プロセスへの信頼性を揺るがす深刻な問題であり、研究者倫理の再徹底が必要です。",
@@ -1125,17 +1070,6 @@
               "fetched_at": "2026-12-11T19:21:42.397892+09:00"
             },
             {
-              "headline": "太陽系外縁部で「謎の巨大構造」をNASAの探査機が検出",
-              "content": "NASAのIBEX（星間境界探査機）などのデータにより、太陽系の端に位置する「リボン」状の巨大な構造が新たに詳細にマップ化された。太陽風と星間磁場の相互作用によって形成される、予想外に複雑な構造であることが判明した。",
-              "impact": "太陽系がいかにして星間空間から保護されているかを理解する上で、この境界領域の物理モデルの再構築が必要となる。宇宙放射線からの防護など、将来の恒星間探査や長期の宇宙滞在計画における基礎データとして極めて重要。",
-              "date": "12/09",
-              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUVPOXQ3VVVnRy1rT01VN3VvdjVlSGlBWFdGVExMMWw3MDZna0dGTGdnZnBKRUxHd0c1TzJlNXdINnJoaXBsVFZUQlg1LUtuRkZlVDVBdThjeHp3ZzItam50ek1Eb1FpQUw3U0RHbmxyOWNkZlNfTjhreDVrbXNEbFp1dzVtQWNjakpxVnh2S2pOcFc3MUh1ZTVyYw?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-10T17:53:38.086975+09:00"
-            },
-            {
               "headline": "コダック、500年の耐久性を持つマイクロフィルム生産を「アナログバックアップ」として復活",
               "content": "デジタルデータの長期保存に対する脆弱性が懸念される中、コダックが500年の保存寿命を謳うマイクロフィルムの生産を再活性化させた。磁気テープやSSDよりもはるかに長い耐用年数を持つ、確実なデータ保管手段として注目されている。",
               "impact": "デジタル化一辺倒の時代において、あえてアナログ技術を長期ストレージの最終手段として採用する「技術の逆行」が、実は最も合理的なリスク管理であるというパラドックスを提示している。エンジニアリングにおけるデータアーカイブ戦略に一石を投じる。",
@@ -1144,17 +1078,6 @@
               "importance": 3,
               "novelty": 4,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-10T17:53:38.086975+09:00"
-            },
-            {
-              "headline": "260万年前に初期人類が巨象を解体した証拠を発見",
-              "content": "考古学的な発掘により、260万年前の初期人類（ホミニン）が巨大なゾウを解体した痕跡が見つかった。これは道具を用いた大型動物の処理に関する最も古い証拠の一つであり、当時の人類の行動を解明する上で前例のないスナップショットを提供する。",
-              "impact": "人類の知能や社会協力体制が、これほど早期から「大型獲物の共同処理」を可能にするレベルに達していたことを示唆する。初期人類の食性、道具の使用、そして脳の進化の相関関係を研究する上で、基盤となるデータを提供する。",
-              "date": "12/09",
-              "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNLThrQklNOUdYdHZsY0h1UTViWE01MVIzQTNaeFhQb3FxaHhuaHRFWU1MSDNCSTFkR3QzaXJDZnRsMVVuRHVJSjVyM0xUaFA4S3lycmg2RUhydmJFemZVRUoxOHZ3Wm1sZjJIM2JsTFJLa1pjLWdOWUNQNmpSRndrcm9lS3Y0Qzl0UEtVMUxWc3JEM05tYXExTVBUZ3djUmwzdExKS3Y5bVpJMEkycV9HVENoY29yell1bXpzakdIclR0ejJrb21fSHcyblZEUGk1anFTZkpPQ1JLNC1uY1VacWZKRFpTeUVuWjZlWnVoY01xUDFRMm9vaXdiX3g4N0ZsUUtBanI4elp1b1U?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 1,
               "fetched_at": "2026-12-10T17:53:38.086975+09:00"
             }
           ]
@@ -1502,17 +1425,6 @@
               "importance": 3,
               "novelty": 5,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-10T17:53:38.086975+09:00"
-            },
-            {
-              "headline": "Kubernetes 100万Pod起動の壁を突破：高性能スケジューラの設計",
-              "content": "MesosやSlurmといった従来の高並列スケジューラと比較し、KubernetesのPod起動速度の低さを改善し、100万Pod（k8s-1m）を効率的に管理するための技術的アプローチと課題解決の記録。",
-              "impact": "超大規模クラスタを運用するプラットフォームエンジニアにとって、Kubernetesのスケジューリング性能の限界を押し上げる設計指針は、システムの拡張性設計における重要なベンチマークとなる。",
-              "date": "12/09",
-              "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
               "fetched_at": "2026-12-10T17:53:38.086975+09:00"
             }
           ]
