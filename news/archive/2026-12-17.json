@@ -282,39 +282,6 @@
               "fetched_at": "2026-12-14T17:59:53.685652+09:00"
             },
             {
-              "headline": "インドネシア中央銀行、通貨ルピア防衛のため追加利上げを実施",
-              "content": "インドネシア中央銀行は、通貨ルピアの下落を食い止めるため、予想に反して再度の利上げに踏み切った。",
-              "importance": 3,
-              "impact": "新興国におけるドル高・米金利高の影響が鮮明になっている。投資資金の流出を防ぐための防衛的措置であり、東南アジア圏への投資を行う日本企業にとって借入コスト増大や景気減速リスクを警戒すべき局面である。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-16T18:13:39.188251+09:00"
-            },
-            {
-              "headline": "ローマ教皇レオ、戦争におけるAI利用の危険性を警告",
-              "content": "ローマ教皇レオは世界各国の指導者に対し、AI兵器の使用について警告を発し、人間による制御が失われることへの懸念を強く表明した。",
-              "impact": "技術倫理の観点から国際的な規制議論を後押しする可能性がある。自律型致死兵器システム（LAWS）に関する国際的な法的拘束力の是非を巡る議論において、宗教・道徳的側面からの圧力が強まることを意味する。",
-              "date": "12/15",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-16T18:13:39.188251+09:00"
-            },
-            {
-              "headline": "VW、インドでの12億ドルの巨額脱税訴訟に敗訴",
-              "content": "フォルクスワーゲン（VW）は、インド当局から課せられた過去最高の12億ドル（約1800億円）の税金支払いを不服とした裁判で敗訴した。インド市場での事業継続に影響を与える可能性がある。",
-              "impact": "多国籍企業にとっての「インド・リスク」を浮き彫りにした決定。インド市場の魅力は高いものの、税務当局の厳格な姿勢と司法判断が投資障壁となることを再認識させた。他の自動車メーカーや製造業各社にとっても、インドでのサプライチェーン構築や現地法人運営におけるコンプライアンスコストと法的リスクの再評価を迫る。日本企業も同様の税務リスクに直面する可能性がある。",
-              "date": "12/14",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-14T17:59:53.685652+09:00"
-            },
-            {
               "headline": "韓国、国産の無料AIサービスを開始し海外競合に対抗",
               "content": "韓国政府と現地企業が連携し、OpenAIやGoogleなどの外国勢に対抗する、無料で利用可能な国産AIサービスを立ち上げる。自国の言語・文化に最適化したモデルで技術主権を確保する狙い。",
               "impact": "AI分野における「デジタル主権」の確保を目指す国家レベルの動き。GAFAM等の米国勢による独占を警戒し、自国言語特有のニュアンスや文化を反映したインフラを公的に提供することで、国内産業の競争力を底上げする試み。日本を含む非英語圏諸国のAI戦略に影響を与える可能性がある。",
@@ -998,17 +965,6 @@
               "fetched_at": "2026-12-14T17:59:53.685652+09:00"
             },
             {
-              "headline": "Gimlet Labs、Cerebrasの巨大チップ上でNvidia GPUを稼働させ高速推論を実現",
-              "content": "Gimlet Labsが、Cerebras社の巨大なウェハスケール・エンジン上でNvidia GPUを統合し、超高速なAI推論を実現するソリューションを提案した。既存のハードウェア資産を活かした新たな推論インフラの構築を目指している。",
-              "impact": "Nvidia一強のAIハードウェア市場において、他社のアーキテクチャとNvidia製チップを組み合わせるハイブリッドなアプローチが、推論性能の限界を突破する鍵となる可能性を示唆している。データセンターの構成に新たな選択肢を与える。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMUZ4UVZvdFZIb0pQRExWSVQ3dFhsWjRNR0RVTTBiM1pMaGxwRXFoZ2xJNzMyTGFhcnBjQzN1dUhTdTVGLWFYVTBXTUdLSW5QWnlZSTlpd0FkXzhCNkxzb1E5UWlWUGhrTW9aWml6MkJJcDN5RlVQcFh2ZUhNb05meUJrV3dRZ1lOVFlqR0YzZ0RhLU82OEdDU3hjeXFKQ2lxdGpIVTJlN0hsMWoxUjIyXzVuYThpRzZDcGlRaldISkdyQUZVSWpEcl9vVjIxeUo0cUtBV09XLXl3QjQtaHdXdHRLTV8?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
               "headline": "「隠蔽によるセキュリティ」の終焉、全ソフトウェアへのオープンソース化要求",
               "content": "セキュリティのためにコードを非公開にする手法はもはや通用しないとして、全てのソフトウェアはオープンソース化されるべきであるという主張が、サイバーセキュリティの新たな標準として議論されている。",
               "impact": "プロプライエタリなソフトウェア開発モデルに対する根本的な挑戦。透明性を確保し、コミュニティによる検証を前提とすることで、ソフトウェアの根本的な安全性とレジリエンスを高めることが求められている。",
@@ -1051,17 +1007,6 @@
               "novelty": 4,
               "japan_relevance": 3,
               "fetched_at": "2026-12-15T23:59:37.719909+09:00"
-            },
-            {
-              "headline": "Rivianの自律走行技術への巨額投資が成果を上げ始める",
-              "content": "電気自動車メーカーのRivianが取り組んできた独自の自律走行システム投資が実用化フェーズに入り、成果を見せ始めている。テスラのFSD（Full Self-Driving）に対抗する強力なライバルとして台頭している。",
-              "impact": "EV業界において自律走行ソフトの完成度が競争力の核心となっている。伝統的メーカーやスタートアップ間のソフトウェア開発競争がさらに激化するだろう。",
-              "date": "12/13",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGpFeU1xcjRUNTdHa2k2Y0tsM0lxR3dlVFhhbFVoVEFPYmo5Y2JvX2hlR2VIcWpkaVpRbkdya05KZXZuaWdRNEdhdjFzUTZLcC1ybnpkSERmTHB2UXBhZnNENDdxaEJqTnhqMmJ2Z2g4cFMtZ0FvNWx3Rkw3cm9yRkRYcDZpMHhBRGxpQWQ2VzNCa3JnWVBldWRzV1N6Tjc4RDRsXw?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-14T17:59:53.685652+09:00"
             },
             {
               "headline": "テトリス等の視覚タスクがAIによるサイバー攻撃を妨害できるとの研究結果",
@@ -1378,39 +1323,6 @@
               "fetched_at": "2026-12-14T17:59:53.685652+09:00"
             },
             {
-              "headline": "ネアンデルタール人の「死体処理」は食人ではなく儀式か",
-              "content": "ネアンデルタール人が死者の肉を剥いでいた証拠について、新たな研究は「空腹を満たすため（食人）」ではなく、何らかの社会的・儀式的な目的であった可能性を示唆しています。既存の野蛮なイメージを覆す人類学的発見です。",
-              "impact": "絶滅人類の精神世界や文化的な洗練度を再評価させるものです。認知能力や社会性の進化プロセスにおいて、現生人類との類似性をより強固に示す知見となり、人類進化の定説を問い直します。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME9ISjhUbERyTV9xb3htUVZ3a2dOeDlyRk55Xy04bkxvaHEzdHdrR0NiQU5qejJxZ1VOOTVNWG1BaktnU3ZfX1A5WV9WeFJ6amxaNFBFWkRLZ2JudnR1ZXR6RGxhejZ4c2c0aWUwVXgzMzhZVmEzV2t5ZjFpdUJfRWdJMXF2Nkk0RDVvREVJdGJGVzQtX0FFRlZPNk1ycWM?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
-              "headline": "高速回転する小惑星が自壊しない「反直感的なメカニズム」",
-              "content": "理論上は遠心力で自壊するはずの高速回転する小惑星が、なぜ形状を維持できているのか。Quanta Magazineが報じた最新の研究は、微細な粒子間の凝集力や構造的な非均質性が、物理学的限界を突破させている可能性を解明しています。",
-              "impact": "小惑星の物理構造の理解は、将来の地球衝突回避（プラネタリー・ディフェンス）や宇宙資源開発において極めて重要です。単純な重力モデルでは説明できない天体の挙動を解明することで、宇宙空間における物質集積の理論を深化させます。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVdYY0d2QUdFdkxvOFJuNUU0T1NsTzNxOWU0VFhDZ21RU1dPX0preERjWEdubHVWbENKSGhCQVNKcHhyblpEUmhfOWF6Z21FVDF1Q182WjFyM0Q5NUN1cFB1Y2pFcmdYeFZScFNrMkotYy1PNXloa0w0UlR4U2R3Q3JHZWxTRV9KUEdIX1BTRnFhMmRVVUZyTEJSYzNxMjBlS1FDaVNRd3NUcmFlQzIzYUJ5VFNuSGM4?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
-              "headline": "金星の居住可能期間は予測より10倍短かった、最新モデルが示唆",
-              "content": "かつて海が存在したとされる金星だが、最新の気候モデル解析により、生命を維持できた期間はこれまでの推定のわずか10分の1程度であった可能性が判明した。",
-              "impact": "地球型惑星の環境維持限界（ハビタビリティの窓）に関する理論を修正する。温室効果の暴走プロセスの理解を深め、将来の地球環境予測や系外惑星探索の評価基準に影響を与える。",
-              "date": "12/15",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWYRLZHFpbEp5T0R1VVFTMmE1OU9jRHJ1bnVYSGtTclYyV2x0WEw0QVNhcExlaWZpZjhzYXl1SzlVYy1hcXQzN1pFelU4N2VYYk93bW5FVlBzbjZsYUI3NkNzY1phVkZIVHBZN3pYNG9WbGVrdjFKaWoyLWtvMGFkTHpibEJ5WGZ2SUNxTkxpMkVBS0F1eENidERzVlJkVms2eFlBYUdDN0pndGxWdjNTQkNBVQ?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-16T18:13:39.188251+09:00"
-            },
-            {
               "headline": "サルの認知能力が「ナップサック問題」をアルゴリズム的に解決できることを解明",
               "content": "コンピュータ科学における組み合わせ最適化問題の一つである「ナップサック問題」に対し、サルがランダムな選択ではなく、人間の用いるアルゴリズムに類似した戦略で効率的に解を導き出していることが明らかになりました。",
               "impact": "高度な戦略的思考が人間特有のものではなく、進化的適応の結果として生物に備わっている可能性を示唆。認知科学とコンピュータサイエンスの境界領域における発見であり、ヒューリスティックな最適化手法の生物学的基礎を提示しています。",
@@ -1419,50 +1331,6 @@
               "importance": 3,
               "novelty": 5,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-15T23:59:37.719909+09:00"
-            },
-            {
-              "headline": "エウロパ・クリッパーが捉えた地球の「熱的肖像」：深宇宙探査機の機器校正が完了",
-              "content": "木星探査機エウロパ・クリッパーが、地球を離れる際に赤外線カメラで撮影。地球の表面温度分布を詳細に捉えることで、探査機に搭載されたセンサーが極めて高い精度で機能していることが確認されました。",
-              "impact": "木星の氷の衛星エウロパにおける生命維持の兆候（熱水噴出孔など）を探るための準備が整ったことを意味します。深宇宙における精密観測技術の信頼性を証明する重要なマイルストーンです。",
-              "date": "12/14",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFhCR3lSM1dHWGhmNzFXeXlQaXBnYmVGSzBnVTZyekYyWjJDRUd6WWVfdkhVMXpEcFg5SS0xRmxtQzdjT3RCNU9INkYyeHAtX3RuVnpnTzJ5bllId3NfYTgwMkJpM3RiUG9DVl80RjEwbUpqdG4wWlF1V1czTjJrQ24zYnZudTA5NGQ5T0tEUzdSUdIBlwFBVV95cUxNRUZybklCUm9RcEhDVnlCMHllVHU3d2dBcDFQcTlJXy1UbjJWMGt1VWNzdUEtVWZBTzVjQlZUMC13d1VHSkhYazRMb1NWYkZJa2tVSjJOMXdWVDNOV1NXWlpqZWdzaUVWRE0wZjltN0o2dk9zMEtwdTRxTG4yaTUxa19qcWY5aEJjOEhQLUFqZ0YyRm9UWDIw?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-15T23:59:37.719909+09:00"
-            },
-            {
-              "headline": "ヴェロキラプトルの定説を覆す新たな研究成果",
-              "content": "世界で最も有名な恐竜の一つであるヴェロキラプトルについて、既存の理解が誤っていた可能性を示唆する研究が発表された。最新の解析により、その行動様式や身体的特徴に新たな知見が加えられた。",
-              "impact": "古生物学における分類学や進化の系統樹を再構築する可能性がある。既存の科学的知見が技術進歩によって更新される典型例であり、研究者に対して常に証拠を批判的に検証することの重要性を示唆する。",
-              "date": "12/14",
-              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUmdHT0JiWk5PbXYxRXFpYzlWTWdmSnVWbFlucVhHM1hNZ1BjQnRQQ2J4LWplblo0SnUwZVg2ekZSQUpaN0ptZF9yN0piMlV5NUhlUENoMjh4TEFiM3dUaURBWlhqSmJYLTd2YVdMUDF4THJvUUpvQWI2RDZSRDB3dnRYZTdOTjJRUDdCZnFNZVJZcHFqOGV6QUNCR2toZkRqYW5j?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-14T17:59:53.685652+09:00"
-            },
-            {
-              "headline": "インドネシア深海で「生きた化石」シーラカンスの生息を確認",
-              "content": "インドネシアのマルク諸島沖で、水深400フィート（約120メートル）に生息するシーラカンスがダイバーによって撮影された。恐竜時代に絶滅したと考えられていたこの魚の新たな生息状況を示す貴重な記録となった。",
-              "impact": "極めて長い期間、形態を変化させずに生き延びてきた生物学的メカニズムの研究を促進する。深海生態系の保護と、生命の進化過程における「頑健性」を解明する上で重要な知見を提供する。",
-              "date": "12/13",
-              "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNR2VaSUZMUmp3R3NJMGt3cU5PUDBSbzIzcUZMT1JzaWZoZ1AtMEpqMmJIMzRFRktsbGVyaVBiSUdDUUVwbkdXZzVZRG1XcE9wT2poSWc4bG5mdUZJS0p4UV9ON0g3cDdiU1JuWVBMNmxYWUw1NGJ6YlpNMlNucENobzFWbWs4RUZmcDhBUEJKcklQalpHT29MWkNjNTNFLWZiRmJleGFPbFpkb3FqQmQ1c19kMFIyRExEWm5ITzhVV2p5cG9JQ1JLSGF0TFRTWWJiTkxhMUp3NVJSYThIZXB1SXhMMC1DRk5nSVdjbGliQkVvX2lRVHhiQ19kSDZWcGVsSUpMRTBOWFNzWHVNbU5iR05NYXFkemZvNEJUMXNkNm05R1djMTI4bXh5VWZ5dHBKNy1hSFlISDdmblV5dVV6c0E1TzhmUG1YX2xXdzg0R3Q?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-14T17:59:53.685652+09:00"
-            },
-            {
-              "headline": "ヴェロキラプトルの再定義：ゴビ砂漠の化石群が実は4つの別種であった可能性",
-              "content": "約100年前から発掘されてきたヴェロキラプトルの化石を現代の解剖学的解析で再検討した結果、これまで単一種と考えられていたものが、実は4つの異なる種から構成されていたことが示唆されました。",
-              "impact": "有名な恐竜の系統樹を書き換える学術的知見。種の多様性と進化の適応放射に関する理解を深めるとともに、古生物学における分類学的再評価が歴史的記述をどのように修正し得るかを示す興味深い事例です。",
-              "date": "12/15",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaElkdTE3b2ZaVDVJNHVHWmd2bmdPam5yM1Nsa1BGY2dmdFNKcEVIZW9HMHRUT0ZneUI1Y19CaWE0SXJXdEpfZ0VrNFlzajlBUkw1YWYyQzQxVnA3NmlRNWVyMGpRT0hHWi1GTTFyczYzWGdLVTRWdGlZZHVhSGJVQ3ZfT2ZVS1EzWF91eDZaSXdiTmlvNDQ4WnZSQzN6ZF82ZHpCV0NubW44OTlxcjh6b3NXeEZaY2VfcXdmT19GS09RaVdESllYdlB4MkdJU2lDSWVNeUtDOTR3RFVCVlN4aDZ1cjBtejN0aG5rZVhTSQ?oc=5",
-              "importance": 2,
-              "novelty": 4,
-              "japan_relevance": 1,
               "fetched_at": "2026-12-15T23:59:37.719909+09:00"
             }
           ]
@@ -1791,17 +1659,6 @@
               "fetched_at": "2026-12-17T10:27:07.237548+09:00"
             },
             {
-              "headline": "Unix動的リンカをC標準ライブラリから切り離すアーキテクチャの提案",
-              "content": "動的リンカをlibcから分離することで、システムの柔軟性とセキュリティを向上させる新たな試みがarXivで公開されました。これはUnix系OSの基盤設計における長年の密結合を解消する取り組みです。",
-              "impact": "システムプログラミングにおいて、より軽量でセキュアなランタイムの構築を可能にします。unikernelや特定のマイクロサービス向けOSを開発する上で、基礎的なバイナリ実行の仕組みを再定義する野心的な提案です。",
-              "date": "12/16",
-              "url": "https://arxiv.org/abs/2612.23815",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
               "headline": "MacBookの動作センサーから打鍵を読み取る攻撃「keytremor」が公開。加速度計を悪用",
               "content": "MacBookに内蔵されている加速度センサーやジャイロセンサーの振動データを解析することで、キーボード入力を推測する技術が公開された。ブラウザ上のJavaScriptなどを通じてセンサー情報にアクセスできれば、130ms単位の振動スパイクから入力内容を復元されるリスクがある。",
               "impact": "ハードウェアのサイドチャネル攻撃の新たな形態であり、従来のマイクによるタイピング音解析よりも検知が困難な可能性がある。Web APIの権限管理や、OSレベルでのセンサー情報のマスキングなどの対策が必要となる。",
@@ -1865,28 +1722,6 @@
               "importance": 3,
               "novelty": 5,
               "japan_relevance": 5,
-              "fetched_at": "2026-12-14T17:59:53.685652+09:00"
-            },
-            {
-              "headline": "オープンウェイトモデル向けの決定論的BitTorrentインフォハッシュ仕様",
-              "content": "巨大なAIモデルのファイルをP2Pで効率的に共有するため、フォルダ構造から常に同一のBitTorrentインフォハッシュを生成するための標準化案（pirateface）。uv等のモダンなツールとの連携も想定されています。",
-              "impact": "中央集権的なモデルホスティングプラットフォームへの依存を減らし、巨大なモデルファイルを分散型で安定して配布するためのインフラ的基盤となります。AI開発におけるオープンソースモデルの流通効率を大幅に改善する可能性があります。",
-              "date": "12/13",
-              "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-14T17:59:53.685652+09:00"
-            },
-            {
-              "headline": "PHPの浮動小数点演算における金額計算のバグとLaravelでの監査",
-              "content": "PHPで `(int)(19.99 * 100)` が `1998` になるという、浮動小数点の精度に起因する有名なバグを解説。Laravelでの実務的な対策として、Money値オブジェクトの利用や、レートを履歴として保持する設計手法を提示しています。",
-              "impact": "基本的かつ古典的な問題ですが、金融・決済に関わるシステムでは致命的な被害をもたらします。AIが生成したコードでも見落とされやすいポイントであり、改めて型安全性と計算精度の設計を徹底すべきという開発者への強い警鐘となっています。",
-              "date": "12/14",
-              "url": "https://dev.to/kyle_mabaso_7731c21c68bdc/in-php-int1999-100-is-1998-money-you-can-audit-in-laravel-160g",
-              "importance": 3,
-              "novelty": 2,
-              "japan_relevance": 4,
               "fetched_at": "2026-12-14T17:59:53.685652+09:00"
             }
           ]

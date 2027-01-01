@@ -1,6 +1,48 @@
 window.papersData = {
-  "updated_at": "2026-12-31 10:07 JST",
+  "updated_at": "2027-01-01 10:27 JST",
   "arxiv": [
+    {
+      "id": "2612.49156",
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "url": "https://arxiv.org/abs/2612.49156",
+      "pdf": "https://arxiv.org/pdf/2612.49156",
+      "authors": [
+        "Mu Nan",
+        "Changmin Chen",
+        "Chenghan Xie",
+        "Yujie Sun",
+        "Yiheng Zhang",
+        "Chunfeng Song"
+      ],
+      "categories": [
+        "q-bio.NC",
+        "cs.LG"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "Project page: https://ezacngm.github.io/PANEA/",
+      "hf_upvotes": null,
+      "star_votes": 2,
+      "star_level": 2,
+      "star_codes": [
+        "cap",
+        "new"
+      ],
+      "star_quote": "a motor decoder that generalizes to novel brains across species without fine-tuning",
+      "signals": [],
+      "headline": "脳活動を動きに変換するファインチューニング不要な汎用モーターデコーダーPANEA",
+      "what": "脳内の神経ユニットごとの機能記述子を数回のキャリブレーション試行から推論する、インコンテキスト学習ベースのモーターデコーダーです。個別の重み更新なしに、異なる個体、タスク、種（マカク、人間）を跨いで人口機能反転（Population Functional Inversion）を実行します。",
+      "enables": "わずか10回のキャリブレーション試行（2秒未満）で、種を超えた9つのオフライン速度予測ベンチマークで1位を獲得し、75%のチャネル喪失下でも高い精度を維持しました。",
+      "why_it_matters": "従来、個体やセッションごとに必要だった膨大な再学習プロセスを排除し、キャリブレーションのみで動作する即応性と汎用性を備えた脳コンピュータインターフェースを実現します。",
+      "tags": [
+        "神経工学",
+        "インコンテキスト学習",
+        "BCI"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
     {
       "id": "2612.43157",
       "title": "Data Compression via Coding Agents",
@@ -78,6 +120,48 @@ window.papersData = {
         "基盤モデル"
       ],
       "fetched_at": "2026-12-31T10:07:00.637584+09:00"
+    },
+    {
+      "id": "2612.47759",
+      "title": "SQLAct: SQL as the Action Space for Web Agents",
+      "url": "https://arxiv.org/abs/2612.47759",
+      "pdf": "https://arxiv.org/pdf/2612.47759",
+      "authors": [
+        "Renjie Liu",
+        "Jinkun Lin",
+        "Ding Ding",
+        "Zhuohan Gu",
+        "Jinyang Li",
+        "Michael Cafarella"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.DB"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "14 pages, 11 figures, 4 tables",
+      "hf_upvotes": null,
+      "star_votes": 2,
+      "star_level": 1,
+      "star_codes": [
+        "new",
+        "sota"
+      ],
+      "star_quote": "SQLAct beats the strongest baselines in success rate by up to 5.2 percentage points",
+      "signals": [],
+      "headline": "ウェブエージェントのアクション空間にSQLを導入し成功率とコスト効率を向上",
+      "what": "ウェブサイトを仮想的なテーブルとしてモデル化し、ユーザーのタスクをSQL文として実行するSQLActパラダイムです。Builderエージェントが各サイトのTable Specを生成し、実行時には述語プッシュダウンなどのクエリ最適化を伴うWeb SQLエンジンが動作します。",
+      "enables": "WebArenaなどのベンチマークにおいて、既存の最強ベースラインより成功率を最大5.2ポイント向上させつつ、2.5〜3倍の高速化と5分の1の低コスト化を達成しました。",
+      "why_it_matters": "多くのウェブサイトの背面がデータベースであるという洞察に基づき、UI操作を簡潔かつ表現力の高いSQLにマッピングすることで、従来の冗長な操作シーケンスの問題を解決しています。",
+      "tags": [
+        "AIエージェント",
+        "SQL",
+        "Webオートメーション"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
     },
     {
       "id": "2612.47029",
@@ -351,6 +435,89 @@ window.papersData = {
         "LLMアクセラレータ"
       ],
       "fetched_at": "2026-12-30T10:23:01.028919+09:00"
+    },
+    {
+      "id": "2612.48680",
+      "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
+      "url": "https://arxiv.org/abs/2612.48680",
+      "pdf": "https://arxiv.org/pdf/2612.48680",
+      "authors": [
+        "Michael Qian Vergnolle",
+        "Yunyue Wei",
+        "Jinhao Xu",
+        "Wanying Cao",
+        "Meili Vergnolle",
+        "Yanan Sui"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "",
+      "hf_upvotes": null,
+      "star_votes": 2,
+      "star_level": 1,
+      "star_codes": [
+        "cap"
+      ],
+      "star_quote": "MetaDrone, which can fly, walk, and swim without changing its morphology.",
+      "signals": [],
+      "headline": "形態変化なしで飛行・歩行・遊泳を実現するマルチモーダルドローンMetaDrone",
+      "what": "翼、脚、フィンの機能を兼ね備えた異方性3D格子構造「Meta-net」を採用した単一形態ドローンです。1つのローターと4つのMeta-netを制御することで、ローターの気流による姿勢制御、陸上での全方向歩行、水中でのパドリングを切り替えます。",
+      "enables": "形態変化に伴う質量増加や遅延なしに、砂地や低木の走破、陸海両面からの離陸、気流による物体操作などの多様なタスクを単一の機体で実行可能にしました。",
+      "why_it_matters": "自然界の昆虫が同じ構造を異なる運動に転用する原理を工学的に拡張し、物理的な変形機構を排除することで高い空間知能と移動の連続性を実現しています。",
+      "tags": [
+        "ロボティクス",
+        "ドローン",
+        "マルチモーダル移動"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.48797",
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "url": "https://arxiv.org/abs/2612.48797",
+      "pdf": "https://arxiv.org/pdf/2612.48797",
+      "authors": [
+        "Kailu Zhou",
+        "Abdur-Raheem Al-Hallak",
+        "Logan Sundaram",
+        "Ruhi Yusuf",
+        "Jianyao Gu",
+        "James Hu"
+      ],
+      "categories": [
+        "physics.optics",
+        "cs.AI",
+        "quant-ph"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "23 pages, 8 figures",
+      "hf_upvotes": null,
+      "star_votes": 2,
+      "star_level": 1,
+      "star_codes": [
+        "cap"
+      ],
+      "star_quote": "first experimental eight-state quadrature-amplitude receiver to surpass the standard quantum limit",
+      "signals": [],
+      "headline": "自己進化するAIエージェントによる実験的ノウハウの獲得とエージェント間継承",
+      "what": "モデリング、実験、自己進化のクローズドループを通じて、科学的知識と「実験的ノウハウ」を共有メモリに蓄積するeSPIRITフレームワークです。エージェントは過去のセッションや他のエージェントから教訓、ツールの調整、ワークフローを継承します。",
+      "enables": "量子光学レシーバーの設計において、既存の機械学習設計を3分の1のハードウェア資源で再現し、人間による設計を29%上回る精度を達成しました。また、別のチップへのノウハウ転移により、学習時間を半分以下に短縮しました。",
+      "why_it_matters": "従来は人間に属していた「暗黙知（ノウハウ）」をデジタル化・転移可能にすることで、科学的発見のプロセスを大幅に加速できることを実証しています。",
+      "tags": [
+        "AI for Science",
+        "科学的発見",
+        "自律エージェント"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
     },
     {
       "id": "2612.46228",
@@ -663,6 +830,87 @@ window.papersData = {
       "fetched_at": "2026-12-30T10:23:01.028919+09:00"
     },
     {
+      "id": "2612.47240",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "pdf": "https://arxiv.org/pdf/2612.47240",
+      "authors": [
+        "Faisal Ladhak",
+        "Shantanu Acharya",
+        "Adi Renduchintala",
+        "Brian Chmiel",
+        "Santiago Akle Serano",
+        "Simeng Sun"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "",
+      "hf_upvotes": 10,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "new",
+        "sota"
+      ],
+      "star_quote": "increasing the loop count from one to four raises Dory2.0's average score from 43.3 to 58.6, on par with a model that has almost 9x as many total parameters",
+      "signals": [],
+      "headline": "計算予算に応じて精度を調整可能なループ構造の言語モデルDory2.0",
+      "what": "トークンあたりのループ回数を増やすことで精度が向上する、4Bパラメータのハイブリッド巡回型言語モデルです。深さ蒸留（Depth Distillation）を用いて多ループ時を教師、少ループ時を生徒として学習させ、自己投機的デコーディングによる高速化も導入しています。",
+      "enables": "ループ回数を1回から4回に増やすことで平均スコアが43.3から58.6へ向上し、パラメータ数が約9倍のモデルに匹敵する性能を単一のチェックポイントで実現しました。",
+      "why_it_matters": "推論時の計算予算に合わせてモデルの深さを動的に変更でき、KVキャッシュの最適化と組み合わせて高い推論効率と適応性を両立させています。",
+      "tags": [
+        "LLM",
+        "再帰ニューラルネットワーク",
+        "推論最適化"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.48606",
+      "title": "MEMI: Reverse-Engineering What Robots Should Remember",
+      "url": "https://arxiv.org/abs/2612.48606",
+      "pdf": "https://arxiv.org/pdf/2612.48606",
+      "authors": [
+        "Sooyoung Ryu",
+        "Yinpei Dai",
+        "Yilun Du",
+        "Chelsea Finn",
+        "Yuejiang Liu"
+      ],
+      "categories": [
+        "cs.RO"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "new",
+        "sota"
+      ],
+      "star_quote": "MEMI with GPT-6 Astra achieves 97.0% end-to-end success on RoboMME without a low-level controller and 99.4% when paired with one, nearly solving the benchmark for the first time.",
+      "signals": [],
+      "headline": "ロボットが記憶すべき情報を逆問題として推定・自己改善するMEMIフレームワーク",
+      "what": "デモンストレーションされたアクションから、それを支える「記憶」を逆推論してモデル化する手法です。記憶の「十分性」「予測可能性」「必要性」の3原則に基づき、アノテーターモデルとポリシーモデルが相互にプロンプトを洗練させ、記憶の質を自己進化させます。",
+      "enables": "RoboMMEベンチマークにおいてGPT-4o等の推論モデルの性能を大幅に引き上げ、エンドポイント成功率で99.4%というほぼ完璧なスコアを達成しました。",
+      "why_it_matters": "人間による記憶アノテーションの主観性や不完全さを排除し、タスク実行に本当に必要な情報をエージェント自らが特定・学習できる点が特徴です。",
+      "tags": [
+        "ロボティクス",
+        "メモリ",
+        "強化学習"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
       "id": "2612.45899",
       "title": "Solver-Free Adaptive Mesh Generation via Solution-Aware Sizing",
       "url": "https://arxiv.org/abs/2612.45899",
@@ -702,6 +950,362 @@ window.papersData = {
         "シミュレーション"
       ],
       "fetched_at": "2026-12-31T10:07:00.637584+09:00"
+    },
+    {
+      "id": "2612.47205",
+      "title": "SITEdit: Towards Interactive Fine-grained Multi-target Editing via Space Tokens",
+      "url": "https://arxiv.org/abs/2612.47205",
+      "pdf": "https://arxiv.org/pdf/2612.47205",
+      "authors": [
+        "Yue Tan",
+        "Qingyu Shi",
+        "Haobo Yuan",
+        "Tian Ye",
+        "Yuyang Zhang",
+        "Jiacong Wang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "43 pages, including supplementary material. Project page: https://tangent0308.github.io/sitedit/",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "sota"
+      ],
+      "star_quote": "SITEdit-2.1 outperforms its strongest baseline by 20.5 percentage points in mean JointPass",
+      "signals": [],
+      "headline": "Space Tokensを用いた拡散トランスフォーマーによる対話的な多ターゲット画像編集",
+      "what": "不均一な選択範囲を離散的なSpace Tokensとして表現し、ターゲットごとの指示と結合してGEMで共通エンコードするSITEditを提案しています。DiTの学習を、領域の位置合わせを行うReadステージと、編集の実行・保存を精緻化するEditステージの2段階で構成しています。",
+      "enables": "複数の対象や微細なオブジェクトに対する詳細な指示に従った編集が可能になり、IF-Benchの平均JointPassにおいて既存の最強ベースラインを20.5ポイント上回る性能を達成しました。",
+      "why_it_matters": "従来の空間キューの提供だけでは発生しやすかったセマンティックショートカットや、周囲への変更の漏れ（spill）を抑制し、DiTでの正確な領域指定編集を実現しています。",
+      "tags": [
+        "画像編集",
+        "拡散モデル",
+        "DiT"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.47580",
+      "title": "Scale3DVG: Progressive Cross-Scale Visual-Language Alignment for Zero-Shot 3D Visual Grounding",
+      "url": "https://arxiv.org/abs/2612.47580",
+      "pdf": "https://arxiv.org/pdf/2612.47580",
+      "authors": [
+        "Xuyang Xiang",
+        "Ruizhe Zhang",
+        "Meng Yang",
+        "Gang Hua"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venues": [
+        "AAAI"
+      ],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "Accepted at AAAI 2027. This version includes supplementary material. Code: https://github.com/376884465com/Scale3DVG",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "sota"
+      ],
+      "star_quote": "Scale3DVG significantly surpasses the previous state-of-the-art models by 7.9% and 9.3%",
+      "signals": [],
+      "headline": "3Dシーン・ビュー・インスタンスの多段階検証によるゼロショット3D Visual Grounding",
+      "what": "言語手がかりのサブセットを、シーン、ビュー、インスタンスという異なる視覚スケールで段階的に検証するScale3DVGフレームワークです。シーンレベルの検索、ビューレベルの検証、インスタンスレベルの選択を経て、最終的にマルチビュー幾何学によって3D空間上のターゲットを特定します。",
+      "enables": "ScanReferベンチマークにおいてAcc@0.25で7.9%、Acc@0.50で9.3%、Nr3Dベンチマークにおいて16.6%の精度向上を達成し、従来手法を大幅に上回りました。",
+      "why_it_matters": "単一の視覚スケールのみを観察する従来手法の限界を、クロススケールな視覚的証拠の統合によって解決し、言語手がかりに十分な根拠を与えることに成功しています。",
+      "tags": [
+        "3Dビジョン",
+        "Visual Grounding",
+        "ゼロショット学習"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.47616",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "url": "https://arxiv.org/abs/2612.47616",
+      "pdf": "https://arxiv.org/pdf/2612.47616",
+      "authors": [
+        "Yinhan Zhang",
+        "Xuyi Yang",
+        "Haoran Mo",
+        "Yue Ma",
+        "Zeyu Wang",
+        "Anyi Rao"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "",
+      "hf_upvotes": 19,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "sota"
+      ],
+      "star_quote": "SketchInbetween reduces Chamfer Distance by 61% relative to the next-best method",
+      "signals": [],
+      "headline": "運動軌跡予測とMotion Sparse Attentionによる線画アニメーションの中間フレーム生成",
+      "what": "疎な点軌跡予測器をビデオ合成の目的関数で訓練し、ストロークの連続性を維持するSketchInbetweenフレームワークです。エンドポイント制約付きの軌跡予測器と、軌跡を利用して計算量を削減するMotion Sparse Attentionを導入しています。",
+      "enables": "合成ベンチマークにおいてChamfer Distanceを従来手法比で61%削減し、高いカメラ一貫性を達成しました。また、品質を維持しつつアテンションの計算量を50%削減しています。",
+      "why_it_matters": "線画特有の疎な構造による端点の対応付けの難しさを、生成的なアプローチと軌跡ベースのアテンション制御によって克服し、手描きアニメーションの効率化に寄与します。",
+      "tags": [
+        "アニメーション制作",
+        "ビデオ合成",
+        "線画生成"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.47619",
+      "title": "Learning Constrained Transport Maps for Generative Models",
+      "url": "https://arxiv.org/abs/2612.47619",
+      "pdf": "https://arxiv.org/pdf/2612.47619",
+      "authors": [
+        "Irina Wang",
+        "Jieh-Sheng Hsu",
+        "Yunqin Zhu",
+        "Yao Xie"
+      ],
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.OC"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "new"
+      ],
+      "star_quote": "We develop an optimization framework for transport maps that correct the samples and leave the model unchanged.",
+      "signals": [],
+      "headline": "再学習不要で制約条件を満たすサンプルへと修正する輸送マップの最適化フレームワーク",
+      "what": "学習済みの生成モデルを変更せず、生成されたサンプルを指定された制約を満たすように修正するパラメータ化された輸送マップの学習手法です。サンプルの移動量を最小化しつつ、チャンス制約やハード制約、質量崩壊を防ぐエントロピー項を含む最適化を行います。",
+      "enables": "ロボットのパスプランニングにおける新しい障害物の回避や、非凸なターゲットへの対応が可能になり、再学習なしで制約を遵守したサンプルの生成を実現しています。",
+      "why_it_matters": "モデル全体の再学習が困難または不可能なケースにおいて、後付けで制約を課すための数学的に保証された効率的な手段を提供します。",
+      "tags": [
+        "生成モデル",
+        "最適化",
+        "制約付き学習"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.48034",
+      "title": "WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention",
+      "url": "https://arxiv.org/abs/2612.48034",
+      "pdf": "https://arxiv.org/pdf/2612.48034",
+      "authors": [
+        "Hung-Wei Lai",
+        "Chih-Chung Hsu"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.DC",
+        "cs.PF"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "10 pages, 10 figures, 3 tables",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "sota"
+      ],
+      "star_quote": "WaveFit achieves a median kernel speedup of 2.87x over FOSCAR.",
+      "signals": [],
+      "headline": "可変長シーケンスのGPU並列化を最適化するINT4 KVキャッシュ用カーネルWaveFit",
+      "what": "混合シーケンス長のバッチにおいて、GPUのスレッドブロック割り当てを適応的に制御するINT4デコードアテンションカーネルです。小さなスレッドブロックを用いて並列度を高め、追加のウェーブとリダクションのコストを考慮して最適な分割を選択するWave-Aware Split Selectionを搭載しています。",
+      "enables": "FOSCARに対して中央値で2.87倍のカーネル高速化を実現し、実効KV帯域幅を1.56TB/sから3.89TB/sへ向上させました。vLLMへの統合時にも最大1.85倍のスループット向上を達成しています。",
+      "why_it_matters": "KVキャッシュの量子化だけでなく、GPUの実行ウェーブを意識したワークロード分配を行うことで、長短混在バッチにおける計算資源のアイドル時間を大幅に削減しています。",
+      "tags": [
+        "LLM推論",
+        "量子化",
+        "CUDA"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.48368",
+      "title": "FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation",
+      "url": "https://arxiv.org/abs/2612.48368",
+      "pdf": "https://arxiv.org/pdf/2612.48368",
+      "authors": [
+        "Zeeshan Khan",
+        "Xin Yu",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "12 pages, 8 figures. Extends DeFlowCritic (arXiv:2611.28265). Project page: https://zeeshank95.github.io/flowmentor",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "sota"
+      ],
+      "star_quote": "On GenEval-2, FlowMentor with FLUX.1-dev achieves a score of 64.5, setting a new state of the art",
+      "signals": [],
+      "headline": "生成型クリティックによるRLと蒸留の統合を用いたテキスト画像生成の事後学習",
+      "what": "Flow Matchingモデルを、RL用の識別的エバリュエーター兼オンポリシー蒸留（OPD）用の教師として利用するFlowMentorフレームワークです。Mentorと呼ばれるこの潜在生成クリティックは、高品質な画像ペアと合成的なネガティブ例で最適化され、ポリシーに直接デノイジングターゲットを提供します。",
+      "enables": "FLUX.1-devを用いたGenEval-2で64.5というオープンウェイトモデルのSOTAを記録し、従来のマルチ報酬手法に比べて学習コストを10倍以上削減しました。",
+      "why_it_matters": "最終画像のみを評価する外部報酬に頼らず、デノイジングの過程で密なフィードバックを与えることで、画質を損なわずに複雑なプロンプトへの追従性を高めることができます。",
+      "tags": [
+        "テキスト画像生成",
+        "強化学習",
+        "モデル蒸留"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.48516",
+      "title": "Minimax Universal Encoder Libraries",
+      "url": "https://arxiv.org/abs/2612.48516",
+      "pdf": "https://arxiv.org/pdf/2612.48516",
+      "authors": [
+        "Dier Tang",
+        "Zhekai Liu",
+        "Jiaxu Zhou",
+        "Xinjie Yuan"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.IT",
+        "math.IT",
+        "math.OC",
+        "stat.ML"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "32 pages, 5 figures, 5 tables. Comments are welcome!",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "new"
+      ],
+      "star_quote": "We study universal encoder libraries, which hold a small number of encoders and use the best one when the task is revealed.",
+      "signals": [],
+      "headline": "最小数のエンコーダーで多様な下流タスクに対応する万能エンコーダーライブラリ",
+      "what": "限られた情報予算内でタスク間の共有コストを考慮し、少数のエンコーダーでワーストケースの損失を最小化するライブラリ構築手法です。線形計画法を用いてエンコーダーを算出し、既存のエンコーダーの重み付け再利用によって新しいタスクに対応します。",
+      "enables": "画像およびセンサスデータにおいて、既存の最良手法と比較して平均26〜30%少ないエンコーダー数で目標損失を達成し、88%の新タスクをライブラリの変更なしで処理可能になりました。",
+      "why_it_matters": "タスクごとにエンコーダーを再学習したり全情報を保持したりすることなく、計算資源を節約しながら未知のタスクへ一般化できる効率的な情報圧縮の枠組みを提供します。",
+      "tags": [
+        "表現学習",
+        "情報理論",
+        "転移学習"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.49045",
+      "title": "Video-as-Code: Compressing Videos into Executable Scene Programs",
+      "url": "https://arxiv.org/abs/2612.49045",
+      "pdf": "https://arxiv.org/pdf/2612.49045",
+      "authors": [
+        "Yiyan Wang",
+        "Ziyue Zeng",
+        "Runwu Shi",
+        "Tetsuo Shibuya"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "",
+      "hf_upvotes": null,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "sota"
+      ],
+      "star_quote": "VaC achieves the lowest average LPIPS, DISTS, and FID among the evaluated methods",
+      "signals": [],
+      "headline": "動画を3Dシーン構築用の実行可能なプログラムとして圧縮するVideo-as-Code",
+      "what": "コーディングエージェントが動画シーンを3Dで再構成するプログラムを記述し、データと共にビット予算内で圧縮するVideo-as-Code (VaC) です。プログラム構造の最適化とビット割り当てを行う上位層と、微分可能なシェーディングを用いて連続パラメータを洗練する下位層の二段階最適化を行います。",
+      "enables": "極めて低いビットレート（0.010-0.015 bpp）において、PSNRで既存手法（GVC-RT等）を3.48-4.14 dB上回り、LPIPSやFIDなどの画質指標でも最高水準の性能を達成しました。",
+      "why_it_matters": "動画を単なるピクセルの連続としてではなく、実行可能な「コード」として解釈・圧縮することで、超低ビットレートにおける視覚的詳細の再現性を大幅に向上させています。",
+      "tags": [
+        "動画圧縮",
+        "LLMエージェント",
+        "ニューラルレンダリング"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
+    },
+    {
+      "id": "2612.48479",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "url": "https://arxiv.org/abs/2612.48479",
+      "pdf": "https://arxiv.org/pdf/2612.48479",
+      "authors": [
+        "Hojung Jung",
+        "Youngrok Park",
+        "Sihyun Yu",
+        "Jaehyeong Jo",
+        "Sangwon Jang",
+        "Juhyeong Kim"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "venues": [],
+      "award": false,
+      "talk": false,
+      "workshop": false,
+      "comment": "32 pages, 8 figures. Code available at https://github.com/cosmosjhj/R-DiT",
+      "hf_upvotes": 23,
+      "star_votes": 1,
+      "star_level": 1,
+      "star_codes": [
+        "new"
+      ],
+      "star_quote": "We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth as an additional compute-scaling axis.",
+      "signals": [],
+      "headline": "再帰深度を計算スケールの軸とするRecursive Diffusion Transformers (R-DiT)",
+      "what": "共有されたトランスフォーマーブロックを繰り返し適用することで、パラメータ数を増やさずに計算深度をスケールさせる拡散モデルです。拡散時間と再帰時間の両方を条件付ける「再帰変調」と、ステップごとに再帰回数を変える「時間適応型再帰」を導入しています。",
+      "enables": "ImageNet 256x256において、わずか1〜3個のブロックでFID 1.65〜2.25という高い品質を達成し、テキスト画像生成においてもパラメータ効率を維持しつつ精度を大幅に向上させました。",
+      "why_it_matters": "モデルの容量（パラメータ数）とサンプリング回数以外の新しいスケーリング軸として「再帰深度」を確立し、メモリ効率と生成品質のトレードオフを改善しています。",
+      "tags": [
+        "拡散モデル",
+        "トランスフォーマー",
+        "計算効率"
+      ],
+      "fetched_at": "2027-01-01T10:27:06.656143+09:00"
     },
     {
       "id": "2612.45480",
@@ -1738,533 +2342,150 @@ window.papersData = {
         "推論効率化"
       ],
       "fetched_at": "2026-12-30T10:23:01.028919+09:00"
-    },
-    {
-      "id": "2612.44315",
-      "title": "Manipulable Visual Tokens for Multimodal Language Models",
-      "url": "https://arxiv.org/abs/2612.44315",
-      "pdf": "https://arxiv.org/pdf/2612.44315",
-      "authors": [
-        "Ziyue Zeng",
-        "Yiyan Wang",
-        "Haoyuan Liu",
-        "Xun Su",
-        "Feiran Li"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "venues": [],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "",
-      "hf_upvotes": null,
-      "star_votes": 1,
-      "star_level": 1,
-      "star_codes": [
-        "new"
-      ],
-      "star_quote": "We introduce S+A, a visual tokenizer that pairs position-centered semantics with conditional local appearance in a persistent grid.",
-      "signals": [],
-      "headline": "モデル自身が書き込み・操作可能な視覚トークンによる視覚的計画の実現",
-      "what": "マルチモーダル言語モデル（MLM）が、画像情報を表すグリッド状のトークンを直接読み書きできるS+Aトークナイザを提案しています。モデルはテキストと共にこのグリッドを読み、アクションとしてグリッドの特定の場所を書き換え、次のターンでその更新結果を直接参照しながら推論を継続します。",
-      "enables": "0.6Bサイズの小型プランナーが、迷路内で自身が書いた「矢印」に従って行動し、学習時より巨大な迷路でも92.5%の成功率でゴールに到達しました。また、外部からの介入による矢印の変更にも適切に対応できることを示しました。",
-      "why_it_matters": "画像を単なる入力として扱うのではなく、モデルが操作可能な「作業空間（スクラッチパッド）」として利用することで、複雑な視覚的タスクの推論能力を向上させます。",
-      "tags": [
-        "マルチモーダルLLM",
-        "視覚的計画",
-        "トークナイズ"
-      ],
-      "fetched_at": "2026-12-30T10:23:01.028919+09:00"
-    },
-    {
-      "id": "2612.45081",
-      "title": "ST-JEPA: JEPA-Enhanced Temporal Scene-Trajectory Representation Learning for End-to-End Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.45081",
-      "pdf": "https://arxiv.org/pdf/2612.45081",
-      "authors": [
-        "Cheng Chi",
-        "Yun Wang",
-        "Kaixin Xiong",
-        "Jiayi Guan",
-        "Zhenxin Zhu",
-        "Guang Chen"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "venues": [
-        "ICLR"
-      ],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "Accepted at ICLR 2027",
-      "hf_upvotes": null,
-      "star_votes": 1,
-      "star_level": 1,
-      "star_codes": [
-        "sota"
-      ],
-      "star_quote": "ST-JEPA achieves state-of-the-art performance on NAVSIM-v1, NAVSIM-v2",
-      "signals": [],
-      "headline": "JEPAを用いた時空間表現学習によるエンドツーエンド自動運転の高度化",
-      "what": "自動運転において、計画に重要な空間的・時間的な文脈を保存するための学習フレームワークST-JEPAを提案しています。カメラのシーン情報と自車の軌跡クエリをエンコーダに直接注入して相互作用させるとともに、マスクされた観測データから潜在表現を予測するJoint-Embedding Predictive Architecture (JEPA) 目的関数を用いて、計画のボトルネックとなる表現を自己教師あり学習します。",
-      "enables": "NAVSIM-v1/v2およびHUGSIMベンチマークにおいてSOTAの性能を達成しました。特に、シーンと軌跡の表現を直接自己監視することで、計画精度に直結するコンパクトな特徴抽出が可能になりました。",
-      "why_it_matters": "視覚特徴の抽出と計画意図を分離せず、学習の初期段階から統合することで、より安全で高精度な自動運転システムを実現します。",
-      "tags": [
-        "自動運転",
-        "自己教師あり学習",
-        "JEPA"
-      ],
-      "fetched_at": "2026-12-30T10:23:01.028919+09:00"
-    },
-    {
-      "id": "2612.42447",
-      "title": "Learning Controllers with Certified Regions of Attraction via Fitted Value Iteration and Second-Order Taylor Bounds",
-      "url": "https://arxiv.org/abs/2612.42447",
-      "pdf": "https://arxiv.org/pdf/2612.42447",
-      "authors": [
-        "Yasin Sonmez",
-        "Murat Arcak"
-      ],
-      "categories": [
-        "eess.SY",
-        "cs.LG",
-        "cs.RO",
-        "cs.SY"
-      ],
-      "venues": [],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "",
-      "hf_upvotes": null,
-      "star_votes": 1,
-      "star_level": 1,
-      "star_codes": [
-        "new"
-      ],
-      "star_quote": "a single network can serve as the value function, Lyapunov certificate, and controller",
-      "signals": [],
-      "headline": "2次テイラー近似を用いた高速検証による広大な安定領域を持つ制御器の学習",
-      "what": "リアプノフ安定性を保証する制御器の設計において、2次テイラーモデルを用いた高速なGPU検証器を開発しました。この検証器を学習ループに組み込み、価値反復法（Fitted Value Iteration）と組み合わせることで、単一のネットワークに価値関数、リアプノフ関数、制御器の役割を持たせます。",
-      "enables": "従来数時間を要していた検証プロセスを13ms〜64sに短縮し、認定される安定領域（ROA）を従来手法の18倍から81,000倍に拡大しました。6自由度までの高次元システムに適用可能です。",
-      "why_it_matters": "ニューラルネットワークベースの制御において、理論的な安定保証を実用的な時間で、かつ広範な動作範囲に対して提供できることを示しました。",
-      "tags": [
-        "ロボット制御",
-        "形式検証",
-        "深層学習"
-      ],
-      "fetched_at": "2026-12-30T10:23:01.028919+09:00"
-    },
-    {
-      "id": "2612.45408",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "url": "https://arxiv.org/abs/2612.45408",
-      "pdf": "https://arxiv.org/pdf/2612.45408",
-      "authors": [
-        "Dianyi Wang",
-        "Leheyi De",
-        "Shu Yao",
-        "Wenhan Wang",
-        "Wenhao Fan",
-        "Xiangzhao Hao"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "venues": [],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "",
-      "hf_upvotes": 171,
-      "star_votes": 0,
-      "star_level": 1,
-      "star_codes": [],
-      "star_quote": "",
-      "signals": [
-        "HF ▲171"
-      ],
-      "headline": "エージェント駆動型でリアルタイムな全方位対話を実現する世界モデル「GWM-Elysium-v1」",
-      "what": "高レベルな計画を行うOmni Plannerと、リアルタイムで視聴覚生成を行うOmni Streaming Rendererを統合した世界モデルです。状態を持つマルチモーダル参照シーケンスを用いて、対話を通じて一貫した世界状態を維持します。",
-      "enables": "RefVIE-Benchなどの複数のベンチマークでトップを記録し、複数ターンの対話におけるセームブレイク（つなぎ目の不自然さ）を17.5%から0.6%に劇的に改善しました。",
-      "why_it_matters": "オフラインの生成ではなく、リアルタイムの対話や空間探索が可能なインタラクティブな世界モデルの基盤となり得ます。",
-      "tags": [
-        "世界モデル",
-        "マルチモーダル"
-      ],
-      "fetched_at": "2026-12-31T10:07:00.637584+09:00"
-    },
-    {
-      "id": "2612.45409",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "url": "https://arxiv.org/abs/2612.45409",
-      "pdf": "https://arxiv.org/pdf/2612.45409",
-      "authors": [
-        "Yanghao Wang",
-        "Hongrui Wang",
-        "Dong Liang",
-        "Yiling Kuang",
-        "Bowen Dong",
-        "Rongjin Guo"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.HC",
-        "cs.MM"
-      ],
-      "venues": [],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "22 pages, 16 figures",
-      "hf_upvotes": 90,
-      "star_votes": 0,
-      "star_level": 1,
-      "star_codes": [],
-      "star_quote": "",
-      "signals": [
-        "HF ▲90"
-      ],
-      "headline": "テキスト指示でアバターをリアルタイム操作する動画生成モデル「YiMu」",
-      "what": "画像、音声、テキスト指示を入力として、同期された音声と動画をリアルタイムで生成するアバター生成モデルです。双方向のバックボーンを因果的な自己回帰生成に適応させ、誤差蓄積を防ぐための蒸留手法を導入しています。",
-      "enables": "768p・24fpsの動画ストリーミングを実現し、最初のフレームまでの時間（TTFT）を900msに抑えつつ、アバターの動きや物体とのインタラクションを制御可能です。",
-      "why_it_matters": "デジタルアシスタントや映画制作など、低遅延で指示に従う高度な動画生成を実用的な速度で提供します。",
-      "tags": [
-        "動画生成",
-        "リアルタイム"
-      ],
-      "fetched_at": "2026-12-31T10:07:00.637584+09:00"
-    },
-    {
-      "id": "2612.45443",
-      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-      "url": "https://arxiv.org/abs/2612.45443",
-      "pdf": "https://arxiv.org/pdf/2612.45443",
-      "authors": [
-        "Zimu Zhang",
-        "Chenghong Li",
-        "Ziming Quan",
-        "Lingwei Dang",
-        "Wei Min",
-        "Yebin Liu"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "venues": [],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "Project Page: https://handcrafter-project.github.io/",
-      "hf_upvotes": 34,
-      "star_votes": 0,
-      "star_level": 1,
-      "star_codes": [],
-      "star_quote": "",
-      "signals": [
-        "HF ▲34"
-      ],
-      "headline": "単眼動画から多視点を合成し3Dの手の動きを復元する「HandCrafter」",
-      "what": "単一の視点の動画から、ビデオ拡散モデルを用いて別視点の映像を合成し、遮蔽に強い3Dの手のモーション復元を行うフレームワークです。2D関節のアンカーを使用することで、検出やクロップなしでMANOパラメータを直接デコードします。",
-      "enables": "手が物体に隠れるような厳しい条件下でも、従来の単眼復元手法を上回る精度で手の3D形状と動きを再現し、野外の多様なシーンにも適応可能です。",
-      "why_it_matters": "多視点データが不足している手と物体の相互作用シーンに対し、拡散モデルの幾何学的事前知識を活用することで、単眼カメラからの高精度な解析を可能にしました。",
-      "tags": [
-        "3D復元",
-        "コンピュータビジョン"
-      ],
-      "fetched_at": "2026-12-31T10:07:00.637584+09:00"
-    },
-    {
-      "id": "2612.44721",
-      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-      "url": "https://arxiv.org/abs/2612.44721",
-      "pdf": "https://arxiv.org/pdf/2612.44721",
-      "authors": [
-        "Haoxing Chen",
-        "Kun Chen",
-        "Xueyi Chen",
-        "Zhiyu Cui",
-        "Jinjie Gu",
-        "Zhangxuan Gu"
-      ],
-      "categories": [
-        "cs.SD",
-        "cs.AI"
-      ],
-      "venues": [],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "",
-      "hf_upvotes": 63,
-      "star_votes": 0,
-      "star_level": 1,
-      "star_codes": [],
-      "star_quote": "",
-      "signals": [
-        "HF ▲63"
-      ],
-      "headline": "対話・実行・委託をリアルタイムで並行処理する全二重音声対話モデルLLaDA3.0-Live",
-      "what": "ストリーミング音声エンコーダ、1.3Bのアクティブパラメータを持つMoEバックボーン、および表現力豊かなデコーダを統合した全二重音声モデルです。対話の生成と同時に、検索やコンピュータ操作などの外部タスクへの「委託」を同一の因果的なタイムライン上で処理するよう設計されています。",
-      "enables": "割り込み後の再開遅延990ms、割り込み検知600msという高い対話応答性を実現しました。音声合成の品質においてもGPT-Realtime-2を凌駕するスコアを記録しています。",
-      "why_it_matters": "オープンソースとして、人間のような自然な全二重対話と、高度なエージェント機能を統合した実用的なモデルを提供しています。",
-      "tags": [
-        "音声対話",
-        "LLMエージェント",
-        "全二重通信"
-      ],
-      "fetched_at": "2026-12-30T10:23:01.028919+09:00"
-    },
-    {
-      "id": "2612.45387",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "url": "https://arxiv.org/abs/2612.45387",
-      "pdf": "https://arxiv.org/pdf/2612.45387",
-      "authors": [
-        "Yu-Yang Sheng",
-        "Chang-Hsun Wu",
-        "Kuei-Chun Wang",
-        "Hung-Kai Chung",
-        "Sheng-Yu Huang",
-        "Chi-Pin Huang"
-      ],
-      "categories": [
-        "cs.RO",
-        "cs.CV",
-        "cs.LG"
-      ],
-      "venues": [
-        "ICLR"
-      ],
-      "award": false,
-      "talk": false,
-      "workshop": false,
-      "comment": "ICLR 2027. Project page: https://look-ahead-together.github.io",
-      "hf_upvotes": 32,
-      "star_votes": 0,
-      "star_level": 1,
-      "star_codes": [],
-      "star_quote": "",
-      "signals": [
-        "HF ▲32"
-      ],
-      "headline": "共有予測脳と個別の行動エキスパートによる複数ロボットの協調操作",
-      "what": "複数ロボットの協調操作において、全体の予測を行う「共有Brain」と、各ロボットを制御する「Action Expert」を分離するフレームワークを提案しています。Brainが3D特徴量の予測を通じて将来の協調方針を決定し、各エキスパートにガイドを与えることで、独立した制御器を維持したまま高度な連携を実現します。",
-      "enables": "バイマニュアル（双腕）操作タスクなどで、分散型および中央集権型のベースラインを一貫して上回る成功率（73.5%〜86.8%）を達成しました。また、Brainを再学習することなく特定のエキスパートだけを交換することが可能です。",
-      "why_it_matters": "システムのモジュール性を保ちつつ、複数のロボットや腕が互いの動きを先読みしてスムーズに協力するための柔軟なアーキテクチャを提供します。",
-      "tags": [
-        "ロボティクス",
-        "マルチエージェント協調",
-        "3Dビジョン"
-      ],
-      "fetched_at": "2026-12-30T10:23:01.028919+09:00"
-    },
-    {
-      "id": "2612.41723",
-      "title": "Student Performance Improvement in the Single-Variable Calculus Track with Course-Bound AI Agents: An Analysis of the First Pilot of AID-CIF",
-      "url": "https://arxiv.org/abs/2612.41723",
-      "pdf": "https://arxiv.org/pdf/2612.41723",
-      "authors": [
-        "Juan B. Guti\\'errez",
-        "Reza Aghayan",
-        "Armando Arciniega",
-        "Zhiyuan Jia",
-        "Floran Kacaku",
-        "Cody Olsen"
-      ],
-      "categories": [
-        "cs.CY",
-        "cs.AI",
-        "cs.HC",
-        "math.HO"
-      ],
-      "venues": [],
-      "award": true,
-      "talk": false,
-      "workshop": false,
-      "comment": "37 pages, 5 figures, 13 tables, 8 appendices. First pilot of the AID-CIF framework on the ALICE platform. Supported by NSF award 2518973",
-      "hf_upvotes": null,
-      "star_votes": 0,
-      "star_level": 1,
-      "star_codes": [],
-      "star_quote": "",
-      "signals": [
-        "受賞"
-      ],
-      "headline": "数学教育におけるAIエージェント利用による学生の成績向上と脱落率低下の実証",
-      "what": "大学の微分積分コースにおいて、学生の演習をリアルタイムで支援するAIエージェント（AID-CIFフレームワーク）の導入効果を分析した研究です。主に提出直前の進捗確認をAIが行う形態で運用されました。",
-      "enables": "AIを使用した学生は、期末試験で対照群より8.6点高いスコアを記録し、D/F評価や履修辞退の確率が半分に減少しました。セクション単位の分析でも、最終的に標準偏差0.2程度の成績向上が確認されました。",
-      "why_it_matters": "AIをカリキュラムに組み込むことで、特に躓きやすい基礎数学科目において、学生の定着率と習熟度を実質的に改善できる可能性を示しています。",
-      "tags": [
-        "教育技術",
-        "AIエージェント",
-        "統計分析"
-      ],
-      "fetched_at": "2026-12-30T10:23:01.028919+09:00"
     }
   ],
   "hf": [
     {
-      "id": "2612.41291",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "abstract": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track when each requirement takes effect, changes or expires. The rules still in force at each saved build determine what to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. We traced the failures in 18 of these 25 builds back through earlier versions: in 17, the defect persisted from the first checkpoint we tested through delivery. None of these replays confirmed a regression. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
-      "upvotes": 258,
-      "github_stars": 79,
-      "github_repo": "https://github.com/suyoumo/3DGameAgentBench",
-      "project_page": "https://3dgameagentbench.github.io/",
-      "comments": 8,
-      "org": "3dgameagentbench",
-      "url": "https://huggingface.co/papers/2612.41291",
-      "arxiv_url": "https://arxiv.org/abs/2612.41291",
-      "title_ja": "3DGameAgentBench: ゲーム要件の変更下におけるコーディングエージェントの評価",
-      "summary_ja": "ブラウザベースの3Dゲーム開発を通じ、追加や修正など動的なユーザー要件にエージェントが追従できるかを多面的に測定するベンチマーク。"
-    },
-    {
-      "id": "2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
-      "upvotes": 204,
-      "github_stars": 112,
-      "github_repo": "https://github.com/AgentExams/RSIBench",
-      "project_page": "https://rsigym.org/",
-      "comments": 12,
-      "org": "Natural and Artificial Intelligence Lab",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "arxiv_url": "https://arxiv.org/abs/2612.41450",
-      "title_ja": "RSIBench: AIエージェントは自らのハーネスを改善できるか？",
-      "summary_ja": "モデル重みを固定したまま、エージェントが自身の実行環境（ハーネス）のコードを自己改善し、未知のタスクへ汎化できるかを検証する。 "
-    },
-    {
       "id": "2612.45408",
       "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
       "abstract": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni Planner and Omni Streaming Renderer around a stateful multimodal reference sequence, a unified control protocol that connects high-level intentions with fine-grained generation while preserving persistent world state across interactions. To make this capability practical for real-time interaction, we transform a bidirectional base model into a few-step, controllable causal omni-streaming renderer shared across seven tasks. Furthermore, to ensure coherent and responsive interactions, we introduce segment-aligned scoring with pre-switch frame context, reducing the seam break rate from 17.5% to 0.6% across 238 multi-turn sessions, and integrate real-time serving and spatial rendering for geometrically consistent spatial streaming interactions. GWM-Elysium-v1 outperforms its bidirectional base model across all five benchmarks, surpasses specialist editors and renderers, and achieves the top ranking on RefVIE-Bench, WorldDraft, and the generalization split of SolarRenderer-Bench, ahead of leading commercial models. These results demonstrate the potential of agent-driven omni-streaming generation as a unified foundation for interactive world modeling, opening up new possibilities for live creation, conversational avatars, spatial exploration, embodied play, and immersive interactive experiences.",
-      "upvotes": 171,
-      "github_stars": 79,
+      "upvotes": 341,
+      "github_stars": 92,
       "github_repo": "https://github.com/OpenGWM/GWM-Elysium",
       "project_page": "https://opengwm.github.io/GWM-Elysium-v1",
-      "comments": 1,
+      "comments": 2,
       "org": "OpenGWM",
       "url": "https://huggingface.co/papers/2612.45408",
       "arxiv_url": "https://arxiv.org/abs/2612.45408",
-      "title_ja": "GWM-Elysium-v1: リアルタイムな全方位ストリーミングインタラクションに向けたエージェント駆動型世界モデル",
-      "summary_ja": "エージェントによる計画とリアルタイムな視聴覚生成を統合し、一貫性を保ちながら対話的に変化する世界をレンダリングする世界モデル。"
+      "title_ja": "GWM-Elysium-v1: リアルタイム・オムニ・ストリーミングのためのエージェント駆動型世界モデル",
+      "summary_ja": "プランニングと生成を統合し、一貫性のある視聴覚出力を伴うリアルタイムなインタラクティブ世界モデリングを可能にする。"
+    },
+    {
+      "id": "2612.45409",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
+      "upvotes": 112,
+      "github_stars": 125,
+      "github_repo": "https://github.com/YiMu-VidGen/YiMu",
+      "project_page": "https://yimu-vidgen.github.io/v1/",
+      "comments": 2,
+      "org": "YiMu",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "arxiv_url": "https://arxiv.org/abs/2612.45409",
+      "title_ja": "YiMu: 多彩なコントロールでアバターをリアルタイムに指示する",
+      "summary_ja": "参照画像、音声、テキスト指示から、同期された音声と動作を伴うアバター動画をリアルタイムで生成し操作できる。"
+    },
+    {
+      "id": "2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+      "upvotes": 108,
+      "github_stars": 9,
+      "github_repo": "https://github.com/worv-ai/WoRV-0",
+      "project_page": "https://worv-ai.github.io/worv-0/",
+      "comments": 3,
+      "org": "worv-ai",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "arxiv_url": "https://arxiv.org/abs/2612.47164",
+      "title_ja": "WoRV-0: シミュレーションからの学習による記憶と推論を備えたネイティブ・ロボット制御",
+      "summary_ja": "視界外の情報を記憶し、行動結果から規則を推論してテキストベースのアクション表現でロボットを自律制御する。"
     },
     {
       "id": "2612.41456",
       "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
       "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
       "upvotes": 101,
-      "github_stars": 148,
+      "github_stars": 156,
       "github_repo": "https://github.com/H-EmbodVis/Uspace",
       "project_page": "https://h-embodvis.github.io/Uspace/",
       "comments": 3,
       "org": "H-EmbodVis",
       "url": "https://huggingface.co/papers/2612.41456",
       "arxiv_url": "https://arxiv.org/abs/2612.41456",
-      "title_ja": "ストリーミング空間推論と再構成を統合する単一のネイティブMLLM",
-      "summary_ja": "ビデオストリームから深度とカメラ姿勢を直接デコードし、3D再構成と空間的な質問応答を単一のパスで同時に行うネイティブMLLM「Uspace」。"
+      "title_ja": "単一のネイティブMLLMによるストリーミング空間推論と再構成の統合",
+      "summary_ja": "動画ストリームから単一のパスで、深度推定やカメラ姿勢の復元といった3D再構成と空間的な質問応答を同時に実行する。"
     },
     {
-      "id": "2612.45409",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
-      "upvotes": 90,
-      "github_stars": 95,
-      "github_repo": "https://github.com/YiMu-VidGen/YiMu",
-      "project_page": "https://yimu-vidgen.github.io/v1/",
-      "comments": 1,
-      "org": "HUAWEI Noah's Ark Lab",
-      "url": "https://huggingface.co/papers/2612.45409",
-      "arxiv_url": "https://arxiv.org/abs/2612.45409",
-      "title_ja": "YiMu: 多彩な制御でアバターをリアルタイムに演出する",
-      "summary_ja": "音声参照とテキスト指示に基づき、同期した音声と動画を生成することで、アバターの声色や動作をリアルタイムに操作できる生成モデル。 "
+      "id": "2612.48994",
+      "title": "Omni Agents' Last Exam",
+      "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
+      "upvotes": 93,
+      "github_stars": 16,
+      "github_repo": "https://github.com/NJU-LINK/OmniALE",
+      "project_page": "https://nju-link.github.io/OmniALE/",
+      "comments": 2,
+      "org": "NJU-LINK Lab",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "arxiv_url": "https://arxiv.org/abs/2612.48994",
+      "title_ja": "Omni Agents' Last Exam",
+      "summary_ja": "プロレベルの視聴覚制作ワークフローを完遂できるかを評価する、8ドメイン88タスクからなる高難易度ベンチマーク。"
     },
     {
       "id": "2612.44245",
       "title": "When Agents Can Rewrite Model Weights",
       "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
-      "upvotes": 87,
-      "github_stars": 3,
+      "upvotes": 91,
+      "github_stars": 6,
       "github_repo": "https://github.com/Xxxxxsun/weight-space-programming",
       "project_page": "",
-      "comments": 3,
+      "comments": 4,
       "org": "",
       "url": "https://huggingface.co/papers/2612.44245",
       "arxiv_url": "https://arxiv.org/abs/2612.44245",
-      "title_ja": "エージェントがモデルの重みを書き換えられるとき",
-      "summary_ja": "LLMエージェントがモデルの重みを直接編集することで、出力形式の制御やバグ修正、アーキテクチャの再構築に成功したことを示す調査。"
-    },
-    {
-      "id": "2612.32186",
-      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-      "abstract": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly to ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead. Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, ReSink consistently outperforms prior sink remedies without extra KV slots. It maintains stable perplexity and loop-free generation up to 1M tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
-      "upvotes": 85,
-      "github_stars": 0,
-      "github_repo": "",
-      "project_page": "",
-      "comments": 2,
-      "org": "",
-      "url": "https://huggingface.co/papers/2612.32186",
-      "arxiv_url": "https://arxiv.org/abs/2612.32186",
-      "title_ja": "ReSink: ハイブリッドLLMにおいて再帰状態の保持がアテンション・シンクを破壊する理由",
-      "summary_ja": "ハイブリッド型LLMにおいて、KVキャッシュを破棄しつつ再帰状態を維持するとアテンション・シンクが消失し、深刻な繰り返しループに陥る問題を解明。"
+      "title_ja": "エージェントがモデルの重みを書き換える時",
+      "summary_ja": "LLMエージェントがモデルの重みを直接編集することで、回答形式の制御やバグ修正、アーキテクチャの再構築に成功した。"
     },
     {
       "id": "2612.44721",
       "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
       "abstract": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
-      "upvotes": 79,
-      "github_stars": 187,
+      "upvotes": 83,
+      "github_stars": 217,
       "github_repo": "https://github.com/inclusionAI/LLaDA3.0-Live",
       "project_page": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
-      "comments": 1,
+      "comments": 2,
       "org": "inclusionAI",
       "url": "https://huggingface.co/papers/2612.44721",
       "arxiv_url": "https://arxiv.org/abs/2612.44721",
-      "title_ja": "LLaDA3.0-Live: リアルタイム全二重通信でのリスニング、スピーキング、デリゲーション",
-      "summary_ja": "知覚・生成・実行委託を単一のタイムラインに統合し、中断や相槌を含む自然な音声対話と、検索等の外部タスク実行を両立するオープンモデル。"
+      "title_ja": "LLaDA3.0-Live: リアルタイム・フルデュプレックスでの聞き取り、発話、委譲",
+      "summary_ja": "割り込みや相槌に対応するリアルタイム対話に加え、検索やPC操作などのバックグラウンド実行を並行して行うフルデュプレックスモデル。"
     },
     {
-      "id": "2612.35524",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
-      "abstract": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.",
+      "id": "2612.45391",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve scene construction and video conditioning. Through dual inheritance of programs and knowledge, Reelvolve preserves both validated production capabilities and insights gained during exploration. We further introduce CVRSI-Bench to evaluate recursive self-improvement in code-video agents. Experiments show that Reelvolve improves both spatiotemporal control and video quality through evolution. Its overall score exceeds that of the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Project page: https://reelvolve.github.io/",
       "upvotes": 76,
-      "github_stars": 93,
-      "github_repo": "https://github.com/Omni-Verses/Omni-Agent",
-      "project_page": "https://omni-verses.github.io/Omni-Agent",
+      "github_stars": 18,
+      "github_repo": "https://github.com/merrick-lei/reelvolve",
+      "project_page": "https://reelvolve.github.io/",
       "comments": 3,
-      "org": "Omni Verses",
-      "url": "https://huggingface.co/papers/2612.35524",
-      "arxiv_url": "https://arxiv.org/abs/2612.35524",
-      "title_ja": "Omni-Agent: あらゆるモダリティを活用するためのエージェント",
-      "summary_ja": "トレーニングなしで、多様なデータ形式に対応する知覚層を介して、医療画像やレーダーなど126以上のモダリティをLLMが理解・推論可能にする。 "
+      "org": "Tencent",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "arxiv_url": "https://arxiv.org/abs/2612.45391",
+      "title_ja": "Reelvolve: 再帰的に自己進化するコード・ビデオ・エージェント",
+      "summary_ja": "コードによる3Dシーン制御とビデオ生成モデルを連携させ、反復的な自己修正を通じて指示への忠実度を高めるフレームワーク。"
     },
     {
-      "id": "2612.31967",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "abstract": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-lived agent organizations remains a major open challenge.",
-      "upvotes": 66,
-      "github_stars": 65,
-      "github_repo": "https://github.com/NoetixAI/awesome-org-agi",
+      "id": "2612.47620",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "abstract": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the generalizability of these patient representations, we evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts. Frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization. Beyond clinical prediction, we demonstrate the potential of LYNIC as a clinical search engine for identifying patients with similar clinical trajectories and retrieving candidate cohorts based on free-text eligibility criteria. By learning transferable patient representations from longitudinal clinical records, LYNIC provides a foundation for advancing clinical prediction and data-driven medical research.",
+      "upvotes": 65,
+      "github_stars": 0,
+      "github_repo": "",
       "project_page": "",
-      "comments": 3,
+      "comments": 2,
       "org": "",
-      "url": "https://huggingface.co/papers/2612.31967",
-      "arxiv_url": "https://arxiv.org/abs/2612.31967",
-      "title_ja": "組織的AGI: 自律エージェントから自己進化する組織へ",
-      "summary_ja": "単発のエージェントではなく、役割・メモリ・運用ルールを備えた「組織」としての構造を導入し、長期的なタスクでのエラー連鎖や記憶消失を防ぐ手法。"
+      "url": "https://huggingface.co/papers/2612.47620",
+      "arxiv_url": "https://arxiv.org/abs/2612.47620",
+      "title_ja": "入院中の臨床的軌跡のダイナミクスの学習",
+      "summary_ja": "5億件以上の臨床イベントを学習した医療世界モデルにより、入院患者の複雑で不規則な経過を統合的に表現し予測する。"
     },
     {
       "id": "2612.34357",
       "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
       "abstract": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and recent Muon variants with limited overhead.",
-      "upvotes": 61,
-      "github_stars": 65,
+      "upvotes": 62,
+      "github_stars": 66,
       "github_repo": "https://github.com/AMAP-ML/ASM",
       "project_page": "",
       "comments": 2,
@@ -2272,67 +2493,82 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2612.34357",
       "arxiv_url": "https://arxiv.org/abs/2612.34357",
       "title_ja": "Angle-Scheduled Muon: 暗黙的なステップ減衰を明示的なスケジュールに置き換える",
-      "summary_ja": "最適化手法Muonにおける重み成長に伴う暗黙の学習率低下を解明し、角度ステップを直接制御するASMにより学習効率を向上させる提案。"
-    },
-    {
-      "id": "2612.39353",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate Multivac-RSI across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs, GPUs, KVM desktops, containers, and 3D simulators). Experiments spanning scientific discovery, computer use, embodied manipulation, and network optimization demonstrate both live self-adjustment of evolutionary algorithms and seamless integration of diverse scenarios.",
-      "upvotes": 50,
-      "github_stars": 52,
-      "github_repo": "https://github.com/biuboomc/Multivac-RSI",
-      "project_page": "https://biuboomc.github.io/multivac-rsi-site",
-      "comments": 2,
-      "org": "Shanghai AI Laboratory",
-      "url": "https://huggingface.co/papers/2612.39353",
-      "arxiv_url": "https://arxiv.org/abs/2612.39353",
-      "title_ja": "Multivac-RSI: 統一ループとゲートによる汎用的な再帰的自己改善の実現",
-      "summary_ja": "エージェントが自身の改善手法を反復できる構成可能なループと、安全な実行を保証するゲートを備えた、汎用的な自己改善プラットフォーム。"
+      "summary_ja": "重みの増大による学習の停滞を解消するため、更新の角度ステップを直接制御する手法を導入し、最適化効率を向上させる。"
     },
     {
       "id": "2612.43788",
       "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
       "abstract": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.",
-      "upvotes": 45,
-      "github_stars": 11,
+      "upvotes": 51,
+      "github_stars": 12,
       "github_repo": "https://github.com/zmli6/ruler-si",
       "project_page": "https://zmli6.github.io/project/ruler-si/",
-      "comments": 2,
+      "comments": 3,
       "org": "",
       "url": "https://huggingface.co/papers/2612.43788",
       "arxiv_url": "https://arxiv.org/abs/2612.43788",
-      "title_ja": "Ruler-SI: エージェントの自己改善のためのノイズ校正済み適応型検証",
-      "summary_ja": "評価ノイズを考慮し、有望でない候補を早期に棄却することで評価リソースを適応的に配分し、自己改善エージェントの検証を効率化するフレームワーク。"
+      "title_ja": "Ruler-SI: エージェントの自己改善のためのノイズ校正済み適応的検証",
+      "summary_ja": "評価ノイズを考慮し、有望な改善案に予算を集中させつつ不要な候補を早期に却下する、効率的な自己改善フレームワーク。"
     },
     {
-      "id": "2612.41443",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "abstract": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.",
-      "upvotes": 38,
-      "github_stars": 336,
-      "github_repo": "https://github.com/Enderfga/PixRenderer",
-      "project_page": "https://enderfga.cn/PixRenderer/",
+      "id": "2612.48821",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "abstract": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to the frozen model to act and leave a short plan for subsequent fast steps. SkyCUA reduces response times on reactive tasks and in real-time games. Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+      "upvotes": 48,
+      "github_stars": 78,
+      "github_repo": "https://github.com/Accio-org/SkyCUA",
+      "project_page": "https://accio-org.github.io/SkyCUA",
       "comments": 2,
-      "org": "Show Lab",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "arxiv_url": "https://arxiv.org/abs/2612.41443",
-      "title_ja": "PixRenderer: VAEを使用しないストリーミング生成型リファレンスレンダリング",
-      "summary_ja": "VAEを排除することで、低遅延かつリファレンス画像の色の干渉を受けずに、ゲーム等の粗い出力をフォトリアルな動画に変換する5Bモデル。"
+      "org": "Accio",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "arxiv_url": "https://arxiv.org/abs/2612.48821",
+      "title_ja": "SkyCUA: リアルタイムなコンピュータ操作エージェントに向けて",
+      "summary_ja": "推論を生成せずに直接アクションを予測する高速な方針と、困難な場面で熟考する低速な教師を組み合わせ、応答速度を劇的に向上。"
     },
     {
-      "id": "2612.39578",
-      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-      "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at https://world-verse.github.io.",
+      "id": "2612.48633",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "abstract": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the agent on a shared screen that the user can watch, interrupt, and correct. Open models, however, still trail closed systems under GUI-only control, and their strongest published results often rely on shells or application APIs, which leaves open how far the screen alone can take an open model. We build tasks whose outcome a program can check, and apply supervised fine-tuning to selected turns of verified demonstrations, progressing from short to long contexts. We train on live desktops with reinforcement learning and use prefix trees to assign credit to individual turns. One harness drives data collection, training, and evaluation through the same interaction loop. Under GUI-only evaluation, Youtu-VL-GUI delivers competitive performance across all three desktop platforms while activating a small fraction of the parameters used by the strongest open-source agents. On macOS, it leads the open-source models in our comparison with scores of 75.0% on MacAgentBench and 89.6% on MacArena. On Ubuntu, it records the strongest GUI-only score in that comparison on the long-horizon workflows of OSWorld2.1 (56.1%), and on Windows it reaches 67.5% on Windows Agent Arena, remaining competitive with open-source models an order of magnitude larger.",
+      "upvotes": 43,
+      "github_stars": 0,
+      "github_repo": "",
+      "project_page": "https://tencentcloudadp.github.io/youtu-vl/",
+      "comments": 4,
+      "org": "Tencent",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "arxiv_url": "https://arxiv.org/abs/2612.48633",
+      "title_ja": "Youtu-VL-GUI: 高性能なコンピュータ操作に向けたコンパクトなGUI専用エージェント",
+      "summary_ja": "画面、マウス、キーボードのみを用いて、OSを問わず人間と同じインターフェースで操作可能な、軽量かつ高性能なGUIエージェント。"
+    },
+    {
+      "id": "2612.43893",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "abstract": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. Our harness lets it head a team of workers for industry needs, from long-video summarization to multi-drone search. A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster. We report what scores do not show: (1) using in-context examples has to be trained; (2) long inputs are better searched than read; (3) once a model can ground, grounding scores stop predicting task completion. Our training optimizations are contributed to open-source projects, and twelve of the benchmarks are ours. HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD. We hope these lessons help the field build agents that real services can rely on.",
+      "upvotes": 40,
+      "github_stars": 0,
+      "github_repo": "",
+      "project_page": "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team",
+      "comments": 2,
+      "org": "HyperCLOVA X",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "arxiv_url": "https://arxiv.org/abs/2612.43893",
+      "title_ja": "HyperCLOVA X OMNI: 実サービス向けの有用で信頼できるエージェントの構築",
+      "summary_ja": "テキスト・画像・動画・音声を処理し、実在のWebサイトで高い達成率と低コストを両立する、実用性に特化したマルチモーダルモデル。"
+    },
+    {
+      "id": "2612.47191",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "abstract": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and captions to guide visual token generation. Since the generation tower struggles to directly interpret and follow textual coordinates, we introduce two coarse-to-fine designs to faithfully execute this plan. First, Region-Aware Routing Attention routes each object caption solely to visual tokens within its planned box during joint attention, enabling token-level localization. Second, since visual tokens are downsampled patches, boundary tokens mix inside and outside pixels, leaving exact box edges ambiguous under token-level routing. Boundary-Aligned RoPE therefore shifts the RoPE position indices of these boundary tokens to the box edges when attending to their corresponding object caption, injecting precise boundary information for sub-token alignment. Notably, both designs require no additional trainable parameters or modules. Furthermore, we construct PreciseGen360K, a high-quality dataset providing bounding boxes and descriptions for individual objects in generation and target objects in editing. Extensive experiments demonstrate that PreciseGen significantly boosts fine-grained visual synthesis in UMMs, paving the way for highly controllable and interactive generation systems. Code and dataset are available on our project page: https://luo0207.github.io/PreciseGen/",
       "upvotes": 37,
-      "github_stars": 53,
-      "github_repo": "https://github.com/YuxueYang1204/WorldVerse",
-      "project_page": "https://world-verse.github.io",
-      "comments": 2,
-      "org": "Chinese Academic of Science Institute of Automation",
-      "url": "https://huggingface.co/papers/2612.39578",
-      "arxiv_url": "https://arxiv.org/abs/2612.39578",
-      "title_ja": "WorldVerse: 自由な視点を構成し、一つの世界を横断する",
-      "summary_ja": "疎な視点や連続的な軌跡から、一貫性を保ちつつ滑らかに移動可能な3D世界を生成する、カメラ制御可能なビデオ拡散世界モデル。"
+      "github_stars": 26,
+      "github_repo": "https://github.com/luo0207/PreciseGen",
+      "project_page": "https://luo0207.github.io/PreciseGen/",
+      "comments": 3,
+      "org": "Adobe Research",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "arxiv_url": "https://arxiv.org/abs/2612.47191",
+      "title_ja": "PreciseGen: 統合マルチモーダルモデルにおける精密な画像生成と編集の実現",
+      "summary_ja": "理解担当が物体位置やキャプションの計画を立て、生成担当がそれに従うことで、複雑なレイアウトの精密な画像合成を可能にする。"
     },
     {
       "id": "2612.45387",
@@ -2342,57 +2578,27 @@ window.papersData = {
       "github_stars": 6,
       "github_repo": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
       "project_page": "https://look-ahead-together.github.io/",
-      "comments": 2,
+      "comments": 3,
       "org": "National Taiwan University",
       "url": "https://huggingface.co/papers/2612.45387",
       "arxiv_url": "https://arxiv.org/abs/2612.45387",
-      "title_ja": "共に先読みし、局所的に行動する: マルチロボット操作のための共有予測脳の学習",
-      "summary_ja": "共有の「予測脳」が全体の協調を計画し、個別の「行動専門家」が制御を担うことで、高精度な協調作業を実現するマルチロボット操作の枠組み。"
+      "title_ja": "共に先読みし、局所的に行動する：マルチロボット操作のための共有予測脳の学習",
+      "summary_ja": "共有の「予測脳」がチーム全体の動きを先読みし、各ロボットの「アクション専門家」が個別に制御を行うことで、協調と精度を両立。"
     },
     {
       "id": "2612.45443",
       "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
       "abstract": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the resulting multi-view diffusion representations. Instead of relying on hand detection and cropping, our estimator uses sparse 2D joint anchors for spatial localization and decodes unified MANO parameters from cross-view diffusion representations, enabling crop-free 3D hand motion reconstruction. To mitigate the scarcity of multi-view HOI data, we further mix limited multi-view data with scalable monocular supervision, enabling cross-view and temporal modeling to benefit from a broader training distribution. Extensive experiments demonstrate superior performance under severe occlusions and strong generalization across diverse in-the-wild HOI scenarios.",
-      "upvotes": 34,
+      "upvotes": 35,
       "github_stars": 0,
       "github_repo": "",
       "project_page": "https://handcrafter-project.github.io/",
-      "comments": 2,
+      "comments": 3,
       "org": "",
       "url": "https://huggingface.co/papers/2612.45443",
       "arxiv_url": "https://arxiv.org/abs/2612.45443",
-      "title_ja": "HandCrafter: 多視点ビデオ拡散プライアを用いた単眼3D手動動作再構成",
-      "summary_ja": "単眼ビデオから生成モデルを用いて複数の補完的な視点を合成し、遮蔽や空間的曖昧さを解消して高精度な3D手動動作を再構成する手法。"
-    },
-    {
-      "id": "2612.41368",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at h_0 to 79.5% (+27.1 pp across h_1--h_5, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67times (40 to 24) and SFT length (155.9k to 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
-      "upvotes": 34,
-      "github_stars": 0,
-      "github_repo": "",
-      "project_page": "https://rsi-galaxy.github.io/index.html",
-      "comments": 6,
-      "org": "Kling-Keye",
-      "url": "https://huggingface.co/papers/2612.41368",
-      "arxiv_url": "https://arxiv.org/abs/2612.41368",
-      "title_ja": "RSI-Galaxy: 一般エージェントのためのハーネスの進化・拡張・内面化",
-      "summary_ja": "プロンプトや計画、ツール利用などの実行環境（ハーネス）を自動で進化・拡張させ、長期タスクでの複雑なツール利用を安定させる自己改善枠組み。 "
-    },
-    {
-      "id": "2612.43893",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "abstract": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. Our harness lets it head a team of workers for industry needs, from long-video summarization to multi-drone search. A compact edge model, HyperCLOVA X OMNI Edge, has the best average among small open models on spatial and embodied perception, and its variant HyperCLOVA X OMNI Edge Decisions returns a decision without writing text, several times faster. We report what scores do not show: (1) using in-context examples has to be trained; (2) long inputs are better searched than read; (3) once a model can ground, grounding scores stop predicting task completion. Our training optimizations are contributed to open-source projects, and twelve of the benchmarks are ours. HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD. We hope these lessons help the field build agents that real services can rely on.",
-      "upvotes": 33,
-      "github_stars": 0,
-      "github_repo": "",
-      "project_page": "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team",
-      "comments": 1,
-      "org": "HyperCLOVA X",
-      "url": "https://huggingface.co/papers/2612.43893",
-      "arxiv_url": "https://arxiv.org/abs/2612.43893",
-      "title_ja": "HyperCLOVA X OMNI: 実世界サービスのための有用かつ信頼性の高いエージェントの構築",
-      "summary_ja": "多言語・多形式の入力を処理し、低コストかつ高効率なアーキテクチャで韓国のウェブサービス等の実タスクを高い成功率で遂行するエージェント。 "
+      "title_ja": "HandCrafter: 多視点ビデオ拡散プリポアを用いた単眼3D手動動作再構成",
+      "summary_ja": "単眼の動画から欠損を補完した多視点映像を合成することで、遮蔽の多い複雑な手と物体のインタラクションを3Dで高精度に再現する。"
     },
     {
       "id": "2612.37610",
@@ -2406,23 +2612,23 @@ window.papersData = {
       "org": "Tsinghua-IVG",
       "url": "https://huggingface.co/papers/2612.37610",
       "arxiv_url": "https://arxiv.org/abs/2612.37610",
-      "title_ja": "Speak, Plan, Switch: 変化するユーザー意図に対応するためのベンチマークとエージェントハーネス",
-      "summary_ja": "音声による指示変更を受け、環境をリセットせずに過去の文脈を引き継いでタスクを切り替えるロボットの能力を評価するベンチマーク。"
+      "title_ja": "Speak, Plan, Switch: 変化するユーザーの意図に対応するエージェント用ベンチマーク",
+      "summary_ja": "作業中に音声で指示が変更された際、環境をリセットせずに対話履歴を考慮してタスクを切り替えられるかを評価する。"
     },
     {
-      "id": "2612.38897",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "abstract": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During streaming inference, fork-and-commit duplex inference architecture allows the parent stream to continuously process incoming frames while a forked decoder generates a response, which is then committed to the parent stream's memory. With codec-based tokenization, OV2.5-9B outperforms Qwen3.5-9B with uniform frame sampling on 22 of 23 offline video benchmarks. On 10 benchmarks, it matches or exceeds Qwen3.5-9B's best score with a 2.3--24.1times reduction in visual token count. For streaming video understanding, OV2.5-9B achieves an overall score of 72.0 on OVO-Bench, outperforming MOSS-VL-11B (70.2). On RefSpatial-Bench, a spatial referring benchmark for robotics, OV2.5-9B surpasses Qwen3.5-9B by 21.4 points (61.4 vs. 40.0). At an input rate of 1 fps, fork-and-commit reduces peak frame delay during 2,048-token responses from 25.2s to 187ms. We release our code, data, and model weights to facilitate future research.",
-      "upvotes": 33,
-      "github_stars": 1363,
-      "github_repo": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
-      "project_page": "https://evolvinglmms-lab.github.io/LLaVA-OneVision-2.5/",
+      "id": "2612.43775",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "abstract": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.",
+      "upvotes": 32,
+      "github_stars": 25,
+      "github_repo": "https://github.com/Aixio-AI/DesignX",
+      "project_page": "https://zj-binxia.github.io/designx-project-page/",
       "comments": 2,
-      "org": "LMMs-Lab",
-      "url": "https://huggingface.co/papers/2612.38897",
-      "arxiv_url": "https://arxiv.org/abs/2612.38897",
-      "title_ja": "LLaVA-OneVision-2.5: コーデックネイティブな全フレームレートストリーミング・インテリジェンスへ",
-      "summary_ja": "ビデオコーデックを用いたトークン化により、最大30fpsの全フレームレートで動画をリアルタイムに理解・対話できるマルチモーダルモデル。"
+      "org": "CUHK",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "arxiv_url": "https://arxiv.org/abs/2612.43775",
+      "title_ja": "DesignX: 推薦ベースの視覚デザインのためのコーディングと生成",
+      "summary_ja": "専門的なデザイン制作と既存画像の分解を支援し、非専門家でもテンプレートを活用して高品質なデザインを編集可能にする。"
     },
     {
       "id": "2612.42213",
@@ -2437,7 +2643,22 @@ window.papersData = {
       "url": "https://huggingface.co/papers/2612.42213",
       "arxiv_url": "https://arxiv.org/abs/2612.42213",
       "title_ja": "TerraWeld: 不完全な生成ビューからの永続的な3D世界の構築",
-      "summary_ja": "疎なパノラマ画像から幾何学的な足場を構築し、細部を「溶接」するように統合することで、一貫性のある高品質な3Dシーンを再構成する手法。"
+      "summary_ja": "生成された疎なパノラマ画像から、幾何学的な位置合わせと視覚情報の統合を経て、一貫性のある高精細な3D空間を構築する。"
+    },
+    {
+      "id": "2612.46430",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "abstract": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech Rollout then combines these contexts with synthesized speech timing to synchronize dialogue with the unfolding video, grounding each participant's decisions in what they have seen and heard so far. The resulting VisualFD-27k comprises 27.3K hours of full-duplex interaction across nearly 600K dialogues grounded in 300K real-world videos, with balanced coverage of Chinese and English. Beyond scale, VisualFD-27k captures how visual events reshape ongoing dialogue through interruptions and mid-utterance self-revisions. These behaviors occur in 80.8% of dialogues, with 95.5% of interruptions visually grounded. To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. On our benchmark, the fine-tuned model better tracks evolving user intent (70% to 81%), alongside improved real-time self-revision capabilities, with gains in both success rate (8.16% to 15.31%) and revision quality (1.94 to 2.21). Beyond our benchmark, the model demonstrates strong cross-task generalization, improving accuracy across all four streaming video benchmarks (gains of 16.89% on OVO-Bench) and raising the overall score for speech-only full-duplex interaction on HumDial-FDBench by an average of 11.00 points across both languages.",
+      "upvotes": 26,
+      "github_stars": 24,
+      "github_repo": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
+      "project_page": "https://slai-aitp-team.github.io/VisualFD-27K/",
+      "comments": 2,
+      "org": "SLAI-AITP",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "arxiv_url": "https://arxiv.org/abs/2612.46430",
+      "title_ja": "VisualFD-27k: 2.7万時間のストリーミング因果視聴覚フルデュプレックス対話データセット",
+      "summary_ja": "実際の動画から、進行中の映像と同期したフルデュプレックス（双方向同時）な視聴覚対話データを自動生成するフレームワーク。"
     },
     {
       "id": "2612.41976",
@@ -2451,38 +2672,83 @@ window.papersData = {
       "org": "Massachusetts Institute of Technology",
       "url": "https://huggingface.co/papers/2612.41976",
       "arxiv_url": "https://arxiv.org/abs/2612.41976",
-      "title_ja": "非対称自己対話を用いたリアルタイム・コンピュータ操作エージェント",
-      "summary_ja": "高速な4B実行モデルと、計画・修正を担う27B監視モデルを組み合わせ、リアルタイム環境で遅延を抑えつつ複雑なタスクを解く手法。 "
+      "title_ja": "非対称自己対話によるリアルタイム・コンピュータ操作エージェント",
+      "summary_ja": "4Bの実行モデルと27Bの監視モデルを連携させ、リアルタイムに変化する画面上での複雑なタスク遂行とエラー修正を実現する。"
+    },
+    {
+      "id": "2612.48479",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "abstract": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth as an additional compute-scaling axis. R-DiT repeatedly refines its hidden representation through shared Transformer blocks, increasing within-step computational depth without a proportional increase in the number of unique parameters. To make shared computation effective, we introduce recursion modulation, which conditions the denoiser jointly on diffusion time and recursion time. We further propose time-adaptive recursion, allocating different amounts of recursive computation across the denoising trajectory under a fixed compute budget. Remarkably, R-DiT achieves FIDs of 2.25 and 1.65 with only one and three Transformer blocks, respectively, on ImageNet 256times256. For text-to-image generation, scaling recursion within a single multimodal Transformer block improves GenEval from 13.46 to 81.12. Across image, language, and molecular diffusion, R-DiT consistently improves the quality-compute-parameter trade-off.",
+      "upvotes": 23,
+      "github_stars": 4,
+      "github_repo": "https://github.com/cosmosjhj/R-DiT",
+      "project_page": "",
+      "comments": 2,
+      "org": "KAIST AI",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "arxiv_url": "https://arxiv.org/abs/2612.48479",
+      "title_ja": "R-DiT: 再帰的拡散トランスフォーマー",
+      "summary_ja": "トランスフォーマーブロックを共有して再帰的に適用することで、パラメータ数を増やさずに計算の深さを拡大し、生成品質を向上させる。"
+    },
+    {
+      "id": "2612.47147",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
+      "upvotes": 23,
+      "github_stars": 45,
+      "github_repo": "https://github.com/Sphere-AI-Lab/PixelWorld",
+      "project_page": "https://spherelab.ai/PixelWorld/",
+      "comments": 5,
+      "org": "CUHK SphereLab",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "arxiv_url": "https://arxiv.org/abs/2612.47147",
+      "title_ja": "PixelWorld: ピクセル・プログラミングによる物理的に整合したビデオ生成",
+      "summary_ja": "LLMがPythonコードを記述・実行して物理演算を行い、直接RGBピクセルを出力することで、物理法則に矛盾しない動画を生成する。"
     },
     {
       "id": "2612.45348",
       "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
       "abstract": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls.",
       "upvotes": 23,
-      "github_stars": 23,
+      "github_stars": 26,
       "github_repo": "https://github.com/YiMu-VidGen/CodeWorld-Bench",
       "project_page": "https://yimu-vidgen.github.io/CodeWorld-Bench/",
-      "comments": 1,
+      "comments": 2,
       "org": "",
       "url": "https://huggingface.co/papers/2612.45348",
       "arxiv_url": "https://arxiv.org/abs/2612.45348",
-      "title_ja": "CodeWorld-Bench: シーン構築から動画合成までのCode-to-Videoパイプラインの評価",
-      "summary_ja": "コードを書いて動画を生成する全工程を対象に、計画通りの実行と最終的な動画の忠実度の両面から評価を行うためのベンチマーク。"
+      "title_ja": "CodeWorld-Bench: シーン構築からビデオ合成までのコード・ビデオパイプラインの評価",
+      "summary_ja": "コードによるシーン生成から動画合成までの全工程を、参照プログラムとの比較を通じてタスク達成度と品質の両面から評価する。"
     },
     {
       "id": "2612.42665",
       "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
       "abstract": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the factual-retention task, achieving 65.6 File F1 and 61.4% accuracy with a Qwen3.8-27B backbone. Compared with the closed-source ChatGPT Desktop (GPT-5.2), it nearly doubles File F1 (65.6 vs. 35.3) with answer accuracy within 1.4 percentage points (61.4% vs. 62.8%). Compared with a memory baseline, full FileMem reduces the unsupported-claim rate from 11.7% to 4.9%, and observation reuse reduces query-time perception wall time by 26.7% on a media-heavy question sequence.",
       "upvotes": 22,
-      "github_stars": 19,
+      "github_stars": 21,
       "github_repo": "https://github.com/synvo-ai/FileMem",
       "project_page": "https://mossbee.github.io/projects/FileMem/",
       "comments": 3,
       "org": "MMLab@NTU",
       "url": "https://huggingface.co/papers/2612.42665",
       "arxiv_url": "https://arxiv.org/abs/2612.42665",
-      "title_ja": "FileMem: 適切な詳細レベルで個人ファイルを記憶する",
-      "summary_ja": "多様なファイルを複数の解像度で記憶し、回答に必要な詳細度が不足している場合のみ再調査することで、コストを抑えつつ証拠を抽出するメモリシステム。"
+      "title_ja": "FileMem: 適切な詳細度で個人ファイルを記憶する",
+      "summary_ja": "多角的な詳細度で情報を記憶し、回答に必要な証拠が不足している場合のみ低コストで元のファイルを確認する効率的な記憶システム。"
+    },
+    {
+      "id": "2612.43752",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "abstract": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action pairs across 25 embodiments.",
+      "upvotes": 21,
+      "github_stars": 2,
+      "github_repo": "https://github.com/Suchenl/ManyWorlds",
+      "project_page": "https://suchenl.github.io/ManyWorlds/",
+      "comments": 2,
+      "org": "",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "arxiv_url": "https://arxiv.org/abs/2612.43752",
+      "title_ja": "One Trajectory, Many Worlds: 品質を考慮した生成再レンダリングによるロボット学習データの拡張",
+      "summary_ja": "単一の動作データを動画生成で多様な環境に背景変換し、動作と矛盾しないものだけを自動選別して学習効率を向上させる。"
     },
     {
       "id": "2612.45136",
@@ -2492,128 +2758,107 @@ window.papersData = {
       "github_stars": 0,
       "github_repo": "",
       "project_page": "https://tyxiong23.github.io/code2pref/",
-      "comments": 1,
+      "comments": 2,
       "org": "",
       "url": "https://huggingface.co/papers/2612.45136",
       "arxiv_url": "https://arxiv.org/abs/2612.45136",
-      "title_ja": "Code2Pref: マルチモーダルな優先順位構築のためのインターフェースとしての視覚コード",
-      "summary_ja": "SVGコードを介して画像属性を直接操作し、画像生成モデルの評価に必要な高品質で正確な比較データ（優先順位データ）を自動構築する手法。"
+      "title_ja": "Code2Pref: 視覚的な好みを構築するためのインターフェースとしての視覚コード",
+      "summary_ja": "SVGコードを介して画像の属性を直接操作することで、視覚モデルの学習に必要な高品質な比較（好み）データを効率的に作成する。"
     },
     {
-      "id": "2612.40964",
-      "title": "MoRA-World: A World Robots Can Practice In",
-      "abstract": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action space for cross-embodiment control lets us pretrain MoRA-World on over 5,000 hours of manipulation video spanning seven robot platforms and human hands. A 3D viewpoint memory helps preserve scene details across revisits. We adapt the pretrained model for causal autoregressive generation and distill it to four denoising steps per video chunk, enabling live VR teleoperation at 24 fps. In closed-loop evaluation, a policy acts on the rendered views, and a physics engine updates the scene in response. For policy learning, we introduce One rightarrow Many rightarrow Photorealistic (OMP). A coding agent translates a single demonstration into a task program that plans motions for new layouts and replans after failures. OMP pairs each trajectory verified in simulation with observations rendered by MoRA-World. Across three tabletop and two mobile tasks, mean real-robot success rose from 18% for the baseline policies to 66% for policies trained or fine-tuned with OMP data. We hope this hybrid approach paves the way for robot learning at scale, turning limited real-world experience into a rich diversity of simulated interactions for policy learning and evaluation.",
-      "upvotes": 21,
-      "github_stars": 46,
-      "github_repo": "https://github.com/morphi-ai/MoRA-World",
-      "project_page": "https://morphi-ai.github.io/world-engine/",
-      "comments": 2,
-      "org": "ShangHai Moqi Intelligent Technology Co., Ltd.",
-      "url": "https://huggingface.co/papers/2612.40964",
-      "arxiv_url": "https://arxiv.org/abs/2612.40964",
-      "title_ja": "MoRA-World: ロボットが練習できる世界",
-      "summary_ja": "動画生成と3Dガイダンスを組み合わせ、ロボットの行動に対する物体の反応をリアルタイムに描画する、ロボット学習用のハイブリッド・シミュレータ。"
-    },
-    {
-      "id": "2612.47147",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
+      "id": "2612.45939",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "abstract": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants on standard backbones. Our analysis observes no accuracy gain or CoT reduction from parameter reuse alone: when per-token computation is strictly matched, untied models outperform Shared in accuracy across all comparison pairs, produce shorter overall responses, and match or exceed its shortening on matched EOS-terminated common-correct traces. Contrary to the common intuition that parameter reuse itself shortens CoT, our results indicate that these accuracy gains and length reductions are driven by the compute scaling that typically accompanies looping. Further analysis of the shortened outputs shows that compute scaling reduces average CoT length primarily as a byproduct of accuracy gains, as long incorrect attempts flip into shorter correct solutions, while also yielding a smaller reduction on matched common-correct traces. Overall, parameter reuse itself yields no observed benefit beyond saving memory; rather, looping serves as a memory-efficient mechanism that delivers higher accuracy and shorter CoT through compute scaling.",
       "upvotes": 20,
-      "github_stars": 34,
-      "github_repo": "https://github.com/Sphere-AI-Lab/PixelWorld",
-      "project_page": "https://spherelab.ai/PixelWorld/",
+      "github_stars": 5,
+      "github_repo": "https://github.com/Lankshdj/Loop",
+      "project_page": "https://lankshdj.github.io/Loop/",
       "comments": 3,
-      "org": "CUHK SphereLab",
-      "url": "https://huggingface.co/papers/2612.47147",
-      "arxiv_url": "https://arxiv.org/abs/2612.47147",
-      "title_ja": "PixelWorld: ピクセルプログラミングによる物理的一貫性のある動画生成",
-      "summary_ja": "外部レンダラーを使わず、LLMが書いたPythonコードで物理挙動の計算からRGBピクセルの直接出力までを行う、学習不要の動画生成フレームワーク。"
-    },
-    {
-      "id": "2612.43752",
-      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-      "abstract": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action pairs across 25 embodiments.",
-      "upvotes": 20,
-      "github_stars": 2,
-      "github_repo": "https://github.com/Suchenl/ManyWorlds",
-      "project_page": "https://suchenl.github.io/ManyWorlds/",
-      "comments": 1,
       "org": "",
-      "url": "https://huggingface.co/papers/2612.43752",
-      "arxiv_url": "https://arxiv.org/abs/2612.43752",
-      "title_ja": "一つの軌跡、多くの世界: 品質認識型の生成再レンダリングによるロボット動画・アクションデータのスケーリング",
-      "summary_ja": "既存のロボット操作動画を生成AIで編集し、アクションとの整合性を自動検品することで、多様な視覚環境の訓練データを高品質に増幅する手法。"
+      "url": "https://huggingface.co/papers/2612.45939",
+      "arxiv_url": "https://arxiv.org/abs/2612.45939",
+      "title_ja": "ループ構造は本当に推論LLMの思考の連鎖（CoT）を短縮するのか？",
+      "summary_ja": "層の重みを共有するループ構造そのものには、CoTの短縮や推論精度の向上に寄与する直接的な効果がないことを実験で明らかにした。"
     },
     {
-      "id": "2612.43775",
-      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "abstract": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templates according to user requirements. We also introduce a preference memory that makes recommendations more personalized with each interaction. Beyond raster-only generation, we introduce a raster image decomposition framework consisting of a vision-language model (VLM), an RGBA-based diffusion transformer (DiT), and a text-attribute predictor. Specifically, we design a structured decomposition protocol that enables the VLM to parse visual design into six editable elements with positions and descriptions while directly generating code for simple vector primitives. The RGBA-based DiT extracts individual layers from VLM descriptions and completes occluded regions, while the text-attribute predictor jointly predicts typography attributes through a multi-head Transformer architecture. Furthermore, we introduce synthetic collage data augmentation to improve model robustness. Finally, we establish a comprehensive visual design benchmark spanning diverse categories to facilitate future research.",
-      "upvotes": 18,
-      "github_stars": 2,
-      "github_repo": "https://github.com/Aixio-AI/DesignX",
-      "project_page": "https://zj-binxia.github.io/designx-project-page/",
-      "comments": 1,
-      "org": "CUHK",
-      "url": "https://huggingface.co/papers/2612.43775",
-      "arxiv_url": "https://arxiv.org/abs/2612.43775",
-      "title_ja": "DesignX: 推奨ベースのビジュアルデザインのためのコーディングと生成",
-      "summary_ja": "テンプレートの組織化と検索スキルを駆使し、非専門家でも高品質なデザイン作成や画像要素の分解・編集を可能にするデザイン支援エージェント。"
+      "id": "2612.47616",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "abstract": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. Sparse line structures make reliable endpoint correspondence challenging, and even correctly matched endpoints leave the motion trajectories. We present SketchInbetween, a generative line-art inbetweening framework that uses the video synthesis objective to train its sparse point trajectory predictor, helping preserve fine strokes and contour continuity across intermediate frames. An endpoint-constrained trajectory predictor separates point matching from trajectory shape, using aligned shape supervision and a shared latent variable to produce multiple plausible motions. To reduce the cost of dense spatiotemporal attention while retaining interactions between corresponding regions across frames, we introduce motion sparse attention, which uses the same trajectories to prioritize motion-linked block pairs within a fixed attention budget. On our synthetic benchmark, SketchInbetween reduces Chamfer Distance by 61% relative to the next-best method and achieves the highest camera consistency. It also reduces attention calculation by 50% without lowering the quality on the ML240 benchmark.",
+      "upvotes": 19,
+      "github_stars": 9,
+      "github_repo": "https://github.com/YinHan-Zhang/SketchIn-between",
+      "project_page": "https://yinhan-zhang.github.io/sketchinbetween",
+      "comments": 3,
+      "org": "",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "arxiv_url": "https://arxiv.org/abs/2612.47616",
+      "title_ja": "線画の中間生成のための動作対応学習",
+      "summary_ja": "動画合成の手法を用いて線画の点の軌跡を予測することで、手描きアニメのクリーンな線を維持したまま中間フレームを生成する。"
     }
   ],
   "labs": [
     {
       "lab": "AlphaSignal",
-      "title": "Tencent's MovieRoll Generates Open-Source One-Minute Videos From Ordered Prompts",
-      "summary": "Tencent Hunyuan, Peking University, and HKUST open-sourced a video model that rolls out up to 60-second clips with event-level prompt control. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/repo/tencent-s-movieroll-generates-open-source-one-minute-videos-from-ordered-prompts?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-31T09:01:46+09:00",
-      "title_ja": "TencentのMovieRoll：指示に基づき1分間の動画を生成",
-      "summary_ja": "順序付きプロンプトによるイベント制御で、最大60秒の動画を生成可能なモデルを公開。"
+      "title": "Agently Labs' OpenFactory Runs Claude Code, Codex and Gemini From One Terminal",
+      "summary": "Agently Labs released OpenFactory, an MIT-licensed spec and CLI that orchestrates Claude Code, Codex, Grok and other coding agents from one terminal. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/repo/agently-labs-openfactory-runs-claude-code-codex-and-gemini-from-one-terminal?utm_source=rss&utm_medium=feed",
+      "published": "2027-01-01T08:35:46+09:00",
+      "title_ja": "Agently LabsがOpenFactoryをリリース",
+      "summary_ja": "Claude CodeやGemini等のコーディングエージェントを一つの端末で統合操作できるCLI。"
     },
     {
       "lab": "AlphaSignal",
-      "title": "Ant Group's Agent-Venus Scores 83.1% on Desktop Control With Just 3B Active Parameters",
-      "summary": "Ant Group's Venus Team released a multimodal mixture-of-experts agent that pairs strong tool use with agent safety in a 3B-active-parameter package. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/model/ant-group-s-agent-venus-scores-83-1-on-desktop-control-with-just-3b-active?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-31T07:01:35+09:00",
-      "title_ja": "Ant GroupのAgent-Venus：3Bパラメータで高いデスクトップ制御能力を実現",
-      "summary_ja": "MoEアーキテクチャを採用し、高いツール利用能力と安全性を両立した軽量エージェント。"
+      "title": "Independent Researchers Prove Perfect AI Prediction Can Erase the Path That Built It",
+      "summary": "A theoretical paper proves that exact future prediction can still lose crucial physical information, and names the topology a latent must keep. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/paper/independent-researchers-prove-perfect-ai-prediction-can-erase-the-path-that?utm_source=rss&utm_medium=feed",
+      "published": "2027-01-01T07:35:41+09:00",
+      "title_ja": "AIの完璧な予測が構築過程を消去する可能性を研究者が証明",
+      "summary_ja": "理論的論文で、完璧な未来予測が物理的な情報を失わせることを証明し、必要なトポロジーを定義。"
     },
     {
       "lab": "AlphaSignal",
-      "title": "nv-uefi-unlocker Doubles NVIDIA GeForce AI Speed Before Windows Even Boots",
-      "summary": "A bootable USB tool written in Rust removes NVIDIA's half-speed tensor cap on GeForce cards without flashing VBIOS, with gains verified across RTX 20, 30 and 40 series. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/repo/nv-uefi-unlocker-doubles-nvidia-geforce-ai-speed-before-windows-even-boots?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-31T06:01:13+09:00",
-      "title_ja": "nv-uefi-unlocker：OS起動前にGeForceのAI速度を倍増",
-      "summary_ja": "VBIOSの書き換えなしにRTXシリーズの演算制限を解除し、AI処理を高速化するツール。"
+      "title": "LiquidAI's LFM3-Omni-2B Beats Larger Rivals Running Speech and Vision Locally",
+      "summary": "Liquid AI's 2.17B omni model handles text, images, video, and audio in a single file that runs on a laptop via llama.cpp. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/model/liquidai-s-lfm3-omni-2b-beats-larger-rivals-running-speech-and-vision-locally?utm_source=rss&utm_medium=feed",
+      "published": "2027-01-01T06:35:38+09:00",
+      "title_ja": "LiquidAIのLFM3-Omni-2B、軽量ながら大手ライバルを圧倒",
+      "summary_ja": "21.7億パラメータでテキスト、画像、動画、音声を処理し、ノートPC上でローカル動作する。"
     },
     {
       "lab": "AlphaSignal",
-      "title": "Columbia's ReLay-LM Folds Retrieval Into Qwen3-4B, Hitting 3.29x Faster Responses",
-      "summary": "A Columbia and NYU team replaces RAG's prefill step with a trainable sparse cross-attention layer, cutting time to first token by 3x on multi-hop QA. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/paper/columbia-s-relay-lm-folds-retrieval-into-qwen3-4b-hitting-3-29x-faster-responses?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-31T05:01:09+09:00",
-      "title_ja": "コロンビア大学のReLay-LM：Qwen3-4Bのレスポンスを3.29倍高速化",
-      "summary_ja": "RAGの工程を学習可能なアテンション層に置き換え、回答開始までの時間を大幅に短縮。"
+      "title": "xAI's Grok 5 Beats Claude on Agent Work but Doubles Prices Past 256K",
+      "summary": "xAI's new flagship jumps 25 points on the Intelligence Index, tops agentic knowledge work, and slashes cost per task by more than half versus Grok 4.7. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/news/xai-s-grok-5-beats-claude-on-agent-work-but-doubles-prices-past-256k?utm_source=rss&utm_medium=feed",
+      "published": "2027-01-01T05:55:58+09:00",
+      "title_ja": "xAIがGrok 5を発表、エージェント業務でClaudeを凌駕",
+      "summary_ja": "知能指数を大幅に高め、エージェント的な知識作業でトップに。タスク単価はGrok 4.7の半分以下。"
     },
     {
       "lab": "AlphaSignal",
-      "title": "Cognition Expands Devin With Bots, GPUs, and Red Teaming for Longer Jobs",
-      "summary": "Cognition closed the year with six Devin upgrades: persistent bots with budgets, red teaming swarms, GPU VMs, a cloud Mac for iOS, outposts, and ChatGPT-plan billing. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/news/cognition-expands-devin-with-bots-gpus-and-red-teaming-for-longer-jobs?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-31T04:10:04+09:00",
-      "title_ja": "CognitionがDevinを拡張：ボット、GPU、レッドチーミングを導入",
-      "summary_ja": "永続的なボットやGPU環境、iOS用クラウドMacなど、長時間の業務を支える6つの新機能。"
+      "title": "OpenCode Browse Brings AI Agent Control to Firefox's Live Sessions",
+      "summary": "The MCP-powered browser agent bridge expands past Chromium, bringing signed-in tab control, screenshots, and form filling to Firefox users. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/news/opencode-browse-brings-ai-agent-control-to-firefox-s-live-sessions?utm_source=rss&utm_medium=feed",
+      "published": "2027-01-01T05:47:06+09:00",
+      "title_ja": "OpenCode BrowseがFirefoxに対応",
+      "summary_ja": "AIエージェントによるブラウザ操作をFirefoxへ拡張し、ログイン済みタブ制御や画面保存を可能に。"
     },
     {
       "lab": "AlphaSignal",
-      "title": "huihui-ai Strips Safety Limits From Qwen4's 35B Open-Source Model",
-      "summary": "Huihui-ai shipped an abliterated patch that strips refusals from Unsloth's new Dynamic v3.5 GGUFs of Qwen4-35B-A3B, from 1-bit to BF16. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
-      "url": "https://alphasignal.ai/model/huihui-ai-strips-safety-limits-from-qwen4-s-35b-open-source-model?utm_source=rss&utm_medium=feed",
-      "published": "2026-12-31T04:00:24+09:00",
-      "title_ja": "huihui-aiがQwen4-35Bの安全制限を解除したパッチを公開",
-      "summary_ja": "最新のQwen4モデルから拒否反応を取り除き、自由な回答を可能にする修正版をリリース。"
+      "title": "Smarter Tool Formatting Pushes AI Agent Validation to 97.5% Accuracy",
+      "summary": "A factorial study of 64 tool-result formats finds one change, writing weekdays and local times in plain language, closes almost the entire gap with an LLM judge. Get AlphaSignal’s 5-minute AI brief, free every weekday morning",
+      "url": "https://alphasignal.ai/paper/smarter-tool-formatting-pushes-ai-agent-validation-to-97-5-accuracy?utm_source=rss&utm_medium=feed",
+      "published": "2027-01-01T04:35:26+09:00",
+      "title_ja": "ツール形式の改善でAIエージェントの検証精度が97.5%に向上",
+      "summary_ja": "日付や時間を自然言語で記述するだけで、LLM判別器との性能差がほぼ解消されることを発見。"
+    },
+    {
+      "lab": "Hugging Face",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published": "2026-12-30T09:00:00+09:00",
+      "title_ja": "Agentic Resource Discovery 1.0とBanyanの発表",
+      "summary_ja": "AIエージェントを世界のオープンデータに接続するためのリソース発見フレームワーク。"
     },
     {
       "lab": "Google DeepMind",
@@ -2621,8 +2866,8 @@ window.papersData = {
       "summary": "",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "published": "2026-12-27T23:50:31+09:00",
-      "title_ja": "Geminiにおける暗号解読に特化したセーフガード",
-      "summary_ja": "AIによる暗号解読の悪用を防ぐための、Gemini専用の保護機能を導入。"
+      "title_ja": "Gemini向けの専用暗号解読保護機能",
+      "summary_ja": "Geminiにおいて高度なセキュリティを確保するための、専用の暗号解読ガードレールを導入。"
     },
     {
       "lab": "Google Research",
@@ -2631,7 +2876,7 @@ window.papersData = {
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "published": "2026-12-24T00:21:00+09:00",
       "title_ja": "生のNMRスペクトルから精密な分子構造への変換",
-      "summary_ja": "複雑なNMR（核磁気共鳴）データを解析し、正確な分子構造を導き出す技術。"
+      "summary_ja": "科学分野において、生のNMRスペクトルデータを正確な分子構造へと変換する技術を紹介。"
     },
     {
       "lab": "OpenAI",
@@ -2639,8 +2884,8 @@ window.papersData = {
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
       "published": "2026-12-23T09:00:00+09:00",
-      "title_ja": "世界の動画化：アニメーション制作のプレビュー",
-      "summary_ja": "アーティストがAIを用いて、編集可能なアニメーションを作成・改善できる機能の詳細。"
+      "title_ja": "Animating worlds：AIによるアニメーション制作",
+      "summary_ja": "アーティストがAIを使用して、編集可能なアニメーションを生成・改良する手法のプレビュー。"
     },
     {
       "lab": "OpenAI",
@@ -2649,7 +2894,7 @@ window.papersData = {
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "published": "2026-12-23T09:00:00+09:00",
       "title_ja": "別のマシンのためのソネット",
-      "summary_ja": "AIエージェントのチームで見られる予期せぬ創造的・社会的行動を調査し、制御への影響を探る。"
+      "summary_ja": "AIエージェント群における予期せぬ創造的・社会的行動を調査し、アライメントへの影響を探る。"
     },
     {
       "lab": "OpenAI",
@@ -2657,8 +2902,8 @@ window.papersData = {
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "published": "2026-12-23T04:00:00+09:00",
-      "title_ja": "金融サービス向けChatGPT：GPT-6.3 Astraで進化",
-      "summary_ja": "推論能力の向上や企業のスクリーニング機能、拡大された財務データを備えた新版が登場。"
+      "title_ja": "金融サービス向けChatGPTにGPT-6.3 Astraを搭載",
+      "summary_ja": "財務推論、検索、企業スクリーニングツールが強化され、拡大された財務データに対応。"
     },
     {
       "lab": "Google Research",
@@ -2667,7 +2912,7 @@ window.papersData = {
       "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
       "published": "2026-12-23T00:57:40+09:00",
       "title_ja": "Googleショッピングにおける埋め込み不要のトピック発見",
-      "summary_ja": "埋め込みベクトル技術に依存せずに、商品トピックを抽出・整理する手法。"
+      "summary_ja": "機械知能を用いて、埋め込み技術に頼らずにGoogleショッピング上のトピックを特定する。"
     },
     {
       "lab": "Google DeepMind",
@@ -2675,8 +2920,8 @@ window.papersData = {
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "published": "2026-12-22T23:02:46+09:00",
-      "title_ja": "AIエージェントへのリアルタイムなセキュリティ監視の導入",
-      "summary_ja": "Google DeepMindが開発した、AIエージェントに組み込まれる監視用エージェントの評価。"
+      "title_ja": "AIエージェントへのリアルタイム・セキュリティ監視の導入",
+      "summary_ja": "Google DeepMindによる、AIエージェント向けの内蔵型セキュリティ監視機能の初期評価。"
     },
     {
       "lab": "OpenAI",
@@ -2684,8 +2929,8 @@ window.papersData = {
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "url": "https://openai.com/index/openai-safety-cases-update",
       "published": "2026-12-22T21:00:00+09:00",
-      "title_ja": "OpenAIのセーフティーケース（安全事例）への取り組みの更新",
-      "summary_ja": "学習の開始・停止判断に用いる位置合わせ、封じ込め、監視の評価手法を解説。"
+      "title_ja": "OpenAIのセーフティケース（安全事例）へのアプローチ更新",
+      "summary_ja": "トレーニングの開始や一時停止を判断するための、アライメントや監視体制の評価方法を説明。"
     },
     {
       "lab": "OpenAI",
@@ -2693,8 +2938,8 @@ window.papersData = {
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "published": "2026-12-22T09:00:00+09:00",
-      "title_ja": "カナダへのOpenAIオフィス開設",
-      "summary_ja": "トロントに新拠点を開設。カナダ企業による在庫管理や財務書類のAI活用事例も紹介。"
+      "title_ja": "OpenAIがカナダにオフィスを開設",
+      "summary_ja": "トロントに新拠点を開設。現地の在庫管理や財務書類レビューにおけるAI活用事例を紹介。"
     },
     {
       "lab": "Apple ML",
@@ -2702,8 +2947,8 @@ window.papersData = {
       "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead trains LLMs to directly construct retrieval representations on both query and item sides. Each…",
       "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
       "published": "2026-12-22T09:00:00+09:00",
-      "title_ja": "CoGR：強化学習を用いた生成型検索モデルの共進化",
-      "summary_ja": "LLMがクエリ側とアイテム側の両方で検索用表現を直接構築し、高精度なマッチングを実現。"
+      "title_ja": "CoGR：強化学習による生成リトリーバーの共進化",
+      "summary_ja": "LLMを直接学習させ、クエリとアイテムの両側で検索表現を構築させる新しいリトリーバル枠組み。"
     },
     {
       "lab": "Berkeley BAIR",
@@ -2712,7 +2957,7 @@ window.papersData = {
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "published": "2026-12-22T06:30:00+09:00",
       "title_ja": "宇宙環境に向けたニューラルネットワークの堅牢化",
-      "summary_ja": "高エネルギー粒子によるビット反転を検知し、推論時に動的に修復するProjection Healing。"
+      "summary_ja": "放射線によるビット反転を推論時に検知・修復する「Projection Healing」技術を導入。"
     },
     {
       "lab": "Berkeley BAIR",
@@ -2720,8 +2965,8 @@ window.papersData = {
       "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served i",
       "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
       "published": "2026-12-22T05:54:00+09:00",
-      "title_ja": "推論計算からの継続的な学習",
-      "summary_ja": "ユーザー毎に微細なノイズを加えたモデルを提供し、その評価を統合してモデルを逐次更新。"
+      "title_ja": "推論計算からの継続学習：Population Serving",
+      "summary_ja": "ユーザー毎に微細な差異があるモデル群を提供し、その評価を統合してモデルを更新する手法。"
     },
     {
       "lab": "Hugging Face",
@@ -2729,8 +2974,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "published": "2026-12-22T03:12:39+09:00",
-      "title_ja": "DFlash2によりスマホやPCでのLFM3が最大4.5倍高速化",
-      "summary_ja": "推論を補助するドラフター技術により、モバイル・ラップトップ端末での実行速度を向上。"
+      "title_ja": "DFlash2によりLFM3がノートPCやスマホで最大4.5倍高速化",
+      "summary_ja": "DFlash2ドラフターを採用することで、モバイルデバイス上でのLFM3の動作速度を大幅に向上。"
     },
     {
       "lab": "Hugging Face",
@@ -2738,8 +2983,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "published": "2026-12-22T02:08:49+09:00",
-      "title_ja": "プロンプトから行動へ：Isaac SimとJetson Orin NanoによるMicroduckの制御",
-      "summary_ja": "シミュレーションと実機を組み合わせた、自律ロボットのプロンプト操作の実現。"
+      "title_ja": "プロンプトから行動へ：Isaac SimとJetson Orin Nanoによる制御",
+      "summary_ja": "シミュレーション環境と実機デバイスにおいて、プロンプトベースでロボットを制御する手法。"
     },
     {
       "lab": "OpenAI",
@@ -2747,8 +2992,8 @@ window.papersData = {
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "url": "https://openai.com/index/voyager",
       "published": "2026-12-21T23:00:00+09:00",
-      "title_ja": "OpenAI Voyagerの紹介",
-      "summary_ja": "企業や研究者が、これまで不可能だった課題を解決するための次世代AI機能へのアクセス権。"
+      "title_ja": "OpenAI Voyagerの導入",
+      "summary_ja": "企業や研究者が次世代のAI能力にアクセスし、長年の課題を解決するための新プログラム。"
     },
     {
       "lab": "Google Research",
@@ -2756,8 +3001,8 @@ window.papersData = {
       "summary": "Machine Intelligence",
       "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
       "published": "2026-12-19T07:05:00+09:00",
-      "title_ja": "欧州の検索データ共有義務がユーザーのプライバシーを脅かす理由",
-      "summary_ja": "データ共有の義務化に伴う、個人のプライバシー保護上のリスクについて指摘。"
+      "title_ja": "欧州の検索データ共有義務がプライバシーに与えるリスク",
+      "summary_ja": "欧州の規制がユーザーのプライバシー保護にどのような悪影響を及ぼすかを機械知能の観点から考察。"
     },
     {
       "lab": "Google Research",
@@ -2766,7 +3011,7 @@ window.papersData = {
       "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
       "published": "2026-12-19T04:40:00+09:00",
       "title_ja": "Geminiによる数学的証明の発見",
-      "summary_ja": "Geminiを活用した、アルゴリズムと理論に基づく数学的な証明プロセスの自動化。"
+      "summary_ja": "アルゴリズムと理論に基づき、Geminiを用いて複雑な数学的証明を探索する手法。"
     },
     {
       "lab": "Google Research",
@@ -2775,7 +3020,7 @@ window.papersData = {
       "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
       "published": "2026-12-19T01:53:57+09:00",
       "title_ja": "Model Specializerによる迅速なAIプロトタイピング",
-      "summary_ja": "ヘルスケア・バイオ分野において、モデルを特定用途に迅速に特化させる手法。"
+      "summary_ja": "ヘルスケア分野等において、モデルの特化を支援するツールを用いた効率的な開発プロセスの提案。"
     },
     {
       "lab": "Apple ML",
@@ -2783,8 +3028,8 @@ window.papersData = {
       "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute or compare with text LMs. Following an IsoFLOP approach across over 50 model configurations trained from scratch on speech drawn from a 7M-hour corpus, we…",
       "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
       "published": "2026-12-18T09:00:00+09:00",
-      "title_ja": "音声専用言語モデルのスケーリング則",
-      "summary_ja": "テキストを介さず音声のみで学習するモデルが、計算量に応じてどう性能向上するかを調査。"
+      "title_ja": "音声専用言語モデルの追加のスケーリング則",
+      "summary_ja": "700万時間の音声データを用い、テキストなしで音響と構造を学習する音声LMsの計算効率を調査。"
     },
     {
       "lab": "Hugging Face",
@@ -2792,8 +3037,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "published": "2026-12-18T09:00:00+09:00",
-      "title_ja": "Qwen4用ハーネスアダプター：効率的なコーディングを支援する単一のLoRA",
-      "summary_ja": "一つのアダプターで、様々な推論レベルにおける効率的なエージェント・コーディングを実現。"
+      "title_ja": "Qwen4向けの単一LoRAアダプターによる効率的なエージェント開発",
+      "summary_ja": "一つのアダプターであらゆる推論レベルのコーディングタスクに対応可能にする効率的な手法。"
     },
     {
       "lab": "Hugging Face",
@@ -2801,8 +3046,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "published": "2026-12-18T04:24:18+09:00",
-      "title_ja": "Molmo 3に向けたvLLMへのセグメンテーションと非テキストポインティングの追加",
-      "summary_ja": "画像内の特定範囲の指定やポインティング機能を推論エンジンに追加。"
+      "title_ja": "vLLMへのセグメンテーションとテキストフリー指示機能の追加",
+      "summary_ja": "Molmo 3向けに、画像内の特定部位の指し示しやセグメンテーション機能をvLLMに統合。"
     },
     {
       "lab": "Hugging Face",
@@ -2810,8 +3055,8 @@ window.papersData = {
       "summary": "",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "published": "2026-12-18T02:52:43+09:00",
-      "title_ja": "Granite Switch 4.1.2：Graniteを用いた最先端モデルの拡張",
-      "summary_ja": "高性能なフロンティアモデルをGranite Switchで補完し、機能を増強する仕組み。"
+      "title_ja": "Granite Switch 4.1.2：先端モデルをGranite Switchで強化",
+      "summary_ja": "Granite Switchを用いることで、フロンティアモデルの機能をさらに拡張・補強する。"
     },
     {
       "lab": "Apple ML",
@@ -2819,17 +3064,8 @@ window.papersData = {
       "summary": "Music search queries are often ambiguous: “red” could be a song, an album, or an artist, depending on the user’s intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user’s history, requires no separate user tower or additional training. A relevance-gated score combines user features with the base ranker and prevents filter bubbles. The personalization term pairs a discovery signal (taste similarity) with a historical-match signal (play-count affinity), and the mechanism degrades…",
       "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
       "published": "2026-12-17T09:00:00+09:00",
-      "title_ja": "Apple Musicにおける嗜好と意図を両立するパーソナライゼーション",
-      "summary_ja": "ユーザーの履歴を活用し、フィルターバブルを防ぎつつ曖昧な検索意図に応える新機能。"
-    },
-    {
-      "lab": "Apple ML",
-      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
-      "summary": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup for SD with MoEs depends heavily on the number of tokens being verified. Using more verification tokens results in more experts being transferred from DRAM to the Neural Processing Unit (NPU), which increases the memory transfer cost. This negatively impacts model runtime, as memory transfer is typically the bottleneck…",
-      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
-      "published": "2026-12-17T09:00:00+09:00",
-      "title_ja": "エキスパート共同活性化による投機的デコーディングを用いた効率的MoE",
-      "summary_ja": "MoEモデルにおけるメモリ転送のボトルネックを解消し、推論速度を向上させる手法。"
+      "title_ja": "Apple Music検索における関連性ゲート付きパーソナライズ",
+      "summary_ja": "ユーザーの履歴から嗜好と再生傾向を統合し、フィルターバブルを防ぎつつ検索結果を最適化。"
     }
   ]
 };
