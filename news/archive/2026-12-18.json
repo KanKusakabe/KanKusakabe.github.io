@@ -293,17 +293,6 @@
               "fetched_at": "2026-12-18T08:40:03.784242+09:00"
             },
             {
-              "headline": "英バーナム首相、貴族院を「選出制の元老院」へ置き換える憲法改正案を提示",
-              "content": "英国のバーナム首相は、数百年の歴史を持つ非民選の「貴族院（House of Lords）」を廃止し、民選の「元老院（Senate）」へと移行させる抜本的な改革案を打ち出した。",
-              "impact": "英国の議会民主主義における数世紀ぶりの大改革であり、立憲君主制の在り方にも影響を及ぼす可能性がある。長期的には英国の政策決定プロセスや政治的安定性に寄与する。",
-              "date": "12/17",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
-              "importance": 3,
-              "novelty": 5,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-18T08:40:03.784242+09:00"
-            },
-            {
               "headline": "Anthropic、生物学の仮説検証に1億ドルの助成金を提供。AIによる創薬加速を狙う",
               "content": "AIスタートアップのAnthropicが、科学者に対し最大1億ドルのグラント（助成金）を提供し、生物学上の未解決課題の検証を支援すると発表した。",
               "impact": "AI技術が純粋なソフトウェア領域を超え、バイオテクノロジーや創薬などの実社会の科学的発見を直接支援するフェーズに入ったことを示唆している。AIの活用先としてライフサイエンス分野がより重要視される流れを加速させる。",
@@ -313,28 +302,6 @@
               "novelty": 4,
               "japan_relevance": 4,
               "fetched_at": "2026-12-18T08:40:03.784242+09:00"
-            },
-            {
-              "headline": "インドネシア中央銀行、通貨ルピア防衛のため追加利上げを実施",
-              "content": "インドネシア中央銀行は、通貨ルピアの下落を食い止めるため、予想に反して再度の利上げに踏み切った。",
-              "importance": 3,
-              "impact": "新興国におけるドル高・米金利高の影響が鮮明になっている。投資資金の流出を防ぐための防衛的措置であり、東南アジア圏への投資を行う日本企業にとって借入コスト増大や景気減速リスクを警戒すべき局面である。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUl2UWYtQVdHVG9DWGxWMC1HVl94OG0wenpiVWNjT1JzX3c3Wi1ROXhKWHFITmZIcWwxbFRIVjhldG93OENNeWdfWUpWaVZOeWIwLWhBZWVlekZQVE10T1JEV3lmdWN2VjNpTGxEWnd4cF9fNTZabFpLUkNHUDkxSVptcEZhY1NQQUZYOWo5QXdSeXRoTWg1VlJqRTAxR2dIZnZNRU52a0d3RGhRLTlv?oc=5",
-              "novelty": 3,
-              "japan_relevance": 3,
-              "fetched_at": "2026-12-16T18:13:39.188251+09:00"
-            },
-            {
-              "headline": "ローマ教皇レオ、戦争におけるAI利用の危険性を警告",
-              "content": "ローマ教皇レオは世界各国の指導者に対し、AI兵器の使用について警告を発し、人間による制御が失われることへの懸念を強く表明した。",
-              "impact": "技術倫理の観点から国際的な規制議論を後押しする可能性がある。自律型致死兵器システム（LAWS）に関する国際的な法的拘束力の是非を巡る議論において、宗教・道徳的側面からの圧力が強まることを意味する。",
-              "date": "12/15",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OenVsdVBwbnVTajl4enhUZFJGcjNSR1pKNzVZRE9RbFUyZVZWd1BEMktIdV8ySnphOUlhSmFyLWVWQmp2OEh2MVlnNkZUSXhUQmo4ZHdORXJiaUNGOFJMa3NBTnBaZw?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-16T18:13:39.188251+09:00"
             }
           ]
         },
@@ -1053,17 +1020,6 @@
               "fetched_at": "2026-12-18T08:40:03.784242+09:00"
             },
             {
-              "headline": "Gimlet Labs、Cerebrasの巨大チップ上でNvidia GPUを稼働させ高速推論を実現",
-              "content": "Gimlet Labsが、Cerebras社の巨大なウェハスケール・エンジン上でNvidia GPUを統合し、超高速なAI推論を実現するソリューションを提案した。既存のハードウェア資産を活かした新たな推論インフラの構築を目指している。",
-              "impact": "Nvidia一強のAIハードウェア市場において、他社のアーキテクチャとNvidia製チップを組み合わせるハイブリッドなアプローチが、推論性能の限界を突破する鍵となる可能性を示唆している。データセンターの構成に新たな選択肢を与える。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMUZ4UVZvdFZIb0pQRExWSVQ3dFhsWjRNR0RVTTBiM1pMaGxwRXFoZ2xJNzMyTGFhcnBjQzN1dUhTdTVGLWFYVTBXTUdLSW5QWnlZSTlpd0FkXzhCNkxzb1E5UWlWUGhrTW9aWml6MkJJcDN5RlVQcFh2ZUhNb05meUJrV3dRZ1lOVFlqR0YzZ0RhLU82OEdDU3hjeXFKQ2lxdGpIVTJlN0hsMWoxUjIyXzVuYThpRzZDcGlRaldISkdyQUZVSWpEcl9vVjIxeUo0cUtBV09XLXl3QjQtaHdXdHRLTV8?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
               "headline": "「隠蔽によるセキュリティ」の終焉、全ソフトウェアへのオープンソース化要求",
               "content": "セキュリティのためにコードを非公開にする手法はもはや通用しないとして、全てのソフトウェアはオープンソース化されるべきであるという主張が、サイバーセキュリティの新たな標準として議論されている。",
               "impact": "プロプライエタリなソフトウェア開発モデルに対する根本的な挑戦。透明性を確保し、コミュニティによる検証を前提とすることで、ソフトウェアの根本的な安全性とレジリエンスを高めることが求められている。",
@@ -1389,39 +1345,6 @@
               "fetched_at": "2026-12-18T08:40:03.784242+09:00"
             },
             {
-              "headline": "ネアンデルタール人の「死体処理」は食人ではなく儀式か",
-              "content": "ネアンデルタール人が死者の肉を剥いでいた証拠について、新たな研究は「空腹を満たすため（食人）」ではなく、何らかの社会的・儀式的な目的であった可能性を示唆しています。既存の野蛮なイメージを覆す人類学的発見です。",
-              "impact": "絶滅人類の精神世界や文化的な洗練度を再評価させるものです。認知能力や社会性の進化プロセスにおいて、現生人類との類似性をより強固に示す知見となり、人類進化の定説を問い直します。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME9ISjhUbERyTV9xb3htUVZ3a2dOeDlyRk55Xy04bkxvaHEzdHdrR0NiQU5qejJxZ1VOOTVNWG1BaktnU3ZfX1A5WV9WeFJ6amxaNFBFWkRLZ2JudnR1ZXR6RGxhejZ4c2c0aWUwVXgzMzhZVmEzV2t5ZjFpdUJfRWdJMXF2Nkk0RDVvREVJdGJGVzQtX0FFRlZPNk1ycWM?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
-              "headline": "高速回転する小惑星が自壊しない「反直感的なメカニズム」",
-              "content": "理論上は遠心力で自壊するはずの高速回転する小惑星が、なぜ形状を維持できているのか。Quanta Magazineが報じた最新の研究は、微細な粒子間の凝集力や構造的な非均質性が、物理学的限界を突破させている可能性を解明しています。",
-              "impact": "小惑星の物理構造の理解は、将来の地球衝突回避（プラネタリー・ディフェンス）や宇宙資源開発において極めて重要です。単純な重力モデルでは説明できない天体の挙動を解明することで、宇宙空間における物質集積の理論を深化させます。",
-              "date": "12/16",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVdYY0d2QUdFdkxvOFJuNUU0T1NsTzNxOWU0VFhDZ21RU1dPX0preERjWEdubHVWbENKSGhCQVNKcHhyblpEUmhfOWF6Z21FVDF1Q182WjFyM0Q5NUN1cFB1Y2pFcmdYeFZScFNrMkotYy1PNXloa0w0UlR4U2R3Q3JHZWxTRV9KUEdIX1BTRnFhMmRVVUZyTEJSYzNxMjBlS1FDaVNRd3NUcmFlQzIzYUJ5VFNuSGM4?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
-              "headline": "金星の居住可能期間は予測より10倍短かった、最新モデルが示唆",
-              "content": "かつて海が存在したとされる金星だが、最新の気候モデル解析により、生命を維持できた期間はこれまでの推定のわずか10分の1程度であった可能性が判明した。",
-              "impact": "地球型惑星の環境維持限界（ハビタビリティの窓）に関する理論を修正する。温室効果の暴走プロセスの理解を深め、将来の地球環境予測や系外惑星探索の評価基準に影響を与える。",
-              "date": "12/15",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWYRLZHFpbEp5T0R1VVFTMmE1OU9jRHJ1bnVYSGtTclYyV2x0WEw0QVNhcExlaWZpZjhzYXl1SzlVYy1hcXQzN1pFelU4N2VYYk93bW5FVlBzbjZsYUI3NkNzY1phVkZIVHBZN3pYNG9WbGVrdjFKaWoyLWtvMGFkTHpibEJ5WGZ2SUNxTkxpMkVBS0F1eENidERzVlJkVms2eFlBYUdDN0pndGxWdjNTQkNBVQ?oc=5",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 1,
-              "fetched_at": "2026-12-16T18:13:39.188251+09:00"
-            },
-            {
               "headline": "サルの認知能力が「ナップサック問題」をアルゴリズム的に解決できることを解明",
               "content": "コンピュータ科学における組み合わせ最適化問題の一つである「ナップサック問題」に対し、サルがランダムな選択ではなく、人間の用いるアルゴリズムに類似した戦略で効率的に解を導き出していることが明らかになりました。",
               "impact": "高度な戦略的思考が人間特有のものではなく、進化的適応の結果として生物に備わっている可能性を示唆。認知科学とコンピュータサイエンスの境界領域における発見であり、ヒューリスティックな最適化手法の生物学的基礎を提示しています。",
@@ -1430,28 +1353,6 @@
               "importance": 3,
               "novelty": 5,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-15T23:59:37.719909+09:00"
-            },
-            {
-              "headline": "エウロパ・クリッパーが捉えた地球の「熱的肖像」：深宇宙探査機の機器校正が完了",
-              "content": "木星探査機エウロパ・クリッパーが、地球を離れる際に赤外線カメラで撮影。地球の表面温度分布を詳細に捉えることで、探査機に搭載されたセンサーが極めて高い精度で機能していることが確認されました。",
-              "impact": "木星の氷の衛星エウロパにおける生命維持の兆候（熱水噴出孔など）を探るための準備が整ったことを意味します。深宇宙における精密観測技術の信頼性を証明する重要なマイルストーンです。",
-              "date": "12/14",
-              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFhCR3lSM1dHWGhmNzFXeXlQaXBnYmVGSzBnVTZyekYyWjJDRUd6WWVfdkhVMXpEcFg5SS0xRmxtQzdjT3RCNU9INkYyeHAtX3RuVnpnTzJ5bllId3NfYTgwMkJpM3RiUG9DVl80RjEwbUpqdG4wWlF1V1czTjJrQ24zYnZudTA5NGQ5T0tEUzdSUdIBlwFBVV95cUxNRUZybklCUm9RcEhDVnlCMHllVHU3d2dBcDFQcTlJXy1UbjJWMGt1VWNzdUEtVWZBTzVjQlZUMC13d1VHSkhYazRMb1NWYkZJa2tVSjJOMXdWVDNOV1NXWlpqZWdzaUVWRE0wZjltN0o2dk9zMEtwdTRxTG4yaTUxa19qcWY5aEJjOEhQLUFqZ0YyRm9UWDIw?oc=5",
-              "importance": 3,
-              "novelty": 3,
-              "japan_relevance": 2,
-              "fetched_at": "2026-12-15T23:59:37.719909+09:00"
-            },
-            {
-              "headline": "ヴェロキラプトルの再定義：ゴビ砂漠の化石群が実は4つの別種であった可能性",
-              "content": "約100年前から発掘されてきたヴェロキラプトルの化石を現代の解剖学的解析で再検討した結果、これまで単一種と考えられていたものが、実は4つの異なる種から構成されていたことが示唆されました。",
-              "impact": "有名な恐竜の系統樹を書き換える学術的知見。種の多様性と進化の適応放射に関する理解を深めるとともに、古生物学における分類学的再評価が歴史的記述をどのように修正し得るかを示す興味深い事例です。",
-              "date": "12/15",
-              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaElkdTE3b2ZaVDVJNHVHWmd2bmdPam5yM1Nsa1BGY2dmdFNKcEVIZW9HMHRUT0ZneUI1Y19CaWE0SXJXdEpfZ0VrNFlzajlBUkw1YWYyQzQxVnA3NmlRNWVyMGpRT0hHWi1GTTFyczYzWGdLVTRWdGlZZHVhSGJVQ3ZfT2ZVS1EzWF91eDZaSXdiTmlvNDQ4WnZSQzN6ZF82ZHpCV0NubW44OTlxcjh6b3NXeEZaY2VfcXdmT19GS09RaVdESllYdlB4MkdJU2lDSWVNeUtDOTR3RFVCVlN4aDZ1cjBtejN0aG5rZVhTSQ?oc=5",
-              "importance": 2,
-              "novelty": 4,
-              "japan_relevance": 1,
               "fetched_at": "2026-12-15T23:59:37.719909+09:00"
             }
           ]
@@ -1854,17 +1755,6 @@
               "importance": 3,
               "novelty": 5,
               "japan_relevance": 3,
-              "fetched_at": "2026-12-17T10:27:07.237548+09:00"
-            },
-            {
-              "headline": "Unix動的リンカをC標準ライブラリから切り離すアーキテクチャの提案",
-              "content": "動的リンカをlibcから分離することで、システムの柔軟性とセキュリティを向上させる新たな試みがarXivで公開されました。これはUnix系OSの基盤設計における長年の密結合を解消する取り組みです。",
-              "impact": "システムプログラミングにおいて、より軽量でセキュアなランタイムの構築を可能にします。unikernelや特定のマイクロサービス向けOSを開発する上で、基礎的なバイナリ実行の仕組みを再定義する野心的な提案です。",
-              "date": "12/16",
-              "url": "https://arxiv.org/abs/2612.23815",
-              "importance": 3,
-              "novelty": 4,
-              "japan_relevance": 2,
               "fetched_at": "2026-12-17T10:27:07.237548+09:00"
             },
             {
